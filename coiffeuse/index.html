@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Kamila Fahimate, créatrice UGC</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Créatrice UGC beauté, boucles et lifestyle à Paris. Votre marque, mon regard.">
+<meta property="og:title" content="Kamila Fahimate, créatrice UGC">
+<meta property="og:description" content="Créatrice UGC beauté, boucles et lifestyle à Paris. Votre marque, mon regard.">
+<meta property="og:image" content="https://kamilafugc-beep.github.io/portfolio/coiffeuse/img/paysage.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=League+Gothic&display=swap" rel="stylesheet">
+<style>
+/* CSS classique, lisible sur les anciens iPad : pas de gap en flex, d'aspect-ratio, d'inset ni de dialog. */
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#1f0304;color:#2a0506;font:400 17px/1.55 Jost,"Century Gothic",sans-serif}
+img,video,canvas{display:block;max-width:100%}
+h1,h2,h3,p,ul,ol,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer;-webkit-appearance:none;appearance:none}
+h1,h2,.name{font-family:"League Gothic",Oswald,"Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;line-height:.92}
+h2{font-size:58px;outline:none}h3{font-size:21px;font-weight:600;line-height:1.25}
+a:focus,button:focus{outline:3px solid #d9a24a;outline-offset:3px}
+a:focus:not(:focus-visible),button:focus:not(:focus-visible){outline:none}
+.btn{display:inline-block;min-height:50px;padding:13px 26px;border-radius:99px;border:1.5px solid currentColor;background:none;color:inherit;font:500 17px/1.3 Jost,"Century Gothic",sans-serif;text-align:center;text-decoration:none}
+.btn.or{background:#e9c583;border-color:#e9c583;color:#2a0506}
+.row{margin:0 -12px -12px 0}.row .btn{margin:0 12px 12px 0}
+
+header{position:fixed;top:0;left:0;right:0;z-index:20;height:60px;padding:0 20px;color:#fff;background:rgba(31,3,4,.72);display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between}
+.name{font-size:27px;letter-spacing:.02em;text-decoration:none;white-space:nowrap}
+nav{display:-webkit-flex;display:flex}
+nav a{margin-left:16px;line-height:44px;text-decoration:none;white-space:nowrap}nav a:hover{text-decoration:underline}
+nav .plus{display:none}
+@media(min-width:700px){header{padding:0 32px}nav a{margin-left:32px}nav .plus{display:block}}
+
+/* La scène */
+#scene{position:relative;height:100vh;overflow:hidden;color:#fff;background:#1f0304;-webkit-user-select:none;user-select:none}
+.js #scene{position:fixed;top:0;left:0;right:0;bottom:0;height:auto}
+#secours{position:absolute;max-width:none;left:50%;top:50%;-webkit-transform:translate(-50%,-50%);transform:translate(-50%,-50%);width:auto;height:100%}
+.js #secours{-webkit-transform:none;transform:none;height:auto;-webkit-transition:opacity .9s;transition:opacity .9s}
+#toile{position:absolute;top:0;left:0;width:100%;height:100%;opacity:0;-webkit-transition:opacity .9s;transition:opacity .9s;touch-action:none;cursor:grab}
+.trois #toile{opacity:1}.trois #secours{opacity:0}
+#scene:after{content:"";position:absolute;left:0;right:0;bottom:0;height:230px;pointer-events:none;background:rgba(24,2,3,.5);background:linear-gradient(rgba(24,2,3,0),rgba(24,2,3,.88) 75%)}
+.large #scene:after{height:120px}
+.ouvert #scene:after{display:none}
+#toile.tient{cursor:grabbing}
+.intro{position:absolute;z-index:2;left:20px;right:20px;top:78px;text-align:center;pointer-events:none;-webkit-transition:opacity .4s;transition:opacity .4s}
+.intro h1{font-size:58px;font-size:clamp(50px,15vw,96px);color:#f6dfb6;text-shadow:0 2px 24px rgba(0,0,0,.5)}
+.intro p{font-size:18px;line-height:1.4;max-width:23em;margin:10px auto 0;text-shadow:0 1px 10px #000}
+.intro a,.objets a{pointer-events:auto}
+.intro .btn{display:none;margin-top:24px}
+.objets{position:absolute;z-index:3;left:12px;right:12px;bottom:18px;text-align:center;-webkit-transition:opacity .4s;transition:opacity .4s}
+.objets p{font-size:16px;color:#ffdfae;margin-bottom:10px;text-shadow:0 1px 8px #000}
+.obj{display:inline-block;margin:0 3px 8px;padding:9px 15px;min-height:42px;border:1px solid #d9ad68;border-radius:99px;background:rgba(38,4,6,.86);font-weight:500;font-size:16px;line-height:1.35;white-space:nowrap;text-decoration:none}
+.obj:hover{background:#e9c583;color:#2a0506}
+.point{display:none;position:absolute;left:0;top:0;z-index:2;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#ffe2a8;pointer-events:none;-webkit-animation:pouls 1.9s infinite;animation:pouls 1.9s infinite}
+.js .point{display:block}
+@-webkit-keyframes pouls{0%{box-shadow:0 0 0 0 rgba(255,213,138,.8)}100%{box-shadow:0 0 0 15px rgba(255,213,138,0)}}
+@keyframes pouls{0%{box-shadow:0 0 0 0 rgba(255,213,138,.8)}100%{box-shadow:0 0 0 15px rgba(255,213,138,0)}}
+/* Grand écran : titre à gauche, étiquettes posées sur les objets */
+.large .intro{left:4vw;right:auto;width:30vw;top:50%;-webkit-transform:translateY(-54%);transform:translateY(-54%);text-align:left}
+.large .intro h1{font-size:10.5vw;line-height:.86}.large .intro h1 span{display:block}
+.large .intro p{font-size:21px;margin:22px 0 0}
+.large .intro .btn{display:inline-block}
+.large .objets{left:0;right:0;top:0;bottom:0;pointer-events:none}
+.large .objets p{position:absolute;right:0;left:34%;bottom:22px;margin:0}
+.large .obj{position:absolute;left:0;top:0;margin:0}
+.large .point{display:none}
+.ouvert .intro,.ouvert .objets,.ouvert .point{opacity:0;pointer-events:none;visibility:hidden}
+
+/* Les fiches */
+.fiche{background:#f7f0ea;padding:84px 20px 40px}
+.js .fiche{display:none}
+.js .fiche.la{display:block;position:fixed;z-index:10;left:0;right:0;bottom:0;top:42%;padding:0 20px 30px;overflow-y:auto;-webkit-overflow-scrolling:touch;border-radius:22px 22px 0 0;box-shadow:0 -10px 50px rgba(0,0,0,.6);-webkit-animation:monte .55s cubic-bezier(.2,.8,.3,1);animation:monte .55s cubic-bezier(.2,.8,.3,1)}
+@-webkit-keyframes monte{0%{-webkit-transform:translateY(60%);opacity:0}}
+@keyframes monte{0%{transform:translateY(60%);opacity:0}}
+.large .fiche.la{top:60px;left:auto;width:50%;max-width:640px;padding:0 40px 40px;border-radius:0;-webkit-animation-name:glisse;animation-name:glisse}
+@-webkit-keyframes glisse{0%{-webkit-transform:translateX(50%);opacity:0}}
+@keyframes glisse{0%{transform:translateX(50%);opacity:0}}
+.retour{display:none}
+.js .retour{display:block;position:-webkit-sticky;position:sticky;top:0;z-index:3;margin:0 -20px 18px;padding:12px 20px;background:#f7f0ea;font-weight:500;line-height:28px;text-decoration:none}
+.large .retour{margin:0 -40px 22px;padding:16px 40px}
+.retour:hover{text-decoration:underline}
+.fiche>h2+p{font-size:19px;margin-top:10px}
+.fiche>.photo{width:100%;border-radius:14px;margin-top:22px}
+.fiche>h3{margin-top:28px}
+.duo{display:-webkit-flex;display:flex;margin-top:24px;-webkit-align-items:center;align-items:center}
+.duo img{width:42%;-webkit-flex:none;flex:none;margin-right:22px}
+.duo p+p{margin-top:12px}
+.suite{margin-top:34px}
+.vids{display:-webkit-flex;display:flex;-webkit-flex-wrap:wrap;flex-wrap:wrap;margin:16px -7px -22px}
+.vid{display:block;width:50%;padding:0 7px 22px;text-decoration:none}
+@media(min-width:560px){.vid{width:33.333%}}
+.shot{position:relative;display:block;padding-top:177.78%;overflow:hidden;border-radius:12px;background:#3d0000}
+.shot img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover}
+.play{position:absolute;left:50%;bottom:14px;margin-left:-24px;width:48px;height:48px;border-radius:50%;background:#fff;box-shadow:0 4px 16px rgba(0,0,0,.5)}
+.play:after{content:"";position:absolute;left:19px;top:15px;border-left:14px solid #3d0000;border-top:9px solid transparent;border-bottom:9px solid transparent}
+.vid b{display:block;margin-top:10px;font-weight:600;font-size:18px;line-height:1.25}
+.vid small{display:block;font-size:16px;line-height:1.35;margin-top:2px}
+.plus20{font:400 32px/1.1 "League Gothic","Arial Narrow",sans-serif;text-transform:uppercase;margin:4px 0 16px;color:#8a2b2f}
+.noms{font:400 42px/1.12 "League Gothic","Arial Narrow",sans-serif;text-transform:uppercase}
+.noms li{display:inline-block;margin-right:.45em}.noms li:nth-child(even){color:#8a2b2f}
+#marques h2+.vues{margin-top:10px}#marques .bas{margin-top:38px}
+.vues li{padding:12px 0;border-bottom:1px solid #d6c3b9}
+.vues b{display:block;font:400 62px/1 "League Gothic","Arial Narrow",sans-serif;color:#3d0000}
+.vues+p{font-size:15px;margin-top:12px}
+.valeurs{margin-top:28px}.valeurs li{display:inline-block;margin-right:22px;font-size:18px}
+.mail{display:inline-block;font-size:23px;font-weight:500;margin:22px 0}
+#offres .packs{margin-top:22px}
+.packs>*{margin-bottom:16px}
+.pack{border:1.5px solid #d6c3b9;border-radius:14px;padding:28px 24px;background:#fffaf6}
+.pack:nth-child(3){background:#3d0000;border-color:#3d0000;color:#fff}
+.pack h3{font-size:24px}
+.pack .pour{font-size:16px;margin-top:4px}
+.pack .price{font:400 84px/1 "League Gothic","Arial Narrow",sans-serif;margin-top:20px}
+.pack .unite{font-size:15px;margin-bottom:20px;opacity:.8}
+.pack li,.unit li{display:-webkit-flex;display:flex;-webkit-justify-content:space-between;justify-content:space-between;padding:10px 0;border-top:1px solid #d6c3b9}
+.pack:nth-child(3) li{border-color:rgba(255,255,255,.28)}
+.pack li b,.unit li b,.unit a{font-weight:600;margin-left:12px;white-space:nowrap;-webkit-flex-shrink:0;flex-shrink:0}
+.pack .btn{display:block;margin-top:22px}
+@media(min-width:701px){.packs{margin:0 -8px}.packs>*{margin:0 8px;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column}.pack .pour{min-height:3.1em}.pack .btn{margin-top:auto}.pack ul{margin-bottom:22px}}
+@media(min-width:701px) and (max-width:900px){.pack{padding:24px 16px}.pack li{font-size:15px}}
+.carte{margin:64px 0 24px;font-size:44px}
+.unit{margin-top:12px}
+.unit li{font-size:16px;line-height:1.4}
+.cond{margin-top:32px;font-size:16px}
+.unit li:last-child{border-bottom:1px solid #d6c3b9}
+.steps{margin-top:56px;border-top:1.5px solid #3d0000;padding-top:28px}
+
+
+/* Dans la fiche, les colonnes ne s'ouvrent que s'il y a la place */
+#offres .cols{display:block;margin-left:0;margin-right:0}#offres .cols>*{margin-left:0;margin-right:0;margin-bottom:26px}#offres .packs>*{margin-bottom:16px}
+@media(min-width:1280px){.large #offres.la{width:58%;max-width:900px}.large #offres .cols{display:-webkit-flex;display:flex;margin:0 -8px}.large #offres .packs{margin-top:22px}.large #offres .cols>*{-webkit-flex:1 1 0%;flex:1 1 0%;margin:0 8px}}
+
+#lecteur{display:none;position:fixed;top:0;left:0;right:0;bottom:0;z-index:50;background:#1c0203;background:rgba(20,2,3,.97);color:#fff;overflow-y:auto;-webkit-overflow-scrolling:touch}
+#lecteur.ouvert{display:block}
+.boite{max-width:420px;margin:0 auto;padding:6px 14px 24px}
+.fermer{display:block;margin-left:auto;min-height:44px;padding:0 6px;background:none;border:0;font-weight:500}
+#film{width:100%;height:68vh;background:#000}
+#lecteur p{margin:4px 0 14px;color:#d6c3b9}#lecteur h3{margin-top:14px}
+@media(prefers-reduced-motion:reduce){*{-webkit-animation:none!important;animation:none!important;-webkit-transition:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><a class="name" href="#accueil">Kamila Fahimate</a>
+  <nav aria-label="Accès direct"><a class="plus" href="#propos">À propos</a><a href="#videos">Vidéos</a><a href="#offres">Tarifs</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<div id="scene">
+  <img id="secours" src="img/paysage.jpg" alt="Une coiffeuse bordeaux et marbre avec un miroir où apparaît Kamila, un téléphone, une brosse, un pot de crème, un parfum et une carte des tarifs">
+  <canvas id="toile" aria-hidden="true"></canvas>
+  <div class="intro" id="intro"><h1><span>Kamila</span> <span>Fahimate</span></h1><p>Créatrice UGC beauté, boucles et lifestyle à Paris. Votre marque, mon regard.</p><a class="btn or" href="#videos">Voir mes vidéos</a></div>
+  <i class="point" id="p-propos"></i><i class="point" id="p-contact"></i><i class="point" id="p-boucles"></i><i class="point" id="p-peau"></i><i class="point" id="p-marques"></i><i class="point" id="p-offres"></i><i class="point" id="p-videos"></i>
+  <div class="objets" id="objets"><p>Tournez autour et touchez un objet</p><a class="obj" id="o-propos" href="#propos">À propos</a> <a class="obj" id="o-contact" href="#contact">Contact</a> <a class="obj" id="o-boucles" href="#boucles">Mes boucles</a> <a class="obj" id="o-peau" href="#peau">Skincare</a> <a class="obj" id="o-marques" href="#marques">Marques et résultats</a> <a class="obj" id="o-offres" href="#offres">Tarifs</a> <a class="obj" id="o-videos" href="#videos">Mes vidéos</a> </div>
+</div>
+
+<section class="fiche" id="propos" data-t="À propos"><a class="retour" href="#accueil">Retour à la coiffeuse</a>
+<h2>Moi, c'est Kamila</h2><p>Créatrice UGC beauté, boucles et lifestyle à Paris. Votre marque, mon regard.</p>
+<img class="photo" src="../img/whos-calling.jpg" alt="Who's calling ? La cam de Kam, j'écoute ? Moi, c'est Kamila, créatrice UGC. Beauté, boucles et lifestyle : votre marque, mon regard.">
+<div class="duo"><picture><source srcset="../hotel/img/kamila-baskets.webp" type="image/webp"><img src="../hotel/img/kamila-baskets.png" alt="Kamila assise, une basket dans chaque main" style="width:100%"></picture><div class="valeurs" style="margin-top:0"><h3>Mes valeurs</h3><ul><li>Originalité</li><li>Authenticité</li><li>Engagement</li><li>Créativité</li></ul></div></div>
+<p class="suite"><a class="btn" href="#boucles">Voir mes boucles</a></p>
+</section>
+
+<section class="fiche" id="boucles" data-t="Mes boucles"><a class="retour" href="#accueil">Retour à la coiffeuse</a>
+<h2>Mes boucles</h2><p>Du volume, de la longueur et une définition qui se voit à l'image. Idéal pour un wash day, un coiffant ou un avant et après.</p>
+<img class="photo" src="../img/boucles.jpg" alt="Kamila de profil, longues boucles brunes définies"><h3>Boucles 3B, volume, définition</h3><div class="vids"><a class="vid" href="../video/asiam.mp4" data-ig="DetSBXINDPh"><span class="shot"><img src="../img/asiam.jpg" alt="" loading="lazy"><span class="play"></span></span><b>As I Am</b><small>Mes boucles avec la gamme Long & Luxe</small></a><a class="vid" href="../video/texture.mp4" data-ig="DbxR1UghumH"><span class="shot"><img src="../img/texture.jpg" alt="" loading="lazy"><span class="play"></span></span><b>HASK Curl Care</b><small>Wash day, de la mousse aux boucles</small></a></div>
+<p class="suite"><a class="btn" href="#peau">Passer au skincare</a></p>
+</section>
+
+<section class="fiche" id="peau" data-t="Skincare"><a class="retour" href="#accueil">Retour à la coiffeuse</a>
+<h2>Ma peau</h2><p>De la texture, des boutons et des marques. Vos soins sont montrés sur une peau réelle.</p>
+<img class="photo" src="../img/peau.jpg" alt="Kamila de profil, cheveux attachés, peau nue"><h3>Texture, imperfections, marques</h3><div class="vids"><a class="vid" href="../video/butter.mp4" data-ig="DhYPGhigmA5"><span class="shot"><img src="../img/butter.jpg" alt="" loading="lazy"><span class="play"></span></span><b>Butter Be Kind</b><small>Dreamy Creamy, la texture en gros plan</small></a></div>
+<p class="suite"><a class="btn" href="#videos">Ouvrir le tiroir à vidéos</a></p>
+</section>
+
+<section class="fiche" id="videos" data-t="Mes vidéos"><a class="retour" href="#accueil">Retour à la coiffeuse</a>
+<h2>Mes vidéos</h2><h3 style="margin-top:30px">Beauté et cheveux</h3><div class="vids">
+      <a class="vid" href="../video/asiam.mp4" data-ig="DetSBXINDPh"><span class="shot"><img src="../img/asiam.jpg" alt="" loading="lazy"><span class="play"></span></span><b>As I Am</b><small>Mes boucles avec la gamme Long & Luxe</small></a>
+      <a class="vid" href="../video/butter.mp4" data-ig="DhYPGhigmA5"><span class="shot"><img src="../img/butter.jpg" alt="" loading="lazy"><span class="play"></span></span><b>Butter Be Kind</b><small>Dreamy Creamy, la texture en gros plan</small></a>
+      <a class="vid" href="../video/texture.mp4" data-ig="DbxR1UghumH"><span class="shot"><img src="../img/texture.jpg" alt="" loading="lazy"><span class="play"></span></span><b>HASK Curl Care</b><small>Wash day, de la mousse aux boucles</small></a></div><h3 style="margin-top:30px">Mode, produits et événements</h3><div class="vids">
+      <a class="vid" href="../video/sac.mp4"><span class="shot"><img src="../img/sac.jpg" alt="" loading="lazy"><span class="play"></span></span><b>KOSSA</b><small>Le sac mis en scène</small></a>
+      <a class="vid" href="../video/kway.mp4"><span class="shot"><img src="../img/kway.jpg" alt="" loading="lazy"><span class="play"></span></span><b>K-Way x Views</b><small>Vlog de la soirée des 60 ans</small></a>
+      <a class="vid" href="../video/dji.mp4" data-ig="DeXb7UGtd5R"><span class="shot"><img src="../img/dji.jpg" alt="" loading="lazy"><span class="play"></span></span><b>DJI Mic</b><small>Unboxing</small></a>
+      <a class="vid" href="../video/nike.mp4" data-ig="DY7HRyGNtAd"><span class="shot"><img src="../img/nike.jpg" alt="" loading="lazy"><span class="play"></span></span><b>Nike x NOWNESS x Courir</b><small>Retour sur un événement</small></a></div><h3 style="margin-top:30px">Food</h3><div class="vids">
+      <a class="vid" href="../video/nolimit.mp4"><span class="shot"><img src="../img/nolimit.jpg" alt="" loading="lazy"><span class="play"></span></span><b>No Limit</b><small>Présentation des sushis</small></a>
+      <a class="vid" href="../video/nous.mp4" data-ig="DeP1-3QNumZ"><span class="shot"><img src="../img/nous.jpg" alt="" loading="lazy"><span class="play"></span></span><b>NOUS anti-gaspi</b><small>Découverte face caméra</small></a>
+      <a class="vid" href="../video/pitaya.mp4" data-ig="DeHyQl5AJJS"><span class="shot"><img src="../img/pitaya.jpg" alt="" loading="lazy"><span class="play"></span></span><b>Pitaya</b><small>Test des Crunchy Noodles</small></a></div><h3 style="margin-top:30px">Sorties et bonnes adresses</h3><div class="vids">
+      <a class="vid" href="../video/athena.mp4" data-ig="DexXVtGtTZb"><span class="shot"><img src="../img/athena.jpg" alt="" loading="lazy"><span class="play"></span></span><b>Athena Art Café</b><small>Dîner en peignant sa toile</small></a>
+      <a class="vid" href="../video/matcha.mp4" data-ig="DbtQbfcP7XB"><span class="shot"><img src="../img/matcha.jpg" alt="" loading="lazy"><span class="play"></span></span><b>Rachel's Eco Love</b><small>Un matcha à Marbella</small></a>
+      <a class="vid" href="../video/karaoke.mp4"><span class="shot"><img src="../img/karaoke.jpg" alt="" loading="lazy"><span class="play"></span></span><b>Bart</b><small>Test du karaoké</small></a>
+      <a class="vid" href="../video/bam.mp4"><span class="shot"><img src="../img/bam.jpg" alt="" loading="lazy"><span class="play"></span></span><b>BAM Karaoke Box</b><small>Une idée de soirée entre amis</small></a></div>
+<p class="suite"><a class="btn" href="#marques">Voir les marques et résultats</a></p>
+</section>
+
+<section class="fiche" id="marques" data-t="Marques et résultats"><a class="retour" href="#accueil">Retour à la coiffeuse</a>
+<h2>Ils m'ont fait confiance</h2><p class="plus20">+20 accompagnées</p><ul class="noms"><li>As I Am</li><li>Butter Be Kind</li><li>VONEL</li><li>NOUS anti-gaspi</li><li>Athena Art Café</li><li>Pitaya</li><li>No Limit</li><li>Séfia</li><li>Kartable</li><li>BAM Karaoke Box</li><li>Bart</li><li>Brique Machine</li></ul>
+<h2 class="bas">Ce que ça donne</h2><ul class="vues">
+    <li><b>15 025</b>vues pour la soirée Paint &amp; Dinner d'Athena Art Café</li>
+    <li><b>9 134</b>vues pour la découverte de NOUS anti-gaspi</li>
+    <li><b>2 485</b>vues pour la coiffure bouclée à la Style Wax de VONEL</li>
+  </ul><p>Vues Instagram et TikTok additionnées, relevées le 28 décembre 2026.</p>
+<p class="suite"><a class="btn" href="#offres">Voir les tarifs</a></p>
+</section>
+
+<section class="fiche" id="offres" data-t="Tarifs"><a class="retour" href="#accueil">Retour à la coiffeuse</a>
+<h2>Mes offres</h2><p>Script, tournage et montage compris dans chaque pack.</p>
+  <div class="packs cols">
+    <article class="pack"><h3>Pack Starter</h3><p class="pour">Pour tester un produit ou un concept.</p><div class="price">200 €</div><p class="unite">au tarif à l’unité</p>
+      <ul><li><span>Vidéos UGC</span><b>1</b></li><li><span>Photos lifestyle</span><b>1</b></li><li><span>Script et montage</span><b>Inclus</b></li><li><span>Hook optimisé</span><b>Inclus</b></li></ul>
+      <a class="btn" href="#contact">Choisir</a></article>
+    <article class="pack"><h3>Pack Growth</h3><p class="pour">Pour identifier ce qui fonctionne le mieux.</p><div class="price">320 €</div><p class="unite">au lieu de 600 € à l’unité</p>
+      <ul><li><span>Vidéos UGC</span><b>3</b></li><li><span>Photos lifestyle</span><b>3</b></li><li><span>Script et montage</span><b>Inclus</b></li><li><span>Hooks variés</span><b>Inclus</b></li><li><span>Angles marketing différents</span><b>Inclus</b></li></ul>
+      <a class="btn" href="#contact">Choisir</a></article>
+    <article class="pack"><h3>Pack Scale</h3><p class="pour">Pour maximiser les performances.</p><div class="price">580 €</div><p class="unite">au lieu de 1 000 € à l’unité</p>
+      <ul><li><span>Vidéos UGC</span><b>5</b></li><li><span>Photos lifestyle</span><b>5</b></li><li><span>Script et montage</span><b>Inclus</b></li><li><span>Variations créatives</span><b>Inclus</b></li><li><span>Approche stratégique</span><b>Inclus</b></li></ul>
+      <a class="btn" href="#contact">Choisir</a></article>
+  </div>
+  <h2 class="carte">À la carte</h2>
+  <div class="cols">
+    <div><h3>Création</h3><ul class="unit"><li><span>1 vidéo UGC, de 15 à 60 s</span><b>150 €</b></li><li><span>1 photo lifestyle</span><b>50 €</b></li><li><span>Reel, TikTok et story publiés sur mes comptes, pour un lieu à Paris</span><b>200 €</b></li></ul></div>
+    <div><h3>Publicité (ads)</h3><ul class="unit"><li><span>Droits publicitaires 3 mois, par vidéo</span><b>+ 60 €</b></li><li><span>Droits publicitaires 12 mois, par vidéo</span><b>+ 150 €</b></li><li><span>Publicité diffusée depuis mon compte</span><b>Sur devis</b></li><li><span>Exclusivité dans votre secteur, 3 mois</span><b>+ 30 %</b></li></ul></div>
+    <div><h3>Options</h3><ul class="unit"><li><span>Hook ou format supplémentaire</span><b>+ 40 €</b></li><li><span>Rushes bruts</span><b>+ 50 €</b></li><li><span>Retouche supplémentaire</span><b>+ 30 €</b></li></ul></div>
+  </div>
+  <p class="cond"><b>Toujours compris :</b> un aller-retour de retouches et l’utilisation sur vos réseaux pendant 3 mois, hors publicité.<br><b>Règlement :</b> prix hors taxes, paiement à 30 jours, acompte de 50 % pour un pack. <a href="#contact">Un autre besoin ? Demandez un devis.</a></p>
+  <div class="steps"><ol class="cols">
+    <li><h3>Vous m'envoyez le brief</h3><p>Le produit, l'objectif et la date dont vous avez besoin.</p></li>
+    <li><h3>J'écris le hook et le script</h3><p>Un angle pensé pour votre marque et votre cliente.</p></li>
+    <li><h3>Je filme et je monte</h3><p>Vous recevez des vidéos verticales prêtes à poster.</p></li>
+  </ol></div>
+
+<p class="suite"><a class="btn" href="#contact">Me contacter</a></p>
+</section>
+
+<section class="fiche" id="contact" data-t="Contact"><a class="retour" href="#accueil">Retour à la coiffeuse</a>
+<h2>Contactez-moi</h2><p>Parlez-moi de votre marque et de ce que vous voulez montrer.</p>
+    <a class="mail" href="mailto:kamilaf.ugc@gmail.com">kamilaf.ugc@gmail.com</a>
+    <div class="row">
+      <button class="btn full" id="copier" type="button">Copier l'adresse</button>
+      <a class="btn" href="https://www.instagram.com/kamila.khf" rel="noopener">Instagram @kamila.khf</a>
+      <a class="btn" href="https://www.tiktok.com/@kamilafah" rel="noopener">TikTok @kamilafah</a>
+    </div>
+
+<p class="suite"><a class="btn" href="#videos">Revoir mes vidéos</a></p>
+</section>
+</main>
+<div id="lecteur" role="dialog" aria-modal="true" aria-label="Lecture de la vidéo"><div class="boite"><button class="fermer" id="fermer" type="button">Fermer</button><video id="film" controls playsinline webkit-playsinline></video><h3 id="ft"></h3><p id="fd"></p><a class="btn" id="fl" rel="noopener">Voir sur Instagram</a></div></div>
+<script src="three.min.js"></script>
+<script src="scene.js"></script>
+<script>
+// JavaScript classique (ES5). L'adresse (#boucles, #offres…) choisit l'objet ouvert ; sans 3D, l'image de secours prend le relais.
+(function(){
+ var $=function(i){return document.getElementById(i)},tous=function(s){return document.querySelectorAll(s)},corps=document.documentElement;
+ var calme=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+ var toile=$('toile'),secours=$('secours'),scene=null,la=null,large=false,noms=['propos','contact','boucles','peau','marques','offres','videos'],avant=null;
+ // Place des objets sur les deux images de secours, en % (mesurée dans la scène 3D)
+ var REPERES={"paysage":{"l":2000,"h":1200,"zl":864,"zh":907,"cx":0.6,"cy":0.5,"propos":[59,11.3],"contact":[45.4,48.2],"boucles":[53.5,57.9],"peau":[65.9,53.5],"marques":[69.8,45.6],"offres":[76.1,47.9],"videos":[61.7,69.8]},"portrait":{"l":1200,"h":2000,"zl":700,"zh":735,"cx":0.5,"cy":0.5,"propos":[48.7,31.1],"contact":[30.5,49.2],"boucles":[41.5,53.7],"peau":[57.8,51.7],"marques":[63.3,47.9],"offres":[71.8,49],"videos":[52.2,59.3]}};
+ function classes(){corps.className='js'+(large?' large':'')+(la?' ouvert':'')+(scene&&scene.vu?' trois':'')}
+ function fiche(){var n=location.hash.slice(1);return noms.indexOf(n)>=0?$(n):null}
+ // Partie de l'écran que rien ne recouvre
+ function libre(){
+  var L=window.innerWidth,H=window.innerHeight;
+  if(la)return large?{x:0,y:60,l:L-la.offsetWidth,h:H-60}:{x:0,y:60,l:L,h:H*.42-60};
+  if(large)return{x:L*.31,y:66,l:L*.67,h:H-90};
+  var i=$('intro').getBoundingClientRect(),o=$('objets').getBoundingClientRect();return{x:0,y:i.bottom+18,l:L,h:Math.max(200,o.top-i.bottom-18)};
+ }
+ function place(n,x,y){
+  var e=$('p-'+n),o=$('o-'+n);e.style.left=x+'px';e.style.top=y+'px';
+  if(large){var l=o.offsetWidth,h=o.offsetHeight;o.style.left=Math.max(8,Math.min(window.innerWidth-l-8,x-l/2))+'px';o.style.top=(n==='videos'?y+10:Math.max(66,y-h-(n==='marques'?24:4)))+'px'}
+  else o.style.left=o.style.top='';
+ }
+ function etiquettes(){if(la)return;noms.forEach(function(n){var p=scene.projette(n);place(n,p.x,p.y)})}
+ // Sans 3D : l'image couvre l'écran, centrée sur la zone libre
+ function image(){
+  var L=window.innerWidth,H=window.innerHeight,z=libre(),t=large?'paysage':'portrait',r=REPERES[t];
+  if(la)return;
+  var k=Math.max(Math.min(z.l/r.zl,z.h/r.zh),L/r.l,H/r.h),l=r.l*k,h=r.h*k,x=Math.min(0,Math.max(L-l,z.x+z.l/2-l*r.cx)),y=Math.min(0,Math.max(H-h,z.y+z.h/2-h*r.cy));
+  if(secours.getAttribute('data-t')!==t){secours.setAttribute('data-t',t);secours.src='img/'+t+'.jpg'}
+  secours.style.left=x+'px';secours.style.top=y+'px';secours.style.width=l+'px';secours.style.height=h+'px';
+  if(!(scene&&scene.vu)&&!la)noms.forEach(function(n){place(n,x+r[n][0]*l/100,y+r[n][1]*h/100)});
+ }
+ function taille(){
+  var L=window.innerWidth,H=window.innerHeight;large=L>=900&&L>H;classes();
+  image();if(scene){scene.taille(L,H,libre());if(calme)scene.fige()}
+ }
+ function route(){
+  var n=fiche(),i;if(lecteur.className)ferme();
+  if(la)la.className='fiche';la=n;if(n){n.className='fiche la';n.scrollTop=0}
+  classes();
+  if(scene){scene.va(n?n.id:'accueil',libre());if(calme)scene.fige()}else image();
+  document.title=(n?n.getAttribute('data-t')+' · ':'')+'Kamila Fahimate, créatrice UGC';
+  if(n){var h=n.querySelector('h2');h.tabIndex=-1;try{h.focus({preventScroll:true})}catch(x){}}
+ }
+
+ // Lecteur vidéo
+ var lecteur=$('lecteur'),film=$('film'),lien=$('fl'),v=tous('.vid'),i;
+ function ferme(){if(!lecteur.className)return;lecteur.className='';film.pause();film.removeAttribute('src');film.load();if(scene)scene.pause(false);if(avant)avant.focus()}
+ for(i=0;i<v.length;i++)v[i].onclick=function(e){
+  e.preventDefault();avant=this;var ig=this.getAttribute('data-ig');
+  film.setAttribute('poster',this.querySelector('img').getAttribute('src'));film.src=this.getAttribute('href');
+  $('ft').textContent=this.querySelector('b').textContent;$('fd').textContent=this.querySelector('small').textContent;
+  lien.style.display=ig?'':'none';if(ig)lien.href='https://www.instagram.com/reel/'+ig+'/';
+  if(scene)scene.pause(true);lecteur.className='ouvert';$('fermer').focus();var p=film.play();if(p&&p['catch'])p['catch'](function(){});
+ };
+ $('fermer').onclick=ferme;lecteur.onclick=function(e){if(e.target===this)ferme()};
+ document.addEventListener('keydown',function(e){if(e.keyCode===27){if(lecteur.className)ferme();else if(la)location.hash='accueil'}});
+
+ $('copier').onclick=function(){
+  var b=this,t='kamilaf.ugc@gmail.com';
+  function dit(m){b.textContent=m;setTimeout(function(){b.textContent="Copier l'adresse"},2500)}
+  function ancien(){
+   var z=document.createElement('textarea'),ok=false;z.value=t;z.readOnly=true;z.style.position='fixed';z.style.opacity='0';
+   document.body.appendChild(z);z.focus();z.setSelectionRange(0,t.length);
+   try{ok=document.execCommand('copy')}catch(x){}
+   document.body.removeChild(z);dit(ok?'Adresse copiée':'Copie bloquée, adresse ci-dessus');
+  }
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(function(){dit('Adresse copiée')},ancien);else ancien();
+ };
+
+ // Tourner autour (glisser) et ouvrir un objet (toucher)
+ (function(){
+  var d=null;
+  function debut(x,y){d={x:x,y:y,ox:x,oy:y,b:false}}
+  function suit(x,y){if(!d)return;if(Math.abs(x-d.ox)+Math.abs(y-d.oy)>9)d.b=true;if(d.b&&scene){toile.className='tient';scene.tourne(x-d.x,y-d.y)}d.x=x;d.y=y}
+  function fin(){
+   if(!d)return;toile.className='';
+   if(!d.b){var n=scene&&scene.touche(d.x,d.y);if(n)location.hash=n;else if(la)location.hash='accueil'}d=null;
+  }
+  toile.addEventListener('touchstart',function(e){if(e.touches.length===1)debut(e.touches[0].clientX,e.touches[0].clientY);else d=null},false);
+  toile.addEventListener('touchmove',function(e){if(e.touches.length===1){e.preventDefault();suit(e.touches[0].clientX,e.touches[0].clientY)}},false);
+  toile.addEventListener('touchend',function(e){e.preventDefault();fin()},false);
+  toile.addEventListener('mousedown',function(e){debut(e.clientX,e.clientY)});
+  window.addEventListener('mousemove',function(e){if(d)suit(e.clientX,e.clientY);else if(e.target===toile&&scene)toile.style.cursor=scene.touche(e.clientX,e.clientY)?'pointer':''});
+  window.addEventListener('mouseup',fin);
+ })();
+
+ function lance(){
+  if(scene||!window.THREE||!window.Coiffeuse||/sans3d/.test(location.search))return;
+  try{
+   var s=window.Coiffeuse(toile,function(){
+    if(s.vu)return;s.vu=true;classes();etiquettes();
+    // Le téléphone sonne trois fois pour attirer l'œil
+    var n=0;if(!calme)(function dring(){if(n++<3){if(!la&&!document.hidden)s.sonne();setTimeout(dring,7000)}})();
+   });
+   s.vu=false;s.surImage=function(){if(s.vu)etiquettes()};
+   toile.addEventListener('webglcontextlost',function(e){e.preventDefault();s.pause(true);s.vu=false;scene=null;classes();image()});
+   scene=s;taille();s.va(la?la.id:'accueil',libre(),calme);
+  }catch(x){scene=null;classes();image()}
+ }
+ window.addEventListener('resize',taille);window.addEventListener('hashchange',route);
+ taille();route();
+ window.addEventListener('load',function(){
+  taille();
+  // Attend la police pour dessiner la carte des tarifs, sans jamais bloquer
+  var f=document.fonts&&document.fonts.load?Promise.all([document.fonts.load('20px "League Gothic"'),document.fonts.load('20px Jost')]):null,t=setTimeout(lance,2500);
+  if(f)f.then(function(){clearTimeout(t);lance()},function(){});else{clearTimeout(t);lance()}
+ });
+})();
+</script>
+</body>
+</html>
