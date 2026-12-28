@@ -52,24 +52,23 @@ nav a{text-decoration:none;line-height:44px;white-space:nowrap;margin-left:18px}
 nav a:hover{text-decoration:underline}
 @media(max-width:760px){nav a{display:none}nav a.keep{display:block}}
 
-.hero{overflow:hidden}
+.hero{overflow:hidden;background:#d6c3b9;color:#3d0000}
+.hero img{width:100%}
+.hero .btn.full{background:#3d0000;color:#fff;border-color:#3d0000}
 .hero .in{position:relative;padding-top:32px}
-h1{font-size:33vw;line-height:.84;color:#d6c3b9}
+h1{font-size:33vw;line-height:.84;color:#3d0000}
 h1 span{display:block}
-.cadre{position:relative;overflow:hidden;padding-top:108%}
-.cadre video{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
-.hero figure{margin:4vw -20px 0 18vw}
-.hero .txt{padding:24px 0 40px}
+.hero figure{margin:2vw 0 0}
+.hero .txt{padding:18px 0 24px}
 .hero .txt p{font-size:19px;line-height:1.4;max-width:24em;margin-bottom:26px}
 @media(min-width:641px){
- .hero .in{min-height:calc(46vw + 60px)}
- h1{font-size:19vw;font-size:clamp(96px,19vw,246px);position:relative}
- .hero figure{position:absolute;right:4vw;bottom:0;width:37%;margin:0}
- .cadre{padding-top:125%}
+ .hero .in{min-height:calc(50vw + 60px)}
+ h1{font-size:19vw;font-size:clamp(96px,18.4vw,224px);position:relative}
+ .hero figure{position:absolute;right:4vw;bottom:0;width:40%;margin:0}
  .hero .txt{width:52%;padding:32px 0 56px;position:relative;z-index:2}
  .hero .txt p{font-size:22px}
 }
-@media(min-width:1240px){.hero .in{min-height:640px}.hero .txt p{font-size:25px}}
+@media(min-width:1240px){.hero .in{min-height:700px}.hero .txt p{font-size:25px}}
 
 .head{margin-bottom:32px}
 .head p{max-width:30em;margin-top:14px}
@@ -97,8 +96,8 @@ h1 span{display:block}
 @media(min-width:701px){.res b{font-size:9vw;font-size:clamp(64px,9vw,120px)}}
 .res+p{margin-top:28px;font-size:15px;color:#d6c3b9}
 
-.call img{width:100%}
-@media(min-width:701px){.call{-webkit-align-items:flex-end;align-items:flex-end}.call .g{-webkit-flex-grow:2.1;flex-grow:2.1}}
+.moi{padding-top:32px;padding-bottom:0}
+.call img{width:100%;max-width:860px;margin:0 auto}
 .me img{width:100%;height:92vw;object-fit:cover;border-radius:14px}
 .me .hair{object-position:42% 40%}.me .skin{object-position:55% 45%}
 .me h3{margin:16px 0 4px;font-size:24px}
@@ -114,17 +113,24 @@ h1 span{display:block}
 .valeurs h3{margin-bottom:8px}
 .valeurs li{display:inline-block;margin-right:32px;font-size:21px}
 
-.pack{background:#f3ebe6;border-radius:14px;padding:28px}
-.pack:nth-child(2){background:#d6c3b9}
-.pack:nth-child(3){background:#3d0000;color:#fff}
 .packs>*{margin-bottom:16px}
-.pack .price{font:400 76px/1 "League Gothic","Arial Narrow",sans-serif;margin:8px 0 14px}
-.pack li{padding:7px 0;border-top:1px solid rgba(120,80,77,.4)}
+.pack{border:1.5px solid #d6c3b9;border-radius:14px;padding:28px 24px;background:#fff}
+.pack:nth-child(3){background:#3d0000;border-color:#3d0000;color:#fff}
+.pack h3{font-size:24px}
+.pack .pour{font-size:16px;margin-top:4px}
+.pack .price{font:400 84px/1 "League Gothic","Arial Narrow",sans-serif;margin-top:20px}
+.pack .unite{font-size:15px;margin-bottom:20px;opacity:.8}
+.pack li,.unit li{display:-webkit-flex;display:flex;-webkit-justify-content:space-between;justify-content:space-between;padding:10px 0;border-top:1px solid #d6c3b9}
 .pack:nth-child(3) li{border-color:rgba(255,255,255,.28)}
-.pack p{padding-top:20px;font-weight:500}
-@media(min-width:701px){.packs{-webkit-align-items:flex-end;align-items:flex-end;margin:0 -10px}.packs>*{margin:0 10px}.pack:nth-child(2){min-height:420px}.pack:nth-child(3){min-height:470px}.pack .price{font-size:7vw;font-size:clamp(68px,7vw,96px)}}
-.unit{margin-top:28px;font-size:19px}
-.unit span{display:inline-block;margin-right:44px}
+.pack li b,.unit li b,.unit a{font-weight:600;margin-left:12px;white-space:nowrap;-webkit-flex-shrink:0;flex-shrink:0}
+.pack .btn{display:block;margin-top:22px}
+@media(min-width:701px){.packs{margin:0 -8px}.packs>*{margin:0 8px;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column}.pack .pour{min-height:3.1em}.pack .btn{margin-top:auto}.pack ul{margin-bottom:22px}}
+@media(min-width:701px) and (max-width:900px){.pack{padding:24px 16px}.pack li{font-size:15px}}
+.carte{margin:64px 0 24px;font-size:44px}
+.unit{margin-top:12px}
+.unit li{font-size:16px;line-height:1.4}
+.cond{margin-top:32px;font-size:16px}
+.unit li:last-child{border-bottom:1px solid #d6c3b9}
 .steps{margin-top:56px;border-top:1.5px solid #3d0000;padding-top:28px}
 
 .contact{overflow:hidden;padding-bottom:0}
@@ -152,17 +158,29 @@ footer a{margin-left:24px;white-space:nowrap}
 <header><div class="in">
   <a class="name" href="#accueil">Kamila Fahimate</a>
   <nav aria-label="Menu">
-    <a class="keep" href="#videos">Vidéos</a><a href="#moi">À propos</a><a href="#marques">Marques</a><a href="#offres">Offres</a><a class="keep" href="#contact">Contact</a>
+    <a href="#moi">À propos</a><a class="keep" href="#videos">Vidéos</a><a href="#marques">Marques</a><a href="#offres">Offres</a><a class="keep" href="#contact">Contact</a>
   </nav>
 </div></header>
 
 <main>
-<section class="hero wine" id="accueil"><div class="in">
+<section class="hero" id="accueil"><div class="in">
   <h1><span>Kamila</span><span>Fahimate</span></h1>
-  <figure><div class="cadre"><video id="une" poster="img/asiam.jpg" src="video/hero.mp4" muted loop playsinline webkit-playsinline autoplay preload="metadata" aria-label="Kamila, boucles brunes détachées, présente deux soins capillaires As I Am"></video></div></figure>
   <div class="txt">
     <p>Créatrice UGC beauté, boucles et lifestyle à Paris. Votre marque, mon regard.</p>
     <div class="row"><a class="btn full" href="#videos">Voir mes vidéos</a><a class="btn" href="#contact">Me contacter</a></div>
+  </div>
+  <figure><img src="img/accueil.jpg" alt="Kamila assise, une basket dans chaque main"></figure>
+</div></section>
+
+<section class="band moi" id="moi" aria-label="Qui je suis"><div class="in"><div class="call">
+  <img src="img/whos-calling.jpg" alt="Who's calling ? La cam de Kam, j'écoute ? Moi, c'est Kamila, créatrice UGC. Beauté, boucles et lifestyle : votre marque, mon regard.">
+</div></div></section>
+
+<section class="band pale" id="boucles"><div class="in">
+  <div class="head"><h2>Mes boucles, ma peau</h2><p>Moi, c'est Kamila. Je montre vos produits sur de vraies boucles et une vraie peau.</p></div>
+  <div class="me cols">
+    <figure class="g"><img class="hair" src="img/boucles.jpg" alt="Kamila de profil, longues boucles brunes définies"><h3>Boucles 3B, volume, définition</h3><p>Du volume, de la longueur et une définition qui se voit à l'image. Idéal pour un wash day, un coiffant ou un avant et après.</p></figure>
+    <figure><img class="skin" src="img/peau.jpg" alt="Kamila de profil, cheveux attachés, peau nue"><h3>Texture, imperfections, marques</h3><p>De la texture, des boutons et des marques. Vos soins sont montrés sur une peau réelle.</p></figure>
   </div>
 </div></section>
 
@@ -206,19 +224,6 @@ footer a{margin-left:24px;white-space:nowrap}
   <p>Vues Instagram et TikTok additionnées, relevées le 28 décembre 2026.</p>
 </div></section>
 
-<section class="band" id="moi" aria-label="Qui je suis"><div class="in"><div class="call cols">
-  <img class="g" src="img/whos-calling.jpg" alt="Who's calling ? La cam de Kam, j'écoute ? Moi, c'est Kamila, créatrice UGC. Beauté, boucles et lifestyle : votre marque, mon regard.">
-  <img src="img/couverture.jpg" alt="Kamila assise, une basket dans chaque main">
-</div></div></section>
-
-<section class="band pale" id="boucles"><div class="in">
-  <div class="head"><h2>Mes boucles, ma peau</h2><p>Moi, c'est Kamila. Je montre vos produits sur de vraies boucles et une vraie peau.</p></div>
-  <div class="me cols">
-    <figure class="g"><img class="hair" src="img/boucles.jpg" alt="Kamila de profil, longues boucles brunes définies"><h3>Boucles 3B, volume, définition</h3><p>Du volume, de la longueur et une définition qui se voit à l'image. Idéal pour un wash day, un coiffant ou un avant et après.</p></figure>
-    <figure><img class="skin" src="img/peau.jpg" alt="Kamila de profil, cheveux attachés, peau nue"><h3>Texture, imperfections, marques</h3><p>De la texture, des boutons et des marques. Vos soins sont montrés sur une peau réelle.</p></figure>
-  </div>
-</div></section>
-
 <section class="band wine" id="marques"><div class="in">
   <div class="head"><h2>Ils m'ont fait confiance</h2><p class="plus">+20 accompagnées</p></div>
   <ul class="brands"><li>As I Am</li><li>Butter Be Kind</li><li>VONEL</li><li>NOUS anti-gaspi</li><li>Athena Art Café</li><li>Pitaya</li><li>No Limit</li><li>Séfia</li><li>Kartable</li><li>BAM Karaoke Box</li><li>Bart</li><li>Brique Machine</li></ul>
@@ -228,11 +233,23 @@ footer a{margin-left:24px;white-space:nowrap}
 <section class="band" id="offres"><div class="in">
   <div class="head"><h2>Mes offres</h2><p>Script, tournage et montage compris dans chaque pack.</p></div>
   <div class="packs cols">
-    <article class="pack"><h3>Pack Starter</h3><div class="price">200 €</div><ul><li>1 vidéo UGC</li><li>1 photo</li><li>Hook optimisé</li></ul><p>Pour tester un produit ou un concept.</p></article>
-    <article class="pack"><h3>Pack Growth</h3><div class="price">320 €</div><ul><li>3 vidéos UGC</li><li>3 photos lifestyle</li><li>Hooks variés</li><li>Angles marketing différents</li></ul><p>Pour identifier ce qui fonctionne le mieux.</p></article>
-    <article class="pack"><h3>Pack Scale</h3><div class="price">580 €</div><ul><li>5 vidéos UGC</li><li>5 photos lifestyle</li><li>Variations créatives</li><li>Approche stratégique</li></ul><p>Pour maximiser les performances.</p></article>
+    <article class="pack"><h3>Pack Starter</h3><p class="pour">Pour tester un produit ou un concept.</p><div class="price">200 €</div><p class="unite">au tarif à l’unité</p>
+      <ul><li><span>Vidéos UGC</span><b>1</b></li><li><span>Photos lifestyle</span><b>1</b></li><li><span>Script et montage</span><b>Inclus</b></li><li><span>Hook optimisé</span><b>Inclus</b></li></ul>
+      <a class="btn" href="#contact">Choisir</a></article>
+    <article class="pack"><h3>Pack Growth</h3><p class="pour">Pour identifier ce qui fonctionne le mieux.</p><div class="price">320 €</div><p class="unite">au lieu de 600 € à l’unité</p>
+      <ul><li><span>Vidéos UGC</span><b>3</b></li><li><span>Photos lifestyle</span><b>3</b></li><li><span>Script et montage</span><b>Inclus</b></li><li><span>Hooks variés</span><b>Inclus</b></li><li><span>Angles marketing différents</span><b>Inclus</b></li></ul>
+      <a class="btn" href="#contact">Choisir</a></article>
+    <article class="pack"><h3>Pack Scale</h3><p class="pour">Pour maximiser les performances.</p><div class="price">580 €</div><p class="unite">au lieu de 1 000 € à l’unité</p>
+      <ul><li><span>Vidéos UGC</span><b>5</b></li><li><span>Photos lifestyle</span><b>5</b></li><li><span>Script et montage</span><b>Inclus</b></li><li><span>Variations créatives</span><b>Inclus</b></li><li><span>Approche stratégique</span><b>Inclus</b></li></ul>
+      <a class="btn" href="#contact">Choisir</a></article>
   </div>
-  <div class="unit"><span>1 vidéo UGC de 15 à 60 s : <b>150 €</b></span><span>1 photo lifestyle : <b>50 €</b></span></div>
+  <h2 class="carte">À la carte</h2>
+  <div class="cols">
+    <div><h3>Création</h3><ul class="unit"><li><span>1 vidéo UGC, de 15 à 60 s</span><b>150 €</b></li><li><span>1 photo lifestyle</span><b>50 €</b></li><li><span>Reel, TikTok et story publiés sur mes comptes, pour un lieu à Paris</span><b>200 €</b></li></ul></div>
+    <div><h3>Publicité (ads)</h3><ul class="unit"><li><span>Droits publicitaires 3 mois, par vidéo</span><b>+ 60 €</b></li><li><span>Droits publicitaires 12 mois, par vidéo</span><b>+ 150 €</b></li><li><span>Publicité diffusée depuis mon compte</span><b>Sur devis</b></li><li><span>Exclusivité dans votre secteur, 3 mois</span><b>+ 30 %</b></li></ul></div>
+    <div><h3>Options</h3><ul class="unit"><li><span>Hook ou format supplémentaire</span><b>+ 40 €</b></li><li><span>Rushes bruts</span><b>+ 50 €</b></li><li><span>Retouche supplémentaire</span><b>+ 30 €</b></li></ul></div>
+  </div>
+  <p class="cond"><b>Toujours compris :</b> un aller-retour de retouches et l’utilisation sur vos réseaux pendant 3 mois, hors publicité.<br><b>Règlement :</b> prix hors taxes, paiement à 30 jours, acompte de 50 % pour un pack. <a href="#contact">Un autre besoin ? Demandez un devis.</a></p>
   <div class="steps"><ol class="cols">
     <li><h3>Vous m'envoyez le brief</h3><p>Le produit, l'objectif et la date dont vous avez besoin.</p></li>
     <li><h3>J'écris le hook et le script</h3><p>Un angle pensé pour votre marque et votre cliente.</p></li>
@@ -261,9 +278,8 @@ footer a{margin-left:24px;white-space:nowrap}
 <script>
 // Écrit en JavaScript classique (ES5) pour fonctionner sur les anciens iPad.
 (function(){
- var $=function(i){return document.getElementById(i)},une=$('une'),lecteur=$('lecteur'),film=$('film'),lien=$('fl'),retour=null;
+ var $=function(i){return document.getElementById(i)},lecteur=$('lecteur'),film=$('film'),lien=$('fl'),retour=null;
  function joue(v){var p=v.play();if(p&&p['catch'])p['catch'](function(){})}
- if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches))joue(une);
  function ouvre(a){
   var ig=a.getAttribute('data-ig');
   film.setAttribute('poster',a.querySelector('img').getAttribute('src'));
@@ -272,7 +288,7 @@ footer a{margin-left:24px;white-space:nowrap}
   $('fd').textContent=a.querySelector('small').textContent;
   lien.style.display=ig?'':'none';
   if(ig)lien.href='https://www.instagram.com/reel/'+ig+'/';
-  une.pause();retour=a;lecteur.className='ouvert';document.body.style.overflow='hidden';
+  retour=a;lecteur.className='ouvert';document.body.style.overflow='hidden';
   $('fermer').focus();joue(film);
  }
  function ferme(){
