@@ -14,7 +14,7 @@
 /* CSS classique, lisible sur les anciens iPad : pas de gap en flex, d'aspect-ratio, d'inset ni de dialog. */
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:#1a0505;color:#fff;font:400 17px/1.55 Jost,"Century Gothic",sans-serif;overflow-x:hidden}
+body{margin:0;background:#efeae2;color:#221d1a;font:400 17px/1.55 Jost,"Century Gothic",sans-serif;overflow-x:hidden}
 img,video{display:block;max-width:100%}
 h1,h2,h3,p,ul,ol,figure{margin:0;padding:0}
 ul,ol{list-style:none}
@@ -23,16 +23,17 @@ button{font:inherit;color:inherit;cursor:pointer;-webkit-appearance:none;appeara
 h1,h2,.name{font-family:"League Gothic",Oswald,"Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;line-height:.94}
 h2{font-size:58px;outline:none}
 h3{font-size:22px;font-weight:600;line-height:1.25}
-a:focus,button:focus{outline:3px solid #ffd58a;outline-offset:3px}
+a:focus,button:focus{outline:3px solid #a67c3d;outline-offset:3px}
 a:focus:not(:focus-visible),button:focus:not(:focus-visible){outline:none}
 .in{max-width:1240px;margin:0 auto;padding-left:20px;padding-right:20px}
 @media(min-width:700px){.in{padding-left:4vw;padding-right:4vw}h2{font-size:84px}}
 .btn{display:inline-block;min-height:50px;padding:13px 26px;border-radius:99px;border:1.5px solid currentColor;background:none;color:inherit;font:500 17px/1.3 Jost,"Century Gothic",sans-serif;text-align:center;text-decoration:none}
-.btn.or{background:#e9c583;border-color:#e9c583;color:#2a0506}
+.btn.or{background:#221d1a;border-color:#221d1a;color:#fff}
+#facade .btn.or{background:#fff;border-color:#fff;color:#221d1a}
 .row{margin:0 -12px -12px 0}.row .btn{margin:0 12px 12px 0}
 
 /* Barre du haut : accès direct pour les marques pressées */
-header{position:absolute;position:fixed;top:0;left:0;right:0;z-index:20;background:rgba(30,3,4,.86)}
+header{position:absolute;position:fixed;top:0;left:0;right:0;z-index:20;background:#fbf9f6;background:rgba(251,249,246,.95);border-bottom:1px solid rgba(166,124,61,.3)}
 header .in{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between;min-height:58px}
 .name{font-size:27px;letter-spacing:.02em;text-decoration:none;white-space:nowrap}
 nav{display:-webkit-flex;display:flex}
@@ -47,11 +48,11 @@ nav .plus{display:none}
 .js .etage.la{display:block}
 .fond{position:absolute;top:0;left:0;right:0;bottom:0;background-size:cover;background-position:50% 50%}
 .js .fond{position:fixed}
-.fond:after{content:"";position:absolute;top:0;left:0;right:0;bottom:0;background:rgba(22,3,4,.5);background:linear-gradient(rgba(22,3,4,.66),rgba(22,3,4,.12) 50%,rgba(22,3,4,.5))}
+.fond:after{content:"";position:absolute;top:0;left:0;right:0;bottom:0;background:rgba(251,249,246,.6);background:linear-gradient(rgba(251,249,246,.86),rgba(251,249,246,.5) 50%,rgba(251,249,246,.8))}
 .piece{position:relative;padding-top:100px;padding-bottom:130px}
 @media(min-width:700px){.piece{padding-top:130px}}
-.ou{font-size:19px;color:#ffd9a0;margin-bottom:6px}
-.tete{margin-bottom:34px;text-shadow:0 2px 18px rgba(0,0,0,.6)}
+.ou{font-size:19px;font-weight:500;color:#77561f;margin-bottom:6px}
+.tete{margin-bottom:34px;text-shadow:0 0 16px rgba(251,249,246,.9)}
 .tete p+h2+p,.tete h2+p{max-width:31em;margin-top:12px;font-size:19px}
 .suite{margin-top:56px}
 
@@ -61,7 +62,7 @@ nav .plus{display:none}
 .voile{position:absolute;top:0;left:0;right:0;bottom:0}
 
 #facade .plan{-webkit-transform-origin:50% 54%;transform-origin:50% 54%;-webkit-transition:-webkit-transform 1.7s ease-in;transition:transform 1.7s ease-in}
-.enseigne{position:absolute;left:30%;width:40%;top:14.4%;text-align:center;font:400 4.7em/1 "League Gothic","Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.05em;color:#f0d3a0;text-shadow:0 .03em .06em rgba(0,0,0,.6)}
+.enseigne{position:absolute;left:30%;width:40%;top:14.4%;text-align:center;font:400 4.7em/1 "League Gothic","Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.05em;color:#8a642a;text-shadow:0 .02em 0 #fff}
 h1.enseigne{margin:0}
 .seuil{position:absolute;left:37.85em;top:19.25em;width:24.2em;height:31.15em;background:#f6cf8c;background:radial-gradient(#fff3d2,#f2b765 60%,#8a4a1f);-webkit-perspective:60em;perspective:60em}
 .battant{position:absolute;top:0;height:100%;width:50%;background-size:100em 66.67em;-webkit-transition:-webkit-transform 1.2s ease-in-out;transition:transform 1.2s ease-in-out}
@@ -70,30 +71,30 @@ h1.enseigne{margin:0}
 .ouvre .battant.g{-webkit-transform:rotateY(78deg);transform:rotateY(78deg)}
 .ouvre .battant.d{-webkit-transform:rotateY(-78deg);transform:rotateY(-78deg)}
 .ouvre .plan{-webkit-transform:scale(3.4);transform:scale(3.4)}
-#facade .voile{pointer-events:none;background:linear-gradient(rgba(20,2,3,0) 55%,rgba(20,2,3,.82));-webkit-transition:opacity .6s;transition:opacity .6s}
+#facade .voile{pointer-events:none;background:linear-gradient(rgba(20,17,15,0) 55%,rgba(20,17,15,.82));-webkit-transition:opacity .6s;transition:opacity .6s}
 .hote{position:absolute;z-index:2;bottom:0;right:3vw;height:62vh;-webkit-transition:opacity .5s,-webkit-transform .8s;transition:opacity .5s,transform .8s}
 .hote img{height:100%;width:auto;max-width:none}
 .accueil{position:absolute;z-index:3;left:4vw;bottom:44px;width:34vw;max-width:400px;-webkit-transition:opacity .5s;transition:opacity .5s}
-.accueil p{font-size:21px;line-height:1.4;margin-bottom:20px;text-shadow:0 1px 12px #000}
+.accueil p{color:#fff;font-size:21px;line-height:1.4;margin-bottom:20px;text-shadow:0 1px 12px rgba(0,0,0,.7)}
 .ouvre .hote,.ouvre .accueil{opacity:0}
 .ouvre .hote{-webkit-transform:translateX(30%);transform:translateX(30%)}
-@media(max-width:699px){.hote{height:47vh;right:auto;left:50%;-webkit-transform:translateX(-50%);transform:translateX(-50%);bottom:148px}.accueil{left:0;width:100%;max-width:none;padding:0 20px;bottom:20px;text-align:center}.accueil p{font-size:18px;margin-bottom:14px}.enseigne{font-size:3.5em;top:14.8%}#facade .voile{background:linear-gradient(rgba(20,2,3,0) 50%,rgba(20,2,3,.95) 80%)}}
+@media(max-width:699px){.hote{height:47vh;right:auto;left:50%;-webkit-transform:translateX(-50%);transform:translateX(-50%);bottom:148px}.accueil{left:0;width:100%;max-width:none;padding:0 20px;bottom:20px;text-align:center}.accueil p{color:#fff;font-size:18px;margin-bottom:14px}.enseigne{font-size:3.5em;top:14.8%}#facade .voile{background:linear-gradient(rgba(20,17,15,0) 50%,rgba(20,17,15,.95) 80%)}}
 
 @media(min-width:700px) and (max-width:1000px){.hote{height:52vh}}
 #hall .vue{height:86vh;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch}
-.objet{position:absolute;-webkit-transform:translate(-50%,-50%);transform:translate(-50%,-50%);display:block;padding:9px 16px 9px 34px;border:1px solid #e9c583;border-radius:99px;background:rgba(38,4,6,.88);color:#fff;font:500 16px/1.25 Jost,sans-serif;white-space:nowrap;text-decoration:none}
-.objet:before{content:"";position:absolute;left:14px;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:#ffd58a;-webkit-animation:pouls 1.8s infinite;animation:pouls 1.8s infinite}
-@-webkit-keyframes pouls{0%{box-shadow:0 0 0 0 rgba(255,213,138,.8)}100%{box-shadow:0 0 0 14px rgba(255,213,138,0)}}
-@keyframes pouls{0%{box-shadow:0 0 0 0 rgba(255,213,138,.8)}100%{box-shadow:0 0 0 14px rgba(255,213,138,0)}}
-.objet:hover{background:#e9c583;color:#2a0506}
-.astuce{background:#260406;text-align:center;padding:12px 20px;font-size:16px;color:#ffd9a0}
+.objet{position:absolute;-webkit-transform:translate(-50%,-50%);transform:translate(-50%,-50%);display:block;padding:9px 16px 9px 34px;border:1px solid #c9a566;border-radius:99px;background:#fffdf9;background:rgba(255,253,249,.95);color:#221d1a;box-shadow:0 6px 18px rgba(74,60,46,.2);font:500 16px/1.25 Jost,sans-serif;white-space:nowrap;text-decoration:none}
+.objet:before{content:"";position:absolute;left:14px;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:#b98a45;-webkit-animation:pouls 1.8s infinite;animation:pouls 1.8s infinite}
+@-webkit-keyframes pouls{0%{box-shadow:0 0 0 0 rgba(185,138,69,.6)}100%{box-shadow:0 0 0 14px rgba(185,138,69,0)}}
+@keyframes pouls{0%{box-shadow:0 0 0 0 rgba(185,138,69,.6)}100%{box-shadow:0 0 0 14px rgba(185,138,69,0)}}
+.objet:hover{background:#221d1a;border-color:#221d1a;color:#fff}
+.astuce{background:#fbf9f6;text-align:center;padding:12px 20px;font-size:16px;color:#4a4038}
 @media(min-width:1000px){.astuce .doigt{display:none}}
 
-.papier{background:#f7f0ea;color:#2a0506}
-.appel{padding:32px 0 0}
+.papier{background:#fffdf9;color:#221d1a}
+.appel{padding:32px 0 0;background:#fff}
 .appel img{width:100%;max-width:860px;margin:0 auto}
 .recep{position:relative;background-size:cover;background-position:0 50%;overflow:hidden}
-.recep:before{content:"";position:absolute;top:0;left:0;right:0;bottom:0;background:rgba(30,3,4,.72)}
+.recep:before{content:"";position:absolute;top:0;left:0;right:0;bottom:0;background:rgba(251,249,246,.74)}
 .recep .in{position:relative;padding-top:70px}
 .recep .go{padding-bottom:34px}
 .recep .go>p{font-size:20px;margin:16px 0}
@@ -103,15 +104,15 @@ h1.enseigne{margin:0}
 
 /* Vidéos */
 .vids{display:-webkit-flex;display:flex;-webkit-flex-wrap:wrap;flex-wrap:wrap;margin:0 -8px -26px}
-.vid{position:relative;display:block;width:50%;padding:0 8px 26px;color:#fff;text-decoration:none}
+.vid{position:relative;display:block;width:50%;padding:0 8px 26px;color:#221d1a;text-decoration:none}
 .vid:nth-child(3):last-child{margin-left:25%}
 @media(min-width:700px){.vids{margin:0 -13px -26px}.vid{width:25%;padding:0 13px 26px}.vids.trois .vid{width:33.333%}.vid:nth-child(3):last-child{margin-left:0}.vids.trois{max-width:980px}}
-.shot{position:relative;display:block;padding-top:177.78%;overflow:hidden;border-radius:14px;border:2px solid #d8ac63;background:#3d0000;box-shadow:0 18px 40px rgba(0,0,0,.55)}
+.shot{position:relative;display:block;padding-top:177.78%;overflow:hidden;border-radius:14px;border:2px solid #c9a566;background:#ddd5c9;box-shadow:0 16px 34px rgba(74,60,46,.3)}
 .shot img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover}
 .play{position:absolute;left:50%;bottom:16px;margin-left:-25px;width:50px;height:50px;border-radius:50%;background:#fff;box-shadow:0 4px 16px rgba(0,0,0,.5)}
-.play:after{content:"";position:absolute;left:20px;top:16px;border-left:14px solid #3d0000;border-top:9px solid transparent;border-bottom:9px solid transparent}
-.vid b{display:block;margin-top:14px;font-weight:600;font-size:19px;line-height:1.25;text-shadow:0 1px 10px #000}
-.vid small{display:block;font-size:16px;line-height:1.4;margin-top:2px;text-shadow:0 1px 10px #000}
+.play:after{content:"";position:absolute;left:20px;top:16px;border-left:14px solid #221d1a;border-top:9px solid transparent;border-bottom:9px solid transparent}
+.vid b{display:block;margin-top:14px;font-weight:600;font-size:19px;line-height:1.25;text-shadow:0 0 10px #fbf9f6,0 0 4px #fbf9f6}
+.vid small{display:block;font-size:16px;line-height:1.4;margin-top:2px;text-shadow:0 0 10px #fbf9f6,0 0 4px #fbf9f6}
 /* spa : miroirs en arche */
 #spa .shot{border-radius:300px 300px 14px 14px;border-width:4px}
 /* dressing : portants */
@@ -141,32 +142,32 @@ h1.enseigne{margin:0}
 @media(min-width:700px){.moi{padding:40px}.moi .deux{display:-webkit-flex;display:flex;margin:0 -14px}.moi figure{-webkit-flex:1 1 0%;flex:1 1 0%;margin:24px 14px 0}.moi figure.g{-webkit-flex-grow:1.6;flex-grow:1.6}.moi img{height:40vw;max-height:500px}}
 
 /* livre d'or */
-.livre{border-radius:14px;box-shadow:0 24px 70px rgba(0,0,0,.6);overflow:hidden}
+.livre{border-radius:14px;box-shadow:0 20px 60px rgba(74,60,46,.28);overflow:hidden}
 .page{padding:30px 22px}
 .page h2{font-size:52px}
-.page .plus20{font:400 32px/1.1 "League Gothic","Arial Narrow",sans-serif;text-transform:uppercase;margin:4px 0 18px;color:#8a2b2f}
+.page .plus20{font:400 32px/1.1 "League Gothic","Arial Narrow",sans-serif;text-transform:uppercase;margin:4px 0 18px;color:#8d6a34}
 .noms{font:400 38px/1.12 "League Gothic","Arial Narrow",sans-serif;text-transform:uppercase}
-.noms li{display:inline-block;margin-right:.45em}.noms li:nth-child(even){color:#8a2b2f}
-.vues li{padding:14px 0;border-bottom:1px solid #d6c3b9}
-.vues b{display:block;font:400 68px/1 "League Gothic","Arial Narrow",sans-serif;color:#3d0000}
+.noms li{display:inline-block;margin-right:.45em}.noms li:nth-child(even){color:#8d6a34}
+.vues li{padding:14px 0;border-bottom:1px solid #ddd5c9}
+.vues b{display:block;font:400 68px/1 "League Gothic","Arial Narrow",sans-serif;color:#221d1a}
 .vues+p{font-size:15px;margin-top:14px}
-.valeurs{margin-top:24px;padding-top:16px;border-top:1.5px solid #3d0000}
+.valeurs{margin-top:24px;padding-top:16px;border-top:1.5px solid #221d1a}
 .valeurs li{display:inline-block;margin-right:22px;font-size:18px}
-@media(min-width:700px){.livre{display:-webkit-flex;display:flex}.page{-webkit-flex:1 1 0%;flex:1 1 0%;padding:44px}.page+.page{border-left:1px solid #d6c3b9;box-shadow:inset 34px 0 34px -30px rgba(60,20,10,.45)}.noms{font-size:46px}}
+@media(min-width:700px){.livre{display:-webkit-flex;display:flex}.page{-webkit-flex:1 1 0%;flex:1 1 0%;padding:44px}.page+.page{border-left:1px solid #ddd5c9;box-shadow:inset 34px 0 34px -30px rgba(74,60,46,.25)}.noms{font-size:46px}}
 
 /* carte des tarifs */
-.carton{border-radius:16px;padding:28px 18px;box-shadow:0 24px 70px rgba(0,0,0,.6)}
+.carton{border-radius:16px;padding:28px 18px;box-shadow:0 20px 60px rgba(74,60,46,.28)}
 @media(min-width:700px){.carton{padding:44px 40px}}
 .cols>*{margin-bottom:28px}.cols>:last-child{margin-bottom:0}
 @media(min-width:701px){.cols{display:-webkit-flex;display:flex;margin:0 -16px}.cols>*{-webkit-flex:1 1 0%;flex:1 1 0%;margin:0 16px}}
 .packs>*{margin-bottom:16px}
-.pack{border:1.5px solid #d6c3b9;border-radius:14px;padding:28px 24px;background:#fffaf6}
-.pack:nth-child(3){background:#3d0000;border-color:#3d0000;color:#fff}
+.pack{border:1.5px solid #ddd5c9;border-radius:14px;padding:28px 24px;background:#fff}
+.pack:nth-child(3){background:#221d1a;border-color:#221d1a;color:#fff}
 .pack h3{font-size:24px}
 .pack .pour{font-size:16px;margin-top:4px}
 .pack .price{font:400 84px/1 "League Gothic","Arial Narrow",sans-serif;margin-top:20px}
 .pack .unite{font-size:15px;margin-bottom:20px;opacity:.8}
-.pack li,.unit li{display:-webkit-flex;display:flex;-webkit-justify-content:space-between;justify-content:space-between;padding:10px 0;border-top:1px solid #d6c3b9}
+.pack li,.unit li{display:-webkit-flex;display:flex;-webkit-justify-content:space-between;justify-content:space-between;padding:10px 0;border-top:1px solid #ddd5c9}
 .pack:nth-child(3) li{border-color:rgba(255,255,255,.28)}
 .pack li b,.unit li b,.unit a{font-weight:600;margin-left:12px;white-space:nowrap;-webkit-flex-shrink:0;flex-shrink:0}
 .pack .btn{display:block;margin-top:22px}
@@ -176,24 +177,24 @@ h1.enseigne{margin:0}
 .unit{margin-top:12px}
 .unit li{font-size:16px;line-height:1.4}
 .cond{margin-top:32px;font-size:16px}
-.unit li:last-child{border-bottom:1px solid #d6c3b9}
-.steps{margin-top:56px;border-top:1.5px solid #3d0000;padding-top:28px}
+.unit li:last-child{border-bottom:1px solid #ddd5c9}
+.steps{margin-top:56px;border-top:1.5px solid #221d1a;padding-top:28px}
 
 
 
 .plusloin{margin-top:54px}
 
 /* ascenseur */
-#lift{display:none;position:fixed;z-index:15;right:16px;bottom:16px;padding:8px 22px 8px 8px;border:0;border-radius:99px;background:#e9c583;color:#2a0506;font-weight:600;box-shadow:0 8px 28px rgba(0,0,0,.55)}
+#lift{display:none;position:fixed;z-index:15;right:16px;bottom:16px;padding:8px 22px 8px 8px;border:0;border-radius:99px;background:#221d1a;color:#fff;font-weight:600;box-shadow:0 8px 28px rgba(74,60,46,.4)}
 .js #lift.vu{display:block}
-#lift span{display:inline-block;width:42px;height:42px;margin-right:10px;border-radius:50%;background:#3d0000;color:#ffd58a;font:400 27px/42px "League Gothic","Arial Narrow",sans-serif;text-align:center;vertical-align:middle}
-#cabine,#lecteur{display:none;position:fixed;top:0;left:0;right:0;bottom:0;z-index:40;background:#1c0203;background:rgba(20,2,3,.9);overflow-y:auto;-webkit-overflow-scrolling:touch}
+#lift span{display:inline-block;width:42px;height:42px;margin-right:10px;border-radius:50%;background:#e6c491;color:#221d1a;font:400 27px/42px "League Gothic","Arial Narrow",sans-serif;text-align:center;vertical-align:middle}
+#cabine,#lecteur{display:none;position:fixed;top:0;left:0;right:0;bottom:0;z-index:40;background:#ece7df;background:rgba(236,231,223,.94);overflow-y:auto;-webkit-overflow-scrolling:touch}
 #cabine.ouvert,#lecteur.ouvert{display:block}
-.panneau{position:relative;max-width:430px;margin:5vh auto;padding:20px 22px 26px;border-radius:18px;background:#c79a55;background:linear-gradient(115deg,#8f662d,#e6c283 22%,#c0914a 48%,#f0d39a 70%,#98702f);color:#2a0506;box-shadow:0 30px 80px #000,inset 0 0 0 2px rgba(255,240,205,.5)}
+.panneau{position:relative;max-width:430px;margin:5vh auto;padding:20px 22px 26px;border-radius:18px;background:#fffdf9;color:#221d1a;box-shadow:0 24px 70px rgba(74,60,46,.35),inset 0 0 0 1.5px #c9a566}
 .panneau h2{font-size:44px}
 .panneau a{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;padding:6px 0;text-decoration:none;line-height:1.25}
-.panneau a span{-webkit-flex:none;flex:none;width:54px;height:54px;margin-right:16px;border-radius:50%;background:#2a0506;color:#ffd58a;font:400 32px/54px "League Gothic","Arial Narrow",sans-serif;text-align:center;box-shadow:0 0 0 3px #f6dfb0,0 4px 10px rgba(0,0,0,.5)}
-.panneau a:hover span,.panneau a.ici span{background:#ffe9bd;color:#3d0000;box-shadow:0 0 0 3px #fff,0 0 22px #ffe9bd}
+.panneau a span{-webkit-flex:none;flex:none;width:54px;height:54px;margin-right:16px;border-radius:50%;background:#f3e4c8;color:#221d1a;font:400 32px/54px "League Gothic","Arial Narrow",sans-serif;text-align:center;box-shadow:0 0 0 2px #c9a566,0 4px 10px rgba(74,60,46,.25)}
+.panneau a:hover span,.panneau a.ici span{background:#221d1a;color:#fff}
 .panneau b{display:block;font-size:19px;font-weight:600}
 .panneau small{font-size:15px}
 .fermer{display:block;margin-left:auto;min-height:44px;padding:0 6px;background:none;border:0;font-weight:500}
@@ -201,17 +202,17 @@ h1.enseigne{margin:0}
 
 #portes{display:none;position:fixed;z-index:60;top:0;left:0;right:0;bottom:0;overflow:hidden}
 #portes.on{display:block}
-.porte{position:absolute;top:0;bottom:0;width:50.2%;background-color:#a87a3a;background-image:url(img/porte.svg);background-size:100% 100%;-webkit-transition:-webkit-transform .6s cubic-bezier(.6,0,.3,1);transition:transform .6s cubic-bezier(.6,0,.3,1)}
+.porte{position:absolute;top:0;bottom:0;width:50.2%;background-color:#a87a3a;background-image:url(img/porte.svg?v=2);background-size:100% 100%;-webkit-transition:-webkit-transform .6s cubic-bezier(.6,0,.3,1);transition:transform .6s cubic-bezier(.6,0,.3,1)}
 .porte.g{left:0;-webkit-transform:translateX(-101%);transform:translateX(-101%)}
 .porte.d{right:0;-webkit-transform:translateX(101%) scaleX(-1);transform:translateX(101%) scaleX(-1)}
 .ferme .porte.g{-webkit-transform:none;transform:none}.ferme .porte.d{-webkit-transform:scaleX(-1);transform:scaleX(-1)}
-.cadran{position:absolute;left:50%;top:14%;width:132px;margin-left:-66px;padding:10px 0;border-radius:14px;background:#1c0203;color:#ffd58a;border:3px solid #f0d39a;text-align:center;font:400 84px/1 "League Gothic","Arial Narrow",sans-serif;opacity:0;-webkit-transition:opacity .25s;transition:opacity .25s}
+.cadran{position:absolute;left:50%;top:14%;width:132px;margin-left:-66px;padding:10px 0;border-radius:14px;background:#fffdf9;color:#221d1a;border:3px solid #c9a566;text-align:center;font:400 84px/1 "League Gothic","Arial Narrow",sans-serif;opacity:0;-webkit-transition:opacity .25s;transition:opacity .25s}
 .ferme .cadran{opacity:1}
 
-#lecteur{z-index:50;background:rgba(20,2,3,.97)}
+#lecteur{z-index:50;background:#1a1715;background:rgba(26,23,21,.97);color:#fff}
 .boite{max-width:420px;margin:0 auto;padding:6px 14px 24px}
 #film{width:100%;height:68vh;background:#000}
-#lecteur p{margin:4px 0 14px;color:#d6c3b9}#lecteur h3{margin-top:14px}
+#lecteur p{margin:4px 0 14px;color:#ddd5c9}#lecteur h3{margin-top:14px}
 @media(prefers-reduced-motion:reduce){*,*:before{-webkit-animation:none!important;animation:none!important;-webkit-transition:none!important;transition:none!important}}
 </style>
 </head>
@@ -224,8 +225,8 @@ h1.enseigne{margin:0}
 <main>
 <section class="etage" id="facade">
   <div class="vue">
-    <div class="plan" style="background-image:url(img/facade.jpg)">
-      <div class="seuil"><div class="battant g" style="background-image:url(img/facade.jpg)"></div><div class="battant d" style="background-image:url(img/facade.jpg)"></div></div>
+    <div class="plan" style="background-image:url(img/facade.jpg?v=2)">
+      <div class="seuil"><div class="battant g" style="background-image:url(img/facade.jpg?v=2)"></div><div class="battant d" style="background-image:url(img/facade.jpg?v=2)"></div></div>
       <h1 class="enseigne">Kamila</h1>
     </div>
     <div class="voile"></div>
@@ -236,7 +237,7 @@ h1.enseigne{margin:0}
 
 <section class="etage" id="hall" data-n="0">
   <div class="vue" data-glisse>
-    <div class="plan" style="background-image:url(img/hall.jpg)">
+    <div class="plan" style="background-image:url(img/hall.jpg?v=2)">
       <a class="objet" style="left:21%;top:39%" href="#moi">Décrocher le téléphone</a>
       <a class="objet" style="left:14%;top:60%" href="#contact">Sonner à la réception</a>
       <a class="objet appelle" style="left:50%;top:47%" href="#spa">Prendre l’ascenseur</a>
@@ -246,7 +247,7 @@ h1.enseigne{margin:0}
   </div>
   <p class="astuce">Touchez un objet pour commencer la visite<span class="doigt">, et faites glisser pour regarder autour</span>.</p>
   <div class="papier appel" id="moi"><h2 style="position:absolute;left:-9999px">À propos</h2><img src="../img/whos-calling.jpg" alt="Who's calling ? La cam de Kam, j'écoute ? Moi, c'est Kamila, créatrice UGC. Beauté, boucles et lifestyle : votre marque, mon regard."></div>
-  <div class="recep" id="contact" style="background-image:url(img/reception.jpg)"><div class="in">
+  <div class="recep" id="contact" style="background-image:url(img/reception.jpg?v=2)"><div class="in">
     <div class="go"><p class="ou">La réception</p><h2>Contactez-moi</h2>
     <p>Parlez-moi de votre marque et de ce que vous voulez montrer.</p>
     <a class="mail" href="mailto:kamilaf.ugc@gmail.com">kamilaf.ugc@gmail.com</a>
@@ -260,7 +261,7 @@ h1.enseigne{margin:0}
   </div></div>
 </section>
 
-<section class="etage" id="spa" data-n="1"><div class="fond" style="background-image:url(img/spa.jpg)"></div>
+<section class="etage" id="spa" data-n="1"><div class="fond" style="background-image:url(img/spa.jpg?v=2)"></div>
   <div class="piece in">
     <div class="tete"><p class="ou">1er étage, le spa</p><h2>Beauté et cheveux</h2><p>Vos soins filmés sur de vraies boucles 3B et une vraie peau.</p></div>
     <div class=""><div class="vids trois">
@@ -276,7 +277,7 @@ h1.enseigne{margin:0}
   </div>
 </section>
 
-<section class="etage" id="dressing" data-n="2"><div class="fond" style="background-image:url(img/dressing.jpg)"></div>
+<section class="etage" id="dressing" data-n="2"><div class="fond" style="background-image:url(img/dressing.jpg?v=2)"></div>
   <div class="piece in">
     <div class="tete"><p class="ou">2e étage, le dressing</p><h2>Mode, produits et événements</h2></div>
     <div class="portant"><div class="vids">
@@ -289,7 +290,7 @@ h1.enseigne{margin:0}
   </div>
 </section>
 
-<section class="etage" id="restaurant" data-n="3"><div class="fond" style="background-image:url(img/restaurant.jpg)"></div>
+<section class="etage" id="restaurant" data-n="3"><div class="fond" style="background-image:url(img/restaurant.jpg?v=2)"></div>
   <div class="piece in">
     <div class="tete"><p class="ou">3e étage, le restaurant</p><h2>Food</h2></div>
     <div class=""><div class="vids trois">
@@ -301,7 +302,7 @@ h1.enseigne{margin:0}
   </div>
 </section>
 
-<section class="etage" id="marques" data-n="4"><div class="fond" style="background-image:url(img/salon.jpg)"></div>
+<section class="etage" id="marques" data-n="4"><div class="fond" style="background-image:url(img/salon.jpg?v=2)"></div>
   <div class="piece in">
     <div class="tete"><p class="ou">4e étage, le salon</p><h2>Le livre d’or</h2></div>
     <div class="livre papier">
@@ -317,7 +318,7 @@ h1.enseigne{margin:0}
   </div>
 </section>
 
-<section class="etage" id="rooftop" data-n="5"><div class="fond" style="background-image:url(img/rooftop.jpg)"></div>
+<section class="etage" id="rooftop" data-n="5"><div class="fond" style="background-image:url(img/rooftop.jpg?v=2)"></div>
   <div class="piece in">
     <div class="tete"><p class="ou">5e étage, le rooftop</p><h2>Sorties et bonnes adresses</h2></div>
     <div class=""><div class="vids">
@@ -330,7 +331,7 @@ h1.enseigne{margin:0}
   </div>
 </section>
 
-<section class="etage" id="offres" data-n="C"><div class="fond" style="background-image:url(img/reception.jpg)"></div>
+<section class="etage" id="offres" data-n="C"><div class="fond" style="background-image:url(img/reception.jpg?v=2)"></div>
   <div class="piece in">
     <div class="tete"><p class="ou">Rez-de-chaussée, la conciergerie</p><h2>Mes offres</h2><p>Script, tournage et montage compris dans chaque pack.</p></div>
     <div class="carton papier">
