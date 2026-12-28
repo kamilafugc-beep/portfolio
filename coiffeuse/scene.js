@@ -120,8 +120,8 @@ window.Coiffeuse=function(toile,pret){
   pose(new T.ExtrudeBufferGeometry(cadre,{depth:.05,bevelEnabled:true,bevelThickness:.016,bevelSize:.014,bevelSegments:5,curveSegments:60}),or,0,.05,-.025,miroir);
   pose(new T.ExtrudeBufferGeometry(arche(1,1.59),{depth:.02,bevelEnabled:false,curveSegments:60}),noir,0,.05,-.045,miroir);
   var g=new T.ShapeBufferGeometry(arche(.91,1.49),60),uv=g.attributes.uv,i;
-  for(i=0;i<uv.count;i++)uv.setXY(i,uv.getX(i)/(1.49*700/1024)+.5,uv.getY(i)/1.49);
-  pose(g,new T.MeshBasicMaterial({map:image('img/reflet.jpg?v=2'),toneMapped:false}),0,.105,0,miroir,true);
+  for(i=0;i<uv.count;i++)uv.setXY(i,uv.getX(i)/(1.49*860/1258)+.5,uv.getY(i)/1.49);
+  pose(g,new T.MeshBasicMaterial({map:image('img/reflet.jpg?v=3'),toneMapped:false}),0,.105,0,miroir,true);
   // Biseau et éclat du verre
   pose(g.clone(),new T.MeshPhysicalMaterial({color:0x000000,roughness:.04,metalness:0,clearcoat:1,transparent:true,opacity:.05,blending:T.AdditiveBlending,depthWrite:false}),0,.105,.006,miroir,true).receiveShadow=false;
   pose(boite(.62,.05,.2,.022,.01),or,0,.028,0,miroir);

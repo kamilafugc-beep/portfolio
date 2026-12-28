@@ -7,7 +7,7 @@
 <meta name="description" content="Créatrice UGC beauté, boucles et lifestyle à Paris. Votre marque, mon regard.">
 <meta property="og:title" content="Kamila Fahimate, créatrice UGC">
 <meta property="og:description" content="Créatrice UGC beauté, boucles et lifestyle à Paris. Votre marque, mon regard.">
-<meta property="og:image" content="https://kamilafugc-beep.github.io/portfolio/coiffeuse/img/paysage.jpg?v=2">
+<meta property="og:image" content="https://kamilafugc-beep.github.io/portfolio/coiffeuse/img/paysage.jpg?v=3">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=League+Gothic&display=swap" rel="stylesheet">
 <style>
@@ -86,7 +86,6 @@ nav .plus{display:none}
 .fiche>h2+p{font-size:19px;margin-top:10px}
 .fiche>.photo{width:100%;border-radius:14px;margin-top:22px}
 .fiche>h3{margin-top:28px}
-.paire{display:-webkit-flex;display:flex;margin:12px -6px 0}.paire span{display:block;-webkit-flex:1 1 0%;flex:1 1 0%;padding:0 6px}.paire img{width:100%;height:240px;object-fit:cover;border-radius:14px}
 .duo{display:-webkit-flex;display:flex;margin-top:24px;-webkit-align-items:center;align-items:center}
 .duo img{width:42%;-webkit-flex:none;flex:none;margin-right:22px}
 .duo p+p{margin-top:12px}
@@ -107,7 +106,21 @@ nav .plus{display:none}
 .vues li{padding:12px 0;border-bottom:1px solid #ddd5c9}
 .vues b{display:block;font:400 62px/1 "League Gothic","Arial Narrow",sans-serif;color:#221d1a}
 .vues+p{font-size:15px;margin-top:12px}
-.valeurs{margin-top:28px}.valeurs li{display:inline-block;margin-right:22px;font-size:18px}
+/* À propos */
+.geant{font-size:78px;font-size:clamp(66px,20vw,104px);line-height:.96}
+.fiche .chapo{font-size:21px;line-height:1.4;margin-top:14px;max-width:24em}
+.bord{width:-webkit-calc(100% + 40px);width:calc(100% + 40px);max-width:none;margin:26px -20px 0}
+.large .bord{width:-webkit-calc(100% + 80px);width:calc(100% + 80px);margin-left:-40px;margin-right:-40px}
+.devise{font:400 60px/.92 "League Gothic","Arial Narrow",sans-serif;text-transform:uppercase;margin-top:40px}.devise span{display:block;color:#8d6a34}
+.recit{font-size:19px;line-height:1.6;margin-top:18px;max-width:30em}
+.valeurs{position:relative;margin-top:52px}
+.valeurs li{position:relative;padding:11px 0 9px;border-top:1px solid #ddd5c9;font:400 42px/1 "League Gothic","Arial Narrow",sans-serif;text-transform:uppercase}
+.valeurs li:last-child{border-bottom:1px solid #ddd5c9}.valeurs h3{margin-bottom:14px}
+.valeurs img{position:absolute;z-index:1;right:0;bottom:0;width:43%;max-width:230px}
+.appel{margin:0 -20px;padding:44px 20px 48px;background:#221d1a;color:#fff;font-size:21px}
+.large .appel{margin:0 -40px;padding-left:40px;padding-right:40px}
+.qui{font:400 74px/.9 "League Gothic","Arial Narrow",sans-serif;text-transform:uppercase;margin-bottom:10px}
+.appel .btn{margin-top:22px;background:#fff;border-color:#fff;color:#221d1a}
 .mail{display:inline-block;font-size:23px;font-weight:500;margin:22px 0}
 #offres .packs{margin-top:22px}
 .packs>*{margin-bottom:16px}
@@ -150,7 +163,7 @@ nav .plus{display:none}
 </header>
 <main>
 <div id="scene">
-  <img id="secours" src="img/paysage.jpg?v=2" alt="Une coiffeuse blanche en marbre devant un mur à moulures, avec un miroir où apparaît Kamila, un téléphone, une brosse, un pot de crème, un parfum et une carte des tarifs">
+  <img id="secours" src="img/paysage.jpg?v=3" alt="Une coiffeuse blanche en marbre devant un mur à moulures, avec un miroir où apparaît Kamila, un téléphone, une brosse, un pot de crème, un parfum et une carte des tarifs">
   <canvas id="toile" aria-hidden="true"></canvas>
   <div class="intro" id="intro"><h1><span>Kamila</span> <span>Fahimate</span></h1><p>Créatrice UGC beauté, boucles et lifestyle à Paris. Votre marque, mon regard.</p><a class="btn or" href="#videos">Voir mes vidéos</a></div>
   <i class="point" id="p-propos"></i><i class="point" id="p-contact"></i><i class="point" id="p-boucles"></i><i class="point" id="p-peau"></i><i class="point" id="p-marques"></i><i class="point" id="p-offres"></i><i class="point" id="p-videos"></i>
@@ -158,17 +171,21 @@ nav .plus{display:none}
 </div>
 
 <section class="fiche" id="propos" data-t="À propos"><a class="retour" href="#accueil">Retour à la coiffeuse</a>
-<h2>Moi, c'est Kamila</h2><p>Créatrice UGC beauté, boucles et lifestyle à Paris. Votre marque, mon regard.</p>
-<img class="photo" src="img/sourire.jpg" alt="Kamila souriante de dos, boucles brunes, au bord de la mer au coucher du soleil">
-<img class="photo" src="../img/whos-calling.jpg" alt="Who's calling ? La cam de Kam, j'écoute ? Moi, c'est Kamila, créatrice UGC. Beauté, boucles et lifestyle : votre marque, mon regard.">
-<div class="duo"><picture><source srcset="../hotel/img/kamila-baskets.webp" type="image/webp"><img src="../hotel/img/kamila-baskets.png" alt="Kamila assise, une basket dans chaque main" style="width:100%"></picture><div class="valeurs" style="margin-top:0"><h3>Mes valeurs</h3><ul><li>Originalité</li><li>Authenticité</li><li>Engagement</li><li>Créativité</li></ul></div></div>
+<h2 class="geant">Moi, c'est Kamila</h2>
+<p class="chapo">Créatrice UGC beauté, boucles et lifestyle à Paris.</p>
+<img class="bord" src="img/boucles-mer.jpg" alt="Kamila face à l'objectif, les mains dans ses boucles, au bord de la mer">
+<p class="devise">Votre marque, <span>mon regard.</span></p>
+<p class="recit">Je filme vos produits dans la vraie vie : un wash day, une routine skincare, un café, une adresse à Paris. Mes boucles 3B et ma peau, je les montre telles qu'elles sont.</p>
+<div class="valeurs"><h3>Mes valeurs</h3><picture><source srcset="../hotel/img/kamila-baskets.webp" type="image/webp"><img src="../hotel/img/kamila-baskets.png" alt="Kamila assise, une basket dans chaque main"></picture>
+<ul><li>Originalité</li><li>Authenticité</li><li>Engagement</li><li>Créativité</li></ul></div>
+<div class="appel"><p class="qui">Who's calling ?</p><p>La cam de Kam, j'écoute ?</p><a class="btn" href="#contact">Décrocher</a></div>
 <p class="suite"><a class="btn" href="#boucles">Voir mes boucles</a></p>
 </section>
 
 <section class="fiche" id="boucles" data-t="Mes boucles"><a class="retour" href="#accueil">Retour à la coiffeuse</a>
 <h2>Mes boucles</h2><p>Du volume, de la longueur et une définition qui se voit à l'image. Idéal pour un wash day, un coiffant ou un avant et après.</p>
-<img class="photo" src="img/boucles-mer.jpg" alt="Kamila face à l'objectif, les mains dans ses boucles, au bord de la mer">
-<div class="paire"><span><img src="../img/boucles.jpg" alt="Kamila de profil, longues boucles brunes définies"></span><span><img src="img/lys.jpg" alt="Kamila de profil, boucles longues, avec un grand bouquet de lys blancs"></span></div><h3>Boucles 3B, volume, définition</h3><div class="vids"><a class="vid" href="../video/asiam.mp4" data-ig="DetSBXINDPh"><span class="shot"><img src="../img/asiam.jpg" alt="" loading="lazy"><span class="play"></span></span><b>As I Am</b><small>Mes boucles avec la gamme Long & Luxe</small></a><a class="vid" href="../video/texture.mp4" data-ig="DbxR1UghumH"><span class="shot"><img src="../img/texture.jpg" alt="" loading="lazy"><span class="play"></span></span><b>HASK Curl Care</b><small>Wash day, de la mousse aux boucles</small></a></div>
+<img class="photo" src="img/lys.jpg" alt="Kamila de profil, boucles longues, avec un grand bouquet de lys blancs">
+<img class="photo" style="margin-top:12px" src="../img/boucles.jpg" alt="Kamila de profil, longues boucles brunes définies"><h3>Boucles 3B, volume, définition</h3><div class="vids"><a class="vid" href="../video/asiam.mp4" data-ig="DetSBXINDPh"><span class="shot"><img src="../img/asiam.jpg" alt="" loading="lazy"><span class="play"></span></span><b>As I Am</b><small>Mes boucles avec la gamme Long & Luxe</small></a><a class="vid" href="../video/texture.mp4" data-ig="DbxR1UghumH"><span class="shot"><img src="../img/texture.jpg" alt="" loading="lazy"><span class="play"></span></span><b>HASK Curl Care</b><small>Wash day, de la mousse aux boucles</small></a></div>
 <p class="suite"><a class="btn" href="#peau">Passer au skincare</a></p>
 </section>
 
@@ -250,7 +267,7 @@ nav .plus{display:none}
 </main>
 <div id="lecteur" role="dialog" aria-modal="true" aria-label="Lecture de la vidéo"><div class="boite"><button class="fermer" id="fermer" type="button">Fermer</button><video id="film" controls playsinline webkit-playsinline></video><h3 id="ft"></h3><p id="fd"></p><a class="btn" id="fl" rel="noopener">Voir sur Instagram</a></div></div>
 <script src="three.min.js"></script>
-<script src="scene.js?v=2"></script>
+<script src="scene.js?v=3"></script>
 <script>
 // JavaScript classique (ES5). L'adresse (#boucles, #offres…) choisit l'objet ouvert ; sans 3D, l'image de secours prend le relais.
 (function(){
@@ -279,7 +296,7 @@ nav .plus{display:none}
   var L=window.innerWidth,H=window.innerHeight,z=libre(),t=large?'paysage':'portrait',r=REPERES[t];
   if(la)return;
   var k=Math.max(Math.min(z.l/r.zl,z.h/r.zh),L/r.l,H/r.h),l=r.l*k,h=r.h*k,x=Math.min(0,Math.max(L-l,z.x+z.l/2-l*r.cx)),y=Math.min(0,Math.max(H-h,z.y+z.h/2-h*r.cy));
-  if(secours.getAttribute('data-t')!==t){secours.setAttribute('data-t',t);secours.src='img/'+t+'.jpg?v=2'}
+  if(secours.getAttribute('data-t')!==t){secours.setAttribute('data-t',t);secours.src='img/'+t+'.jpg?v=3'}
   secours.style.left=x+'px';secours.style.top=y+'px';secours.style.width=l+'px';secours.style.height=h+'px';
   if(!(scene&&scene.vu)&&!la)noms.forEach(function(n){place(n,x+r[n][0]*l/100,y+r[n][1]*h/100)});
  }
