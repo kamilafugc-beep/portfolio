@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Kamila, créatrice UGC</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Créatrice UGC beauté, boucles et lifestyle à Paris. Votre marque, mon regard.">
+<meta property="og:title" content="Kamila, créatrice UGC">
+<meta property="og:description" content="Créatrice UGC beauté, boucles et lifestyle à Paris. Votre marque, mon regard.">
+<meta property="og:image" content="https://kamilafugc-beep.github.io/portfolio/stylo/img/partage.jpg">
+<script>document.documentElement.className='js'</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500&family=Libre+Caslon+Display&family=WindSong:wght@500&display=swap" rel="stylesheet">
+<style>
+/* CSS volontairement classique : lisible sur les anciens iPad (pas de gap en flex, d'aspect-ratio, d'inset ni de dialog). */
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;background:#fff}
+body{margin:0;background:#fdfcfc url(img/papier.jpg) 0 0/240px;color:#2b0a12;font:400 18px/1.55 Jost,"Century Gothic",Futura,sans-serif;overflow-x:hidden}
+@supports(overflow:clip){body{overflow-x:clip}}
+img,video,svg{display:block;max-width:100%}
+h1,h2,h3,p,ul,ol,figure{margin:0;padding:0}ul,ol{list-style:none}
+a{color:inherit}
+h3{font-size:19px;font-weight:500;line-height:1.3}
+.gros{font-family:"Libre Caslon Display","Big Caslon",Didot,Georgia,serif;font-weight:400;letter-spacing:-.02em;line-height:1}
+/* Titres écrits au stylo */
+h2{font:500 43px/1.5 WindSong,"Snell Roundhand",cursive;color:#8f0f2e;margin-left:-4px;white-space:nowrap}
+h2 span{display:inline-block;vertical-align:top;padding:0 .12em}
+@media(min-width:700px){h2{font-size:72px;font-size:clamp(66px,7.4vw,116px)}}
+a:focus,button:focus{outline:2px solid #8f0f2e;outline-offset:4px}
+a:focus:not(:focus-visible),button:focus:not(:focus-visible){outline:none}
+.in{padding-left:28px;padding-right:28px}
+@media(min-width:700px){.in{padding-left:8vw;padding-right:8vw}}
+.sec{padding-top:110px;padding-bottom:20px}
+@media(min-width:900px){.sec{padding-top:190px;padding-bottom:30px}}
+.btn{display:inline-block;padding:12px 26px;border:1.5px solid #8f0f2e;border-radius:99px;background:none;color:#8f0f2e;font:500 18px/1.4 Jost,"Century Gothic",sans-serif;text-decoration:none;cursor:pointer;-webkit-appearance:none;appearance:none;margin:0 10px 12px 0}
+.btn.plein,.btn:hover{background:#8f0f2e;color:#fff}.btn.plein:hover{background:#2b0a12;border-color:#2b0a12}
+
+header{position:-webkit-sticky;position:sticky;top:0;z-index:9;height:60px;background:#fff;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between}
+header.in{padding-left:20px;padding-right:20px}@media(min-width:700px){header.in{padding-left:4vw;padding-right:4vw}}
+header a{text-decoration:none;line-height:44px;white-space:nowrap}
+header .k{font:500 27px/60px WindSong,cursive;color:#8f0f2e;padding-right:10px}
+nav a{margin-left:18px}nav a:hover{text-decoration:underline}
+nav .plus{display:none}
+@media(min-width:700px){nav a{margin-left:36px}nav .plus{display:inline}}
+
+main{position:relative;overflow:hidden}
+#traits{position:absolute;z-index:1;top:0;left:0;width:100%;height:0;pointer-events:none}
+#traits svg{position:absolute;top:0;left:0;width:100%;height:10px;max-width:none;overflow:visible}
+main .dessus{position:relative;z-index:2}
+#stylo{display:none;position:absolute;z-index:5;top:0;left:0;width:150px;pointer-events:none;will-change:transform}
+.js #stylo{display:block}
+/* la pointe de la plume est à 7,4 % et 94 % de l'image */
+#stylo{margin:-172px 0 0 -11px}
+@media(min-width:700px){#stylo{width:230px;margin:-268px 0 0 -17px}}@media(min-width:900px){h2 br.tel{display:none}}
+
+#accueil{position:relative;height:620px;height:calc(100vh - 60px);min-height:540px;max-height:980px;text-align:center}
+#accueil .bloc{position:absolute;left:0;right:0;top:41%;-webkit-transform:translateY(-50%);transform:translateY(-50%)}
+#accueil .haut{font-size:19px}
+#nom{width:88%;max-width:1080px;margin:8px auto 0;overflow:visible}
+#accueil .bas{max-width:17em;margin:46px auto 22px;font-size:20px;line-height:1.4}
+#accueil .btn{margin:0 5px 10px}
+@media(min-width:700px){#nom{width:70%;width:min(74%,125vh)}#accueil .haut{font-size:22px}#accueil .bas{font-size:24px;max-width:none}#accueil .bloc{top:46%}}
+
+#propos .txt{max-width:34em;margin-top:22px}
+#propos .txt p{font-size:21px;line-height:1.55}
+.val{margin-top:34px}.val li{display:inline-block;margin:10px 10px 0 0;padding:6px 18px;border-radius:99px;background:#f9dfe2;font-size:18px}
+@media(min-width:900px){#propos .txt{margin-left:34%}#propos .txt p{font-size:25px}}
+
+.tirage{margin-bottom:90px}
+.tirage img{width:100%;border:10px solid #fff;box-shadow:0 14px 40px rgba(70,10,25,.16)}
+.tirage h3{margin-top:14px}.tirage p{max-width:28em}
+@media(min-width:900px){.reel{display:-webkit-flex;display:flex;-webkit-align-items:flex-end;align-items:flex-start}.tirage{width:52%;margin:0}.tirage+.tirage{width:36%;margin-left:12%}.tirage h2{font-size:6vw;font-size:clamp(54px,6vw,96px)}.tirage .t{min-height:9.5em}}
+
+.mur{overflow:hidden}#videos .in p,.tete p{margin-top:8px;font-size:20px;max-width:30em}#videos .in{margin-bottom:40px}
+.grp>h3{padding:0 28px 14px}
+.vids{display:-webkit-flex;display:flex;-webkit-flex-wrap:wrap;flex-wrap:wrap;margin:0 20px 34px}
+.vid{display:block;width:50%;padding:0 6px 24px;text-decoration:none}
+.v3 .vid:first-child{width:100%}
+.shot{display:block;position:relative;overflow:hidden;padding-top:177.78%;border-radius:6px;background:#f9dfe2}
+.v3 .vid:first-child .shot{padding-top:118%}
+.shot img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;-webkit-transition:-webkit-transform .7s;transition:transform .7s}
+.shot:after{content:"";position:absolute;top:0;left:0;right:0;bottom:0;border:1px solid rgba(143,15,46,.18);border-radius:6px}
+.shot i{position:absolute;left:10px;bottom:10px;padding:3px 14px;border-radius:99px;background:#fff;color:#8f0f2e;font:500 16px/1.5 Jost,sans-serif}
+.vid:hover img{-webkit-transform:scale(1.05);transform:scale(1.05)}.vid:hover i{background:#8f0f2e;color:#fff}
+.vid b{display:block;font-weight:500;padding-top:10px;line-height:1.3}
+.vid small{display:block;font-size:16px;line-height:1.35;padding-top:2px;color:#74505a}
+@media(min-width:700px){
+ .grp>h3{padding:0 8vw 16px}.vids{-webkit-flex-wrap:nowrap;flex-wrap:nowrap;margin:0 -webkit-calc(8vw - 9px) 46px;margin:0 calc(8vw - 9px) 46px}
+ .vid,.v3 .vid:first-child{width:25%;padding:0 9px 20px}.v3 .vid,.v3 .vid:first-child{width:33.333%}
+ .shot,.v3 .vid:first-child .shot{padding-top:177.78%}.v3 .shot,.v3 .vid:first-child .shot{padding-top:133.33%}
+}
+
+.res{margin-top:26px}.res li{padding:0 0 32px}.res b{display:block;font-size:92px;color:#8f0f2e;white-space:nowrap}
+.res span{display:block;max-width:19em;margin-top:8px}.note{font-size:16px;color:#74505a}
+@media(min-width:800px){.res,.cols{display:-webkit-flex;display:flex;margin-left:-2vw;margin-right:-2vw}.res li,.cols>*{-webkit-flex:1 1 0%;flex:1 1 0%;margin-left:2vw;margin-right:2vw}.res b{font-size:9vw;font-size:clamp(80px,9.4vw,150px)}}
+.noms{font-size:34px;font-size:clamp(34px,4.6vw,72px);line-height:1.2;margin-top:18px}
+.noms li{display:inline}.noms li:after{content:", "}.noms li:last-child:after{content:"."}
+.vingt{margin-top:16px;font-size:20px}
+
+.packs{margin-top:40px}
+.pack{padding:28px 24px 30px;background:#f9dfe2;border-radius:6px;margin-bottom:18px}
+.pack h3{font-size:24px}.pack .prix{font-size:96px;margin:18px 0 6px;white-space:nowrap;color:#8f0f2e}
+.pack .unite{font-size:16px;color:#6b3a46;margin-bottom:20px}
+.pack li,.carte li{display:-webkit-flex;display:flex;-webkit-justify-content:space-between;justify-content:space-between;padding:9px 0;line-height:1.4;border-top:1px solid rgba(143,15,46,.22)}
+.pack li b,.carte li b{font-weight:500;margin-left:16px;white-space:nowrap;-webkit-flex-shrink:0;flex-shrink:0}
+.pack .btn{margin:22px 0 0}
+.carte{margin-top:64px}.carte>div{margin-bottom:36px}.carte h3{font-size:22px;padding-bottom:10px}
+.cond{max-width:44em;margin-top:14px}.cond p+p{margin-top:10px}
+@media(min-width:800px){
+ .packs{margin-left:-9px;margin-right:-9px}.packs>*{margin-left:9px;margin-right:9px}
+ .pack{display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column}.pack ul{margin-bottom:auto}.pack .btn{-webkit-align-self:flex-start;align-self:flex-start}
+ .pack .prix{font-size:7.6vw;font-size:clamp(66px,7.4vw,118px)}.pack .pour{min-height:3.1em}
+}
+.etapes{margin-top:34px}.etapes li{margin-bottom:44px}.etapes svg{width:112px;height:90px;margin-bottom:14px;overflow:visible}.etapes h3{font-size:23px;margin-bottom:4px}
+.dessin{fill:none;stroke:#8f0f2e;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+
+#contact{position:relative;margin-top:110px;padding-top:90px;padding-bottom:0;background:#f7c3cb;overflow:hidden}
+#contact .dit{font-size:23px;line-height:1.4;max-width:21em;margin:18px 0 26px}
+.mail{display:inline-block;font-size:23px;font-weight:500;text-decoration:none;padding:16px 14px;margin:0 0 30px -4px;white-space:nowrap}
+#contact .moi{width:100%;max-width:520px;margin:10px auto 0}
+@media(min-width:800px){#contact{margin-top:190px;padding-top:130px;padding-bottom:110px}#contact .txt{width:58%}#contact .moi{position:absolute;right:4vw;bottom:0;width:35vw;max-width:560px}#contact .dit{font-size:26px}.mail{font-size:32px;padding:22px 26px;margin-left:-12px}}
+footer{padding-top:18px;padding-bottom:18px;font-size:16px;display:-webkit-flex;display:flex;-webkit-justify-content:space-between;justify-content:space-between;background:#fff}
+
+#lecteur{display:none;position:fixed;top:0;left:0;right:0;bottom:0;z-index:20;background:#2b0a12;color:#fff;overflow-y:auto;-webkit-overflow-scrolling:touch}
+#lecteur.ouvert{display:block}
+#lecteur .boite{max-width:430px;margin:0 auto;padding:4px 16px 28px}
+#film{width:100%;height:72vh;background:#000}
+#lecteur h3{font-size:22px;margin-top:14px}#lecteur p{margin:2px 0 12px;color:#f3cdd4}#lecteur .btn{color:#fff;border-color:#fff}
+#fermer{display:block;margin:0 0 0 auto;min-height:48px;padding:0;background:none;border:0;color:#fff;font:500 18px Jost,sans-serif;cursor:pointer;-webkit-appearance:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.js:not(.ecrit) #nom,.js:not(.ecrit) #stylo{visibility:hidden}
+#contact .dessus{position:relative}
+@media(min-width:800px){#contact .moi.dessus{position:absolute}}
+#contact .dit{padding-right:44px}
+@media(min-width:700px){#contact .dit{max-width:14.500em;padding-right:0}}
+</style>
+</head>
+<body>
+<header class="in"><a class="k" href="#accueil">Kamila</a><nav aria-label="Menu"><a class="plus" href="#propos">À propos</a><a href="#videos">Vidéos</a><a class="plus" href="#marques">Marques</a><a href="#offres">Tarifs</a><a href="#contact">Contact</a></nav></header>
+<main id="page">
+<div id="traits" aria-hidden="true"></div>
+<img id="stylo" src="img/stylo.png" alt="">
+<section id="accueil"><div class="bloc dessus"><p class="haut">Portfolio</p><h1 aria-label="Kamila"><svg id="nom" viewBox="-20 -620 4180 930" aria-hidden="true"><defs><clipPath id="encre"><path d="M580 284Q575 282 572 278Q568 274 569 270Q582 235 608 198Q635 160 668 124Q701 89 735 57Q769 25 797 0Q805 -7 812 -14Q820 -20 828 -26L823 -30Q799 -9 769 19Q739 47 713 70Q687 94 674 105Q668 111 660 114Q655 117 650 118Q645 119 641 119Q633 119 633 113Q633 105 655 84Q661 79 684 58Q706 37 736 6Q766 -24 793 -55Q768 -76 743 -98Q718 -121 695 -145Q690 -150 690 -155Q690 -162 696 -168Q701 -171 706 -171Q714 -171 724 -163Q746 -141 769 -121Q792 -101 815 -81Q828 -96 839 -109Q850 -122 857 -130Q875 -153 902 -184Q928 -215 953 -250Q979 -286 996 -322Q1013 -358 1013 -389Q1013 -397 1012 -404Q1010 -410 1008 -417Q991 -465 930 -484Q869 -504 786 -504Q727 -504 662 -496Q597 -489 534 -476Q472 -464 418 -450Q363 -437 324 -425Q284 -413 266 -406Q169 -366 108 -320Q47 -274 41 -223Q38 -198 60 -180Q81 -161 114 -152Q147 -142 177 -142Q180 -142 194 -141Q207 -140 220 -141H223Q236 -141 241 -134Q244 -131 244 -127Q244 -119 232 -115Q221 -111 206 -110Q191 -108 177 -108Q149 -108 118 -118Q87 -128 60 -146Q34 -164 18 -188Q3 -213 6 -241Q12 -300 76 -351Q141 -402 246 -443Q263 -450 302 -461Q340 -472 394 -486Q449 -499 513 -510Q577 -522 644 -530Q710 -537 773 -537Q846 -537 908 -523Q969 -509 1006 -476Q1044 -442 1044 -382Q1044 -378 1044 -372Q1044 -367 1043 -362Q1040 -329 1010 -278Q981 -226 938 -168Q894 -111 847 -57L856 -50Q942 -120 1041 -189Q1140 -258 1243 -322Q1346 -385 1444 -438Q1543 -491 1629 -530Q1715 -569 1780 -588Q1789 -590 1798 -592Q1806 -594 1814 -594Q1828 -594 1838 -588Q1849 -581 1849 -567Q1849 -560 1846 -550Q1842 -540 1834 -529Q1830 -524 1824 -518Q1817 -511 1811 -507Q1802 -501 1798 -507Q1796 -509 1796 -512Q1796 -517 1800 -524Q1807 -538 1810 -546Q1812 -553 1812 -557Q1812 -562 1807 -562Q1803 -562 1798 -561Q1794 -560 1788 -558Q1733 -543 1654 -506Q1574 -468 1479 -414Q1384 -361 1282 -296Q1181 -232 1082 -162Q982 -92 895 -23Q1037 71 1200 119Q1364 167 1541 167Q1558 167 1582 164Q1605 161 1628 153Q1650 145 1664 131Q1679 117 1679 95Q1679 83 1675 72Q1674 68 1674 64Q1673 61 1673 58Q1673 47 1678 43Q1680 41 1683 41Q1694 41 1700 59Q1710 83 1710 106Q1710 143 1688 166Q1665 190 1630 204Q1596 217 1558 222Q1521 228 1491 228Q1316 226 1158 164Q1000 102 863 2Q760 84 689 157Q618 230 598 280Q594 289 580 284ZM1814 11Q1784 11 1760 -4Q1735 -20 1735 -61Q1735 -76 1739 -92Q1743 -109 1748 -125Q1731 -108 1706 -86Q1681 -63 1652 -42Q1622 -21 1592 -8Q1563 6 1537 6Q1505 6 1485 -17Q1471 -32 1471 -57Q1471 -85 1490 -118Q1508 -150 1538 -182Q1569 -213 1604 -237Q1640 -261 1674 -272Q1721 -287 1749 -287Q1781 -287 1795 -270Q1809 -254 1813 -225V-222Q1813 -209 1804 -202Q1800 -200 1798 -200Q1788 -200 1788 -215Q1788 -222 1785 -234Q1782 -247 1765 -248Q1742 -251 1710 -238Q1679 -226 1646 -204Q1613 -181 1584 -154Q1554 -127 1534 -100Q1515 -74 1512 -54Q1511 -51 1511 -48Q1511 -45 1511 -43Q1511 -28 1518 -23Q1524 -18 1533 -18Q1550 -18 1572 -28Q1594 -39 1614 -52Q1633 -65 1641 -72Q1672 -98 1712 -130Q1751 -161 1782 -188Q1787 -192 1797 -192Q1812 -192 1822 -184Q1826 -181 1826 -173Q1826 -161 1817 -143Q1801 -109 1790 -82Q1779 -55 1779 -38Q1779 -14 1807 -14Q1829 -14 1878 -31Q1929 -50 1982 -84Q2034 -118 2076 -152Q2081 -157 2086 -160Q2091 -164 2095 -167Q2100 -171 2104 -174Q2109 -178 2115 -183Q2118 -184 2122 -184Q2130 -184 2130 -177Q2130 -171 2125 -166Q2119 -158 2096 -137Q2073 -116 2040 -90Q2006 -64 1966 -40Q1927 -17 1887 -3Q1872 2 1852 6Q1833 11 1814 11ZM2011 31Q1983 31 1988 13Q1989 7 1993 2L1996 -2Q1997 -4 1997 -5Q2005 -23 2025 -54Q2045 -86 2072 -122Q2099 -159 2128 -192Q2156 -225 2181 -246Q2206 -267 2222 -267Q2227 -267 2240 -260Q2253 -254 2260 -250Q2267 -246 2267 -239Q2267 -234 2264 -230Q2260 -225 2255 -225Q2253 -225 2251 -226Q2249 -226 2247 -225Q2245 -225 2237 -222Q2221 -215 2198 -196Q2176 -178 2151 -154Q2126 -129 2102 -104Q2079 -78 2062 -57Q2086 -78 2117 -103Q2148 -128 2180 -150Q2212 -172 2239 -186Q2266 -201 2282 -201Q2300 -201 2318 -186Q2336 -172 2336 -155Q2336 -142 2332 -127Q2329 -112 2324 -98Q2323 -92 2321 -86Q2319 -80 2317 -75Q2328 -88 2340 -104Q2353 -120 2366 -136Q2380 -152 2392 -162Q2420 -185 2433 -178Q2439 -174 2442 -168Q2444 -161 2445 -155Q2447 -146 2450 -132Q2452 -118 2456 -101Q2461 -85 2470 -70Q2478 -54 2491 -42Q2504 -32 2528 -32Q2547 -32 2569 -38Q2591 -44 2608 -52Q2649 -72 2688 -99Q2728 -126 2768 -160L2830 -211Q2838 -217 2843 -216Q2848 -216 2849 -214V-212Q2849 -210 2848 -206Q2847 -202 2843 -197Q2836 -187 2822 -171Q2808 -155 2787 -138Q2764 -119 2732 -94Q2700 -70 2664 -48Q2629 -26 2593 -12Q2574 -5 2556 0Q2538 5 2521 5Q2482 5 2460 -12Q2437 -30 2424 -53Q2418 -65 2414 -78Q2409 -90 2406 -100Q2404 -108 2402 -116Q2401 -123 2399 -129Q2388 -119 2377 -106Q2366 -92 2355 -78Q2343 -62 2333 -48Q2323 -35 2317 -27Q2306 -13 2290 -13Q2280 -13 2273 -20Q2266 -26 2266 -39Q2266 -57 2276 -86Q2287 -116 2291 -141Q2291 -143 2292 -146Q2292 -148 2292 -150Q2292 -163 2287 -166Q2282 -170 2276 -170Q2266 -170 2252 -164Q2237 -157 2226 -150Q2216 -144 2195 -127Q2174 -110 2148 -88Q2123 -66 2098 -43Q2082 -28 2068 -15Q2055 -2 2044 8Q2019 31 2011 31ZM2928 -295Q2916 -295 2911 -302Q2906 -308 2906 -318Q2906 -329 2910 -337Q2913 -345 2931 -351Q2949 -357 2970 -360Q2990 -363 3001 -363Q3012 -363 3012 -358Q3012 -356 3010 -354Q3009 -352 3008 -351Q3006 -350 3002 -348Q2999 -346 2994 -344Q2987 -341 2978 -336Q2970 -332 2967 -326Q2962 -313 2951 -304Q2940 -295 2928 -295ZM2795 8Q2767 8 2744 -3Q2722 -14 2722 -45Q2722 -75 2737 -103Q2752 -131 2772 -154Q2793 -176 2807 -189Q2806 -190 2806 -194Q2806 -202 2813 -210Q2818 -217 2828 -224Q2837 -232 2849 -236Q2855 -238 2861 -238Q2873 -238 2886 -232Q2900 -227 2900 -215Q2900 -208 2895 -202Q2890 -196 2886 -194Q2870 -182 2842 -157Q2815 -132 2796 -109Q2761 -64 2761 -41Q2761 -31 2770 -24Q2778 -18 2800 -18Q2835 -18 2870 -30Q2904 -41 2933 -56Q2957 -68 2978 -83Q3000 -98 3021 -114Q3042 -131 3064 -148Q3085 -166 3107 -184Q3113 -186 3115 -186Q3122 -186 3122 -179Q3122 -174 3117 -167Q3111 -159 3092 -141Q3073 -123 3046 -100Q3018 -78 2984 -56Q2950 -34 2914 -18Q2895 -9 2861 0Q2827 8 2795 8ZM3216 18Q3165 18 3128 -8Q3092 -34 3091 -96Q3091 -104 3092 -118Q3094 -133 3096 -145Q3081 -145 3081 -154Q3081 -159 3089 -167Q3100 -174 3104 -178Q3109 -182 3110 -186Q3125 -228 3152 -274Q3178 -320 3212 -364Q3246 -407 3284 -442Q3321 -477 3358 -498Q3396 -518 3430 -518Q3451 -518 3461 -508Q3471 -498 3471 -484Q3471 -446 3444 -405Q3417 -364 3375 -325Q3333 -286 3288 -252Q3242 -218 3204 -194Q3165 -171 3146 -162Q3141 -149 3138 -134Q3136 -120 3136 -105Q3136 -65 3154 -36Q3173 -7 3213 -7Q3242 -7 3276 -19Q3311 -31 3348 -48Q3390 -69 3429 -94Q3468 -120 3498 -142Q3528 -165 3541 -177Q3545 -181 3548 -182Q3550 -182 3551 -182Q3556 -180 3556 -175Q3556 -166 3547 -155Q3506 -114 3457 -76Q3408 -39 3353 -14Q3321 1 3285 10Q3249 18 3216 18ZM3156 -198Q3175 -209 3209 -232Q3243 -256 3282 -287Q3321 -318 3356 -352Q3392 -387 3415 -421Q3438 -455 3438 -485Q3438 -489 3435 -489Q3425 -489 3405 -476Q3385 -464 3361 -444Q3337 -425 3315 -404Q3293 -384 3278 -368Q3247 -335 3214 -292Q3180 -248 3156 -198ZM3816 11Q3786 11 3762 -4Q3737 -20 3737 -61Q3737 -76 3741 -92Q3745 -109 3750 -125Q3733 -108 3708 -86Q3683 -63 3654 -42Q3624 -21 3594 -8Q3565 6 3539 6Q3507 6 3487 -17Q3473 -32 3473 -57Q3473 -85 3492 -118Q3510 -150 3540 -182Q3571 -213 3606 -237Q3642 -261 3676 -272Q3723 -287 3751 -287Q3783 -287 3797 -270Q3811 -254 3815 -225V-222Q3815 -209 3806 -202Q3802 -200 3800 -200Q3790 -200 3790 -215Q3790 -222 3787 -234Q3784 -247 3767 -248Q3744 -251 3712 -238Q3681 -226 3648 -204Q3615 -181 3586 -154Q3556 -127 3536 -100Q3517 -74 3514 -54Q3513 -51 3513 -48Q3513 -45 3513 -43Q3513 -28 3520 -23Q3526 -18 3535 -18Q3552 -18 3574 -28Q3596 -39 3616 -52Q3635 -65 3643 -72Q3674 -98 3714 -130Q3753 -161 3784 -188Q3789 -192 3799 -192Q3814 -192 3824 -184Q3828 -181 3828 -173Q3828 -161 3819 -143Q3803 -109 3792 -82Q3781 -55 3781 -38Q3781 -14 3809 -14Q3831 -14 3880 -31Q3931 -50 3984 -84Q4036 -118 4078 -152Q4083 -157 4088 -160Q4093 -164 4097 -167Q4102 -171 4106 -174Q4111 -178 4117 -183Q4120 -184 4124 -184Q4132 -184 4132 -177Q4132 -171 4127 -166Q4121 -158 4098 -137Q4075 -116 4042 -90Q4008 -64 3968 -40Q3929 -17 3889 -3Q3874 2 3854 6Q3835 11 3816 11Z"/></clipPath></defs><g clip-path="url(#encre)" fill="none" stroke="#8f0f2e" stroke-width="92" stroke-linecap="round" stroke-linejoin="round"><path class="trait" d="M240 -128C230 -127 205 -121 180 -125C155 -128 114 -136 90 -150C65 -163 43 -181 35 -205C26 -228 27 -262 40 -290C52 -317 75 -345 110 -370C145 -395 185 -418 250 -440C315 -461 415 -486 500 -500C585 -513 688 -521 760 -520C831 -518 886 -506 930 -490C973 -473 1005 -446 1020 -420C1035 -393 1031 -365 1020 -330C1008 -295 981 -255 950 -210C918 -165 868 -103 830 -60C791 -16 751 21 720 50C688 78 653 101 640 112"/><path class="trait" d="M1802 -512C1807 -518 1830 -538 1832 -550C1833 -561 1832 -580 1810 -580C1788 -579 1751 -566 1700 -545C1648 -523 1583 -492 1500 -450C1416 -407 1291 -346 1200 -290C1108 -233 1020 -166 950 -110C880 -53 830 1 780 50C730 98 682 141 650 180C617 218 594 263 583 280"/><path class="trait" d="M700 -165C716 -149 766 -99 800 -70C833 -40 858 -17 900 10C941 37 991 69 1050 95C1108 120 1178 147 1250 165C1321 182 1418 197 1480 200C1541 202 1585 193 1620 180C1655 166 1679 143 1690 120C1700 97 1684 55 1683 42"/><path class="trait" d="M1800 -205C1798 -213 1800 -244 1790 -255C1780 -265 1765 -274 1740 -270C1715 -265 1673 -251 1640 -230C1606 -208 1565 -170 1540 -140C1515 -110 1495 -72 1490 -50C1485 -28 1496 -13 1510 -8C1523 -2 1541 -1 1570 -15C1598 -28 1645 -62 1680 -90C1715 -117 1759 -165 1780 -180C1801 -194 1809 -195 1806 -175C1802 -155 1765 -87 1760 -60C1754 -32 1763 -19 1775 -10C1786 0 1804 0 1830 -5C1855 -10 1895 -22 1930 -40C1965 -57 2007 -86 2040 -110C2072 -133 2110 -168 2125 -180"/><path class="trait" d="M2262 -238C2253 -240 2232 -261 2210 -250C2188 -238 2156 -201 2130 -170C2103 -138 2071 -92 2050 -60C2028 -28 2008 8 2000 22"/><path class="trait" d="M2005 10C2017 -1 2047 -31 2080 -60C2112 -88 2166 -139 2200 -160C2233 -180 2260 -185 2280 -185C2299 -184 2317 -180 2318 -155C2318 -129 2284 -52 2282 -32C2279 -12 2285 -15 2305 -35C2324 -54 2379 -128 2400 -150C2420 -171 2420 -178 2430 -165C2439 -151 2443 -94 2455 -70C2466 -45 2480 -25 2500 -18C2519 -10 2536 -11 2570 -25C2603 -38 2654 -69 2700 -100C2745 -130 2820 -191 2845 -210"/><path class="trait" d="M2895 -225C2887 -221 2872 -227 2850 -205C2827 -182 2777 -119 2760 -90C2742 -60 2740 -43 2745 -30C2750 -16 2767 -8 2790 -8C2812 -8 2845 -14 2880 -30C2915 -45 2960 -75 3000 -100C3039 -125 3095 -166 3115 -180"/><path class="trait" d="M3085 -155C3104 -165 3155 -190 3200 -220C3244 -249 3308 -291 3350 -330C3391 -368 3435 -420 3450 -450C3465 -479 3451 -500 3440 -505C3428 -510 3411 -507 3380 -480C3348 -452 3288 -388 3250 -340C3211 -291 3173 -233 3150 -190C3126 -146 3111 -108 3110 -80C3108 -51 3123 -33 3140 -20C3156 -6 3180 2 3210 0C3240 -2 3280 -16 3320 -35C3360 -53 3411 -85 3450 -110C3488 -134 3535 -168 3552 -180"/><path class="trait" d="M3800 -205C3798 -213 3800 -244 3790 -255C3780 -265 3765 -274 3740 -270C3715 -265 3673 -251 3640 -230C3606 -208 3565 -170 3540 -140C3515 -110 3495 -72 3490 -50C3485 -28 3496 -13 3510 -8C3523 -2 3541 -1 3570 -15C3598 -28 3645 -62 3680 -90C3715 -117 3759 -165 3780 -180C3801 -194 3809 -195 3806 -175C3802 -155 3765 -87 3760 -60C3754 -32 3763 -19 3775 -10C3786 0 3804 0 3830 -5C3855 -10 3895 -22 3930 -40C3965 -57 4007 -86 4040 -110C4072 -133 4110 -168 4125 -180"/><path class="trait" d="M2915 -302C2920 -309 2933 -335 2950 -345C2966 -354 3001 -357 3012 -360"/></g></svg></h1>
+  <p class="bas">Créatrice UGC beauté, boucles et lifestyle à Paris.</p><a class="btn plein" href="#videos">Voir mes vidéos</a><a class="btn" href="#contact">Me contacter</a></div></section>
+
+<section class="sec in" id="propos"><h2 class="dessus" id="t-a"><span>Votre marque,</span><br><span>mon regard.</span></h2>
+  <div class="txt dessus"><p>Moi, c'est Kamila. Je filme vos produits dans la vraie vie : un wash day, une routine skincare, un café, une adresse à Paris. Mes boucles 3B et ma peau, je les montre telles qu'elles sont.</p>
+  <div class="val"><h3>Mes valeurs</h3><ul><li>Originalité</li><li>Authenticité</li><li>Engagement</li><li>Créativité</li></ul></div></div></section>
+
+<section class="sec in" id="reel"><div class="reel">
+  <div class="tirage" id="boucles"><h2 class="dessus" id="t-b" data-lien="boucles"><span>Mes boucles</span></h2><img class="dessus" src="../img/boucles.jpg" width="1800" height="1013" style="height:auto" alt="Kamila de profil, longues boucles brunes définies"><div class="t dessus"><h3>Boucles 3B, volume, définition</h3><p>Du volume, de la longueur et une définition qui se voit à l'image. Idéal pour un wash day, un coiffant ou un avant et après.</p></div></div>
+  <div class="tirage" id="peau"><h2 class="dessus" id="t-p"><span>Ma peau</span></h2><img class="dessus" src="../img/peau.jpg" width="1200" height="1600" style="height:auto" alt="Kamila de profil, cheveux attachés, peau nue"><div class="t dessus"><h3>Texture, imperfections, marques</h3><p>De la texture, des boutons et des marques. Vos soins sont montrés sur une peau réelle.</p></div></div>
+</div></section>
+
+<section class="sec" id="videos"><div class="in" id="tv"><h2 class="dessus" id="t-v" data-lien="noeud"><span>Mes vidéos</span></h2><p class="dessus">Des formats verticaux, du hook au montage, prêts à poster sur Instagram et TikTok.</p></div>
+<div class="dessus"><div class="mur"><section class="grp v3"><h3>Beauté et cheveux</h3><div class="vids">
+<a class="vid" href="../video/asiam.mp4" data-ig="DetSBXINDPh"><span class="shot"><img src="../img/asiam.jpg" alt="" loading="lazy"><i>Lire</i></span><b>As I Am</b><small>Mes boucles avec la gamme Long & Luxe</small></a>
+<a class="vid" href="../video/butter.mp4" data-ig="DhYPGhigmA5"><span class="shot"><img src="img/butter.jpg" alt="" loading="lazy"><i>Lire</i></span><b>Butter Be Kind</b><small>Dreamy Creamy, la texture en gros plan</small></a>
+<a class="vid" href="../video/texture.mp4" data-ig="DbxR1UghumH"><span class="shot"><img src="../img/texture.jpg" alt="" loading="lazy"><i>Lire</i></span><b>HASK Curl Care</b><small>Wash day, de la mousse aux boucles</small></a>
+</div></section><section class="grp v4"><h3>Mode, produits et événements</h3><div class="vids">
+<a class="vid" href="../video/sac.mp4"><span class="shot"><img src="../img/sac.jpg" alt="" loading="lazy"><i>Lire</i></span><b>KOSSA</b><small>Le sac mis en scène</small></a>
+<a class="vid" href="../video/kway.mp4"><span class="shot"><img src="../img/kway.jpg" alt="" loading="lazy"><i>Lire</i></span><b>K-Way x Views</b><small>Vlog de la soirée des 60 ans</small></a>
+<a class="vid" href="../video/dji.mp4" data-ig="DeXb7UGtd5R"><span class="shot"><img src="../img/dji.jpg" alt="" loading="lazy"><i>Lire</i></span><b>DJI Mic</b><small>Unboxing</small></a>
+<a class="vid" href="../video/nike.mp4" data-ig="DY7HRyGNtAd"><span class="shot"><img src="../img/nike.jpg" alt="" loading="lazy"><i>Lire</i></span><b>Nike x NOWNESS x Courir</b><small>Retour sur un événement</small></a>
+</div></section><section class="grp v3"><h3>Food</h3><div class="vids">
+<a class="vid" href="../video/nolimit.mp4"><span class="shot"><img src="../img/nolimit.jpg" alt="" loading="lazy"><i>Lire</i></span><b>No Limit</b><small>Présentation des sushis</small></a>
+<a class="vid" href="../video/nous.mp4" data-ig="DeP1-3QNumZ"><span class="shot"><img src="../img/nous.jpg" alt="" loading="lazy"><i>Lire</i></span><b>NOUS anti-gaspi</b><small>Découverte face caméra</small></a>
+<a class="vid" href="../video/pitaya.mp4" data-ig="DeHyQl5AJJS"><span class="shot"><img src="../img/pitaya.jpg" alt="" loading="lazy"><i>Lire</i></span><b>Pitaya</b><small>Test des Crunchy Noodles</small></a>
+</div></section><section class="grp v4"><h3>Sorties et bonnes adresses</h3><div class="vids">
+<a class="vid" href="../video/athena.mp4" data-ig="DexXVtGtTZb"><span class="shot"><img src="../img/athena.jpg" alt="" loading="lazy"><i>Lire</i></span><b>Athena Art Café</b><small>Dîner en peignant sa toile</small></a>
+<a class="vid" href="../video/matcha.mp4" data-ig="DbtQbfcP7XB"><span class="shot"><img src="../img/matcha.jpg" alt="" loading="lazy"><i>Lire</i></span><b>Rachel's Eco Love</b><small>Un matcha à Marbella</small></a>
+<a class="vid" href="../video/karaoke.mp4"><span class="shot"><img src="../img/karaoke.jpg" alt="" loading="lazy"><i>Lire</i></span><b>Bart</b><small>Test du karaoké</small></a>
+<a class="vid" href="../video/bam.mp4"><span class="shot"><img src="../img/bam.jpg" alt="" loading="lazy"><i>Lire</i></span><b>BAM Karaoke Box</b><small>Une idée de soirée entre amis</small></a>
+</div></section></div></div></section>
+
+<section class="sec in" id="resultats"><h2 class="dessus" id="t-r"><span>Ce que ça donne</span></h2>
+  <ul class="res dessus"><li><b class="gros">15 025</b><span>vues pour la soirée Paint &amp; Dinner d'Athena Art Café</span></li><li><b class="gros">9 134</b><span>vues pour la découverte de NOUS anti-gaspi</span></li><li><b class="gros">2 485</b><span>vues pour la coiffure bouclée à la Style Wax de VONEL</span></li></ul>
+  <p class="note dessus">Trois collaborations publiées sur mes comptes. Vues Instagram et TikTok additionnées, relevées le 28 décembre 2026.</p></section>
+
+<section class="sec in" id="marques"><h2 class="dessus" id="t-m" data-lien="noeud"><span>Ils m'ont fait</span> <br class="tel"><span>confiance</span></h2>
+  <ul class="noms gros dessus"><li>As I Am</li> <li>Butter Be Kind</li> <li>VONEL</li> <li>NOUS anti-gaspi</li> <li>Athena Art Café</li> <li>Pitaya</li> <li>No Limit</li> <li>Séfia</li> <li>Kartable</li> <li>BAM Karaoke Box</li> <li>Bart</li> <li>Brique Machine</li></ul><p class="vingt dessus">+20 accompagnées</p></section>
+
+<section class="sec in" id="offres"><h2 class="dessus" id="t-o" data-lien="boucles"><span>Mes offres</span></h2><div class="tete dessus"><p>Script, tournage et montage compris dans chaque pack.</p></div>
+  <div class="cols packs dessus"><article class="pack"><h3>Pack Starter</h3><p class="pour">Pour tester un produit ou un concept.</p><div class="prix gros">200 €</div><p class="unite">au tarif à l’unité</p>
+      <ul><li><span>Vidéos UGC</span><b>1</b></li><li><span>Photos lifestyle</span><b>1</b></li><li><span>Script et montage</span><b>Inclus</b></li><li><span>Hook optimisé</span><b>Inclus</b></li></ul>
+      <a class="btn" href="#contact">Choisir</a></article><article class="pack"><h3>Pack Growth</h3><p class="pour">Pour identifier ce qui fonctionne le mieux.</p><div class="prix gros">320 €</div><p class="unite">au lieu de 600 € à l’unité</p>
+      <ul><li><span>Vidéos UGC</span><b>3</b></li><li><span>Photos lifestyle</span><b>3</b></li><li><span>Script et montage</span><b>Inclus</b></li><li><span>Hooks variés</span><b>Inclus</b></li><li><span>Angles marketing différents</span><b>Inclus</b></li></ul>
+      <a class="btn" href="#contact">Choisir</a></article><article class="pack"><h3>Pack Scale</h3><p class="pour">Pour maximiser les performances.</p><div class="prix gros">580 €</div><p class="unite">au lieu de 1 000 € à l’unité</p>
+      <ul><li><span>Vidéos UGC</span><b>5</b></li><li><span>Photos lifestyle</span><b>5</b></li><li><span>Script et montage</span><b>Inclus</b></li><li><span>Variations créatives</span><b>Inclus</b></li><li><span>Approche stratégique</span><b>Inclus</b></li></ul>
+      <a class="btn" href="#contact">Choisir</a></article></div>
+  <div class="cols carte dessus">
+    <div><h3>Création</h3><ul><li><span>1 vidéo UGC, de 15 à 60 s</span><b>150 €</b></li><li><span>1 photo lifestyle</span><b>50 €</b></li><li><span>Reel, TikTok et story publiés sur mes comptes, pour un lieu à Paris</span><b>200 €</b></li></ul></div>
+    <div><h3>Publicité (ads)</h3><ul><li><span>Droits publicitaires 3 mois, par vidéo</span><b>+ 60 €</b></li><li><span>Droits publicitaires 12 mois, par vidéo</span><b>+ 150 €</b></li><li><span>Publicité diffusée depuis mon compte</span><b>Sur devis</b></li><li><span>Exclusivité dans votre secteur, 3 mois</span><b>+ 30 %</b></li></ul></div>
+    <div><h3>Options</h3><ul><li><span>Hook ou format supplémentaire</span><b>+ 40 €</b></li><li><span>Rushes bruts</span><b>+ 50 €</b></li><li><span>Retouche supplémentaire</span><b>+ 30 €</b></li></ul></div>
+  </div>
+  <div class="cond dessus"><p><b>Toujours compris :</b> un aller-retour de retouches et l’utilisation sur vos réseaux pendant 3 mois, hors publicité.</p><p><b>Règlement :</b> prix hors taxes, paiement à 30 jours, acompte de 50 % pour un pack.</p><p><a href="#contact">Un autre besoin ? Demandez un devis.</a></p></div></section>
+
+<section class="sec in" id="etapes"><h2 class="dessus" id="t-e"><span>Et après ?</span></h2>
+  <ol class="cols etapes dessus">
+  <li><svg class="croquis dessin" viewBox="0 0 112 90" aria-hidden="true"><path class="trait" d="M10 20C40 17 72 18 102 19C104 38 103 60 101 76C70 78 40 78 11 76C8 58 9 38 10 20"/><path class="trait" d="M11 21C26 34 42 47 56 53C70 46 88 33 101 20"/></svg><h3>Vous m'envoyez le brief</h3><p>Le produit, l'objectif et la date dont vous avez besoin.</p></li>
+  <li><svg class="croquis dessin" viewBox="0 0 112 90" aria-hidden="true"><path class="trait" d="M22 6C42 4 66 5 86 6C88 30 88 60 86 85C64 87 42 86 23 85C20 60 20 30 22 6"/><path class="trait" d="M32 24C38 18 42 30 48 24C54 18 58 30 64 24C68 20 72 26 76 23M32 42C38 36 42 48 48 42C54 36 58 48 64 42C68 38 72 44 76 41M32 60C38 54 42 66 48 60C52 56 55 62 58 59"/></svg><h3>J'écris le hook et le script</h3><p>Un angle pensé pour votre marque et votre cliente.</p></li>
+  <li><svg class="croquis dessin" viewBox="0 0 112 90" aria-hidden="true"><path class="trait" d="M36 4C48 2 64 2 76 4C82 5 83 9 83 15C84 36 84 56 83 76C83 83 80 86 74 87C62 88 49 88 38 87C32 86 29 83 29 76C28 56 28 36 29 15C29 9 31 5 36 4"/><path class="trait" d="M47 32C55 36 63 41 70 46C62 51 54 56 47 60C46 51 46 41 47 32"/></svg><h3>Je filme et je monte</h3><p>Vous recevez des vidéos verticales prêtes à poster.</p></li></ol></section>
+
+<section class="in" id="contact"><div class="txt" id="tc"><h2 class="dessus" id="t-c" data-lien="boucles"><span>Who's calling ?</span></h2>
+  <p class="dit dessus">La cam de Kam, j'écoute ? Parlez-moi de votre marque et de ce que vous voulez montrer.</p>
+  <a class="mail dessus" id="adresse" href="mailto:kamilaf.ugc@gmail.com">kamilaf.ugc@gmail.com</a>
+  <div class="dessus"><button class="btn plein" id="copier" type="button">Copier l'adresse</button><a class="btn" href="https://www.instagram.com/kamila.khf" rel="noopener">Instagram @kamila.khf</a><a class="btn" href="https://www.tiktok.com/@kamilafah" rel="noopener">TikTok @kamilafah</a></div></div>
+  <picture><source srcset="img/baskets.webp" type="image/webp"><img class="moi dessus" src="img/baskets.png" width="760" height="800" style="height:auto" alt="Kamila assise, une basket dans chaque main"></picture>
+</section>
+</main>
+<footer class="in"><span>Kamila, créatrice UGC à Paris</span><a href="#accueil">Retour en haut</a></footer>
+<div id="lecteur" role="dialog" aria-modal="true" aria-label="Lecture de la vidéo"><div class="boite"><button id="fermer" type="button">Fermer</button><video id="film" controls playsinline webkit-playsinline></video><h3 id="ft"></h3><p id="fd"></p><a class="btn" id="fl" rel="noopener">Voir sur Instagram</a></div></div>
+<script src="script.js"></script>
+</body>
+</html>
