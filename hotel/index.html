@@ -7,159 +7,134 @@
 <meta name="description" content="Créatrice UGC beauté, boucles et lifestyle à Paris. Votre marque, mon regard.">
 <meta property="og:title" content="Kamila, créatrice UGC">
 <meta property="og:description" content="Créatrice UGC beauté, boucles et lifestyle à Paris. Votre marque, mon regard.">
-<meta property="og:image" content="https://kamilafugc-beep.github.io/portfolio/hotel/img/facade.jpg">
+<meta property="og:image" content="https://kamilafugc-beep.github.io/portfolio/hotel/3d/f-facade-l.jpg?v=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=League+Gothic&display=swap" rel="stylesheet">
 <style>
 /* CSS classique, lisible sur les anciens iPad : pas de gap en flex, d'aspect-ratio, d'inset ni de dialog. */
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:#efeae2;color:#221d1a;font:400 17px/1.55 Jost,"Century Gothic",sans-serif;overflow-x:hidden}
-img,video{display:block;max-width:100%}
+body{margin:0;background:#ece7df;color:#221d1a;font:400 17px/1.55 Jost,"Century Gothic",sans-serif}
+img,video,canvas{display:block;max-width:100%}
 h1,h2,h3,p,ul,ol,figure{margin:0;padding:0}
 ul,ol{list-style:none}
 a{color:inherit}
 button{font:inherit;color:inherit;cursor:pointer;-webkit-appearance:none;appearance:none}
-h1,h2,.name{font-family:"League Gothic",Oswald,"Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;line-height:.94}
-h2{font-size:58px;outline:none}
-h3{font-size:22px;font-weight:600;line-height:1.25}
+h1,h2,.name{font-family:"League Gothic",Oswald,"Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;line-height:.92}
+h2{font-size:58px;outline:none}h3{font-size:21px;font-weight:600;line-height:1.25}
 a:focus,button:focus{outline:3px solid #a67c3d;outline-offset:3px}
 a:focus:not(:focus-visible),button:focus:not(:focus-visible){outline:none}
-.in{max-width:1240px;margin:0 auto;padding-left:20px;padding-right:20px}
-@media(min-width:700px){.in{padding-left:4vw;padding-right:4vw}h2{font-size:84px}}
 .btn{display:inline-block;min-height:50px;padding:13px 26px;border-radius:99px;border:1.5px solid currentColor;background:none;color:inherit;font:500 17px/1.3 Jost,"Century Gothic",sans-serif;text-align:center;text-decoration:none}
-.btn.or{background:#221d1a;border-color:#221d1a;color:#fff}
-#facade .btn.or{background:#fff;border-color:#fff;color:#221d1a}
+.btn.or{background:#221d1a;border-color:#221d1a;color:#fff}.btn.or:hover{background:#4a4038}
 .row{margin:0 -12px -12px 0}.row .btn{margin:0 12px 12px 0}
 
-/* Barre du haut : accès direct pour les marques pressées */
-header{position:absolute;position:fixed;top:0;left:0;right:0;z-index:20;background:#fbf9f6;background:rgba(251,249,246,.95);border-bottom:1px solid rgba(166,124,61,.3)}
-header .in{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between;min-height:58px}
+header{position:fixed;top:0;left:0;right:0;z-index:20;height:60px;padding:0 20px;color:#221d1a;background:#fbf9f6;background:rgba(251,249,246,.96);border-bottom:1px solid rgba(166,124,61,.28);display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between}
 .name{font-size:27px;letter-spacing:.02em;text-decoration:none;white-space:nowrap}
 nav{display:-webkit-flex;display:flex}
-nav a{margin-left:16px;line-height:44px;text-decoration:none;white-space:nowrap}
-nav a:hover{text-decoration:underline}
+nav a{margin-left:16px;line-height:44px;text-decoration:none;white-space:nowrap}nav a:hover{text-decoration:underline}
 nav .plus{display:none}
-@media(min-width:700px){nav a{margin-left:32px}nav .plus{display:block}}
+@media(min-width:700px){header{padding:0 32px}nav a{margin-left:32px}nav .plus{display:block}}
 
-/* Étages */
-.etage{position:relative;min-height:100vh;overflow:hidden}
-.js .etage{display:none}
-.js .etage.la{display:block}
-.fond{position:absolute;top:0;left:0;right:0;bottom:0;background-size:cover;background-position:50% 50%}
-.js .fond{position:fixed}
-.fond:after{content:"";position:absolute;top:0;left:0;right:0;bottom:0;background:rgba(251,249,246,.6);background:linear-gradient(rgba(251,249,246,.86),rgba(251,249,246,.5) 50%,rgba(251,249,246,.8))}
-.piece{position:relative;padding-top:100px;padding-bottom:130px}
-@media(min-width:700px){.piece{padding-top:130px}}
-.ou{font-size:19px;font-weight:500;color:#77561f;margin-bottom:6px}
-.tete{margin-bottom:34px;text-shadow:0 0 16px rgba(251,249,246,.9)}
-.tete p+h2+p,.tete h2+p{max-width:31em;margin-top:12px;font-size:19px}
-.suite{margin-top:56px}
+/* La scène */
+#scene{position:relative;height:100vh;overflow:hidden;color:#221d1a;background:#e9e4dc;-webkit-user-select:none;user-select:none}
+.js #scene{position:fixed;top:0;left:0;right:0;bottom:0;height:auto}
+#secours{position:absolute;max-width:none;left:50%;top:50%;-webkit-transform:translate(-50%,-50%);transform:translate(-50%,-50%);width:auto;height:100%}
+.js #secours{-webkit-transform:none;transform:none;height:auto;-webkit-transition:opacity .8s;transition:opacity .8s}
+#toile{position:absolute;top:0;left:0;width:100%;height:100%;opacity:0;-webkit-transition:opacity .8s;transition:opacity .8s;touch-action:none;cursor:grab}
+.trois #toile{opacity:1}.trois #secours{opacity:0}
+#toile.tient{cursor:grabbing}
+/* Le cartel : titre de la pièce, vidéos ou objets, étage suivant */
+.cartel{padding:30px 20px}
+.js .cartel{position:absolute;z-index:3;left:0;right:0;bottom:0;padding:16px 20px 20px;background:#fbf9f6;border-radius:22px 22px 0 0;box-shadow:0 -6px 40px rgba(74,60,46,.18);text-align:center;opacity:0;visibility:hidden;-webkit-transform:translateY(24px);transform:translateY(24px);-webkit-transition:opacity .35s,visibility .35s,-webkit-transform .45s;transition:opacity .35s,visibility .35s,transform .45s}
+.js .cartel.la{opacity:1;visibility:visible;-webkit-transform:none;transform:none}
+.ouvert .cartel.la,.trajet .cartel.la{opacity:0;visibility:hidden;-webkit-transform:translateY(24px);transform:translateY(24px)}
+.cartel h1,.cartel h2{font-size:40px}
+.cartel .sous{font-size:17px;line-height:1.35;margin:4px auto 0;max-width:27em}
+.ou{font-weight:500;color:#77561f;font-size:16px;line-height:1.3;margin-bottom:4px}
+.objs{margin-top:12px}
+.obj{display:inline-block;margin:0 3px 7px;padding:9px 15px;min-height:42px;border:1px solid #c9a566;border-radius:99px;background:#fffdf9;font-weight:500;font-size:16px;line-height:1.35;white-space:nowrap;text-decoration:none}
+.obj.film:before{content:"";display:inline-block;margin-right:8px;border-left:9px solid #a67c3d;border-top:6px solid transparent;border-bottom:6px solid transparent}
+.obj:hover{background:#221d1a;border-color:#221d1a;color:#fff}
+.actions{margin:8px -5px 0}.actions .btn{margin:0 5px;padding:11px 20px;min-height:48px;font-size:16px}
+/* Écran large : bandeau en bas, étiquettes posées sur les objets */
+.large .cartel{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between;min-height:104px;padding:14px 4vw;border-radius:0;text-align:left;box-shadow:0 -1px 0 rgba(166,124,61,.28)}
+.large .cartel h1,.large .cartel h2{font-size:46px}
+.large .cartel .sous{margin:4px 0 0;max-width:none}
+.large .actions{-webkit-flex:none;flex:none;margin:0 -5px 0 30px}
+.etiq{display:none}
+.large .etiq{display:block;max-width:196px;white-space:normal;text-align:center;border-radius:22px;position:absolute;z-index:2;left:0;top:0;margin:0;-webkit-transition:opacity .35s;transition:opacity .35s;box-shadow:0 6px 18px rgba(74,60,46,.22)}
+.large .objs{display:none}
+.etiq.hors,.ouvert .etiq,.trajet .etiq{opacity:0;pointer-events:none;visibility:hidden}
+/* Pendant le trajet en ascenseur */
+#cadran{position:absolute;z-index:4;left:50%;top:50%;width:132px;height:132px;margin:-66px 0 0 -66px;border-radius:50%;background:#fffdf9;border:3px solid #c9a566;box-shadow:0 18px 50px rgba(34,29,26,.35);font:400 86px/126px "League Gothic","Arial Narrow",sans-serif;text-align:center;opacity:0;pointer-events:none;-webkit-transition:opacity .3s;transition:opacity .3s}
+#cadran.vu{opacity:1}
+#passer{position:absolute;z-index:4;left:50%;bottom:30px;-webkit-transform:translateX(-50%);transform:translateX(-50%);background:#fffdf9;border-color:#c9a566;opacity:0;visibility:hidden;-webkit-transition:opacity .3s;transition:opacity .3s}
+.trajet #passer{opacity:1;visibility:visible}.ouvert #passer{visibility:hidden}
+/* Panneau de l'ascenseur */
+#cabine{display:none;position:fixed;top:0;left:0;right:0;bottom:0;z-index:40;background:#e9e4dc;background:rgba(233,228,220,.9);overflow-y:auto;-webkit-overflow-scrolling:touch}
+#cabine.ouvert{display:block}
+.panneau{position:relative;max-width:440px;margin:0 auto;padding:22px 24px 26px;background:#fffdf9;border:1px solid #c9a566;box-shadow:0 24px 70px rgba(74,60,46,.3)}
+@media(min-width:600px){.panneau{margin:7vh auto}}
+.panneau h2{font-size:44px;margin-bottom:12px}
+.panneau .fermer{position:absolute;right:18px;top:18px}
+.panneau a{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;padding:8px 0;border-top:1px solid #ece4d8;text-decoration:none;line-height:1.3}
+.panneau a>span{-webkit-flex:none;flex:none;width:46px;height:46px;margin-right:16px;border-radius:50%;border:2px solid #c9a566;font:400 28px/43px "League Gothic","Arial Narrow",sans-serif;text-align:center}
+.panneau a:hover>span,.panneau a.ici>span{background:#221d1a;border-color:#221d1a;color:#fff}
+.panneau b{display:block;font-weight:600}.panneau small{font-size:15px}
 
-/* Vues pleines : façade et hall. .plan garde le format 3:2 de l'image, 1em = 1 % de sa largeur (réglé en JS) */
-.vue{position:relative;height:100vh;overflow:hidden}
-.plan{position:absolute;left:0;top:0;width:100vw;height:66.67vw;font-size:1vw;background-size:100% 100%}
-.voile{position:absolute;top:0;left:0;right:0;bottom:0}
-
-#facade .plan{-webkit-transform-origin:50% 54%;transform-origin:50% 54%;-webkit-transition:-webkit-transform 1.7s ease-in;transition:transform 1.7s ease-in}
-.enseigne{position:absolute;left:30%;width:40%;top:14.4%;text-align:center;font:400 4.7em/1 "League Gothic","Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.05em;color:#8a642a;text-shadow:0 .02em 0 #fff}
-h1.enseigne{margin:0}
-.seuil{position:absolute;left:37.85em;top:19.25em;width:24.2em;height:31.15em;background:#f6cf8c;background:radial-gradient(#fff3d2,#f2b765 60%,#8a4a1f);-webkit-perspective:60em;perspective:60em}
-.battant{position:absolute;top:0;height:100%;width:50%;background-size:100em 66.67em;-webkit-transition:-webkit-transform 1.2s ease-in-out;transition:transform 1.2s ease-in-out}
-.battant.g{left:0;background-position:-37.85em -19.25em;-webkit-transform-origin:0 50%;transform-origin:0 50%}
-.battant.d{right:0;background-position:-49.95em -19.25em;-webkit-transform-origin:100% 50%;transform-origin:100% 50%}
-.ouvre .battant.g{-webkit-transform:rotateY(78deg);transform:rotateY(78deg)}
-.ouvre .battant.d{-webkit-transform:rotateY(-78deg);transform:rotateY(-78deg)}
-.ouvre .plan{-webkit-transform:scale(3.4);transform:scale(3.4)}
-#facade .voile{pointer-events:none;background:linear-gradient(rgba(20,17,15,0) 55%,rgba(20,17,15,.82));-webkit-transition:opacity .6s;transition:opacity .6s}
-.hote{position:absolute;z-index:2;bottom:0;right:3vw;height:62vh;-webkit-transition:opacity .5s,-webkit-transform .8s;transition:opacity .5s,transform .8s}
-.hote img{height:100%;width:auto;max-width:none}
-.accueil{position:absolute;z-index:3;left:4vw;bottom:44px;width:34vw;max-width:400px;-webkit-transition:opacity .5s;transition:opacity .5s}
-.accueil p{color:#fff;font-size:21px;line-height:1.4;margin-bottom:20px;text-shadow:0 1px 12px rgba(0,0,0,.7)}
-.ouvre .hote,.ouvre .accueil{opacity:0}
-.ouvre .hote{-webkit-transform:translateX(30%);transform:translateX(30%)}
-@media(max-width:699px){.hote{height:47vh;right:auto;left:50%;-webkit-transform:translateX(-50%);transform:translateX(-50%);bottom:148px}.accueil{left:0;width:100%;max-width:none;padding:0 20px;bottom:20px;text-align:center}.accueil p{color:#fff;font-size:18px;margin-bottom:14px}.enseigne{font-size:3.5em;top:14.8%}#facade .voile{background:linear-gradient(rgba(20,17,15,0) 50%,rgba(20,17,15,.95) 80%)}}
-
-@media(min-width:700px) and (max-width:1000px){.hote{height:52vh}}
-#hall .vue{height:86vh;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch}
-.objet{position:absolute;-webkit-transform:translate(-50%,-50%);transform:translate(-50%,-50%);display:block;padding:9px 16px 9px 34px;border:1px solid #c9a566;border-radius:99px;background:#fffdf9;background:rgba(255,253,249,.95);color:#221d1a;box-shadow:0 6px 18px rgba(74,60,46,.2);font:500 16px/1.25 Jost,sans-serif;white-space:nowrap;text-decoration:none}
-.objet:before{content:"";position:absolute;left:14px;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:#b98a45;-webkit-animation:pouls 1.8s infinite;animation:pouls 1.8s infinite}
-@-webkit-keyframes pouls{0%{box-shadow:0 0 0 0 rgba(185,138,69,.6)}100%{box-shadow:0 0 0 14px rgba(185,138,69,0)}}
-@keyframes pouls{0%{box-shadow:0 0 0 0 rgba(185,138,69,.6)}100%{box-shadow:0 0 0 14px rgba(185,138,69,0)}}
-.objet:hover{background:#221d1a;border-color:#221d1a;color:#fff}
-.astuce{background:#fbf9f6;text-align:center;padding:12px 20px;font-size:16px;color:#4a4038}
-@media(min-width:1000px){.astuce .doigt{display:none}}
-
-.papier{background:#fffdf9;color:#221d1a}
-.appel{padding:32px 0 0;background:#fff}
-.appel img{width:100%;max-width:860px;margin:0 auto}
-.recep{position:relative;background-size:cover;background-position:0 50%;overflow:hidden}
-.recep:before{content:"";position:absolute;top:0;left:0;right:0;bottom:0;background:rgba(251,249,246,.74)}
-.recep .in{position:relative;padding-top:70px}
-.recep .go{padding-bottom:34px}
-.recep .go>p{font-size:20px;margin:16px 0}
-.mail{display:inline-block;font-size:21px;font-weight:500;margin-bottom:22px}
-.recep picture img{width:78%;max-width:440px;margin:0 auto}
-@media(min-width:700px){.recep .in{display:-webkit-flex;display:flex;-webkit-align-items:flex-end;align-items:flex-end}.recep .go{-webkit-flex:1 1 0%;flex:1 1 0%;padding-bottom:110px}.recep picture{width:40%}.recep picture img{width:100%}.mail{font-size:27px}}
-
-/* Vidéos */
-.vids{display:-webkit-flex;display:flex;-webkit-flex-wrap:wrap;flex-wrap:wrap;margin:0 -8px -26px}
-.vid{position:relative;display:block;width:50%;padding:0 8px 26px;color:#221d1a;text-decoration:none}
-.vid:nth-child(3):last-child{margin-left:25%}
-@media(min-width:700px){.vids{margin:0 -13px -26px}.vid{width:25%;padding:0 13px 26px}.vids.trois .vid{width:33.333%}.vid:nth-child(3):last-child{margin-left:0}.vids.trois{max-width:980px}}
-.shot{position:relative;display:block;padding-top:177.78%;overflow:hidden;border-radius:14px;border:2px solid #c9a566;background:#ddd5c9;box-shadow:0 16px 34px rgba(74,60,46,.3)}
+/* Les fiches */
+.fiche{background:#fbf9f6;padding:84px 20px 40px}
+.js .fiche{display:none}
+.js .fiche.la{display:block;position:fixed;z-index:10;left:0;right:0;bottom:0;top:42%;padding:0 20px 30px;overflow-y:auto;-webkit-overflow-scrolling:touch;border-radius:22px 22px 0 0;box-shadow:0 -8px 50px rgba(74,60,46,.25);-webkit-animation:monte .55s cubic-bezier(.2,.8,.3,1);animation:monte .55s cubic-bezier(.2,.8,.3,1)}
+@-webkit-keyframes monte{0%{-webkit-transform:translateY(60%);opacity:0}}
+@keyframes monte{0%{transform:translateY(60%);opacity:0}}
+.large .fiche.la{top:60px;left:auto;width:50%;max-width:640px;padding:0 40px 40px;border-radius:0;-webkit-animation-name:glisse;animation-name:glisse}
+@-webkit-keyframes glisse{0%{-webkit-transform:translateX(50%);opacity:0}}
+@keyframes glisse{0%{transform:translateX(50%);opacity:0}}
+.retour{display:none}
+.js .retour{display:block;position:-webkit-sticky;position:sticky;top:0;z-index:3;margin:0 -20px 18px;padding:12px 20px;background:#fbf9f6;font-weight:500;line-height:28px;text-decoration:none}
+.large .retour{margin:0 -40px 22px;padding:16px 40px}
+.retour:hover{text-decoration:underline}
+.fiche>h2+p{font-size:19px;margin-top:10px}
+.fiche>.photo{width:100%;border-radius:14px;margin-top:22px}
+.fiche>h3{margin-top:28px}
+.duo{display:-webkit-flex;display:flex;margin-top:24px;-webkit-align-items:center;align-items:center}
+.duo img{width:42%;-webkit-flex:none;flex:none;margin-right:22px}
+.duo p+p{margin-top:12px}
+.suite{margin-top:34px}
+.vids{display:-webkit-flex;display:flex;-webkit-flex-wrap:wrap;flex-wrap:wrap;margin:16px -7px -22px}
+.vid{display:block;width:50%;padding:0 7px 22px;text-decoration:none}
+@media(min-width:560px){.vid{width:33.333%}}
+.shot{position:relative;display:block;padding-top:177.78%;overflow:hidden;border-radius:12px;background:#ddd5c9}
 .shot img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover}
-.play{position:absolute;left:50%;bottom:16px;margin-left:-25px;width:50px;height:50px;border-radius:50%;background:#fff;box-shadow:0 4px 16px rgba(0,0,0,.5)}
-.play:after{content:"";position:absolute;left:20px;top:16px;border-left:14px solid #221d1a;border-top:9px solid transparent;border-bottom:9px solid transparent}
-.vid b{display:block;margin-top:14px;font-weight:600;font-size:19px;line-height:1.25;text-shadow:0 0 10px #fbf9f6,0 0 4px #fbf9f6}
-.vid small{display:block;font-size:16px;line-height:1.4;margin-top:2px;text-shadow:0 0 10px #fbf9f6,0 0 4px #fbf9f6}
-/* spa : miroirs en arche */
-#spa .shot{border-radius:300px 300px 14px 14px;border-width:4px}
-/* dressing : portants */
-.portant{position:relative;padding-top:58px}
-.portant:before{content:"";position:absolute;left:-13px;right:-13px;top:14px;height:7px;border-radius:9px;background:#d8ac63;background:linear-gradient(#ffe3ad,#c08f45 60%,#7a5320)}
-.portant .vid:before{content:"";position:absolute;left:50%;top:-52px;width:3px;height:54px;margin-left:-1px;background:#d8ac63}
-.portant .vid{-webkit-transform-origin:50% -46px;transform-origin:50% -46px}
-@media(max-width:699px){.portant .vid:nth-child(n+3):before{display:none}}
-.la .portant .vid{-webkit-animation:balance 1.9s ease-out;animation:balance 1.9s ease-out}
-.la .portant .vid:nth-child(even){-webkit-animation-duration:2.4s;animation-duration:2.4s}
-@-webkit-keyframes balance{0%{-webkit-transform:rotate(5deg)}25%{-webkit-transform:rotate(-3.5deg)}50%{-webkit-transform:rotate(2deg)}75%{-webkit-transform:rotate(-1deg)}100%{-webkit-transform:none}}
-@keyframes balance{0%{transform:rotate(5deg)}25%{transform:rotate(-3.5deg)}50%{transform:rotate(2deg)}75%{transform:rotate(-1deg)}100%{transform:none}}
-/* restaurant : cloches qui se lèvent */
-.cloche{position:absolute;z-index:2;left:0;right:0;bottom:0;height:62%;opacity:0;pointer-events:none}
-.cloche svg{position:absolute;bottom:0;left:0;width:100%}
-.la .cloche{-webkit-animation:cloche 1.5s .7s ease-in both;animation:cloche 1.5s .7s ease-in both}
-.la .vid:nth-child(2) .cloche{-webkit-animation-delay:1s;animation-delay:1s}
-.la .vid:nth-child(3) .cloche{-webkit-animation-delay:1.3s;animation-delay:1.3s}
-@-webkit-keyframes cloche{0%{opacity:1;-webkit-transform:none}25%{opacity:1;-webkit-transform:translateY(-3%)}100%{opacity:0;-webkit-transform:translateY(-120%) rotate(8deg)}}
-@keyframes cloche{0%{opacity:1;transform:none}25%{opacity:1;transform:translateY(-3%)}100%{opacity:0;transform:translateY(-120%) rotate(8deg)}}
-
-.moi{margin-top:70px;border-radius:16px;padding:28px 20px}
-.moi h2{font-size:52px;margin-bottom:8px}
-.moi figure{margin-top:24px}
-.moi img{width:100%;height:78vw;object-fit:cover;border-radius:12px;margin-bottom:14px}
-.moi .hair{object-position:42% 40%}.moi .skin{object-position:55% 45%}
-@media(min-width:700px){.moi{padding:40px}.moi .deux{display:-webkit-flex;display:flex;margin:0 -14px}.moi figure{-webkit-flex:1 1 0%;flex:1 1 0%;margin:24px 14px 0}.moi figure.g{-webkit-flex-grow:1.6;flex-grow:1.6}.moi img{height:40vw;max-height:500px}}
-
-/* livre d'or */
-.livre{border-radius:14px;box-shadow:0 20px 60px rgba(74,60,46,.28);overflow:hidden}
-.page{padding:30px 22px}
-.page h2{font-size:52px}
-.page .plus20{font:400 32px/1.1 "League Gothic","Arial Narrow",sans-serif;text-transform:uppercase;margin:4px 0 18px;color:#8d6a34}
-.noms{font:400 38px/1.12 "League Gothic","Arial Narrow",sans-serif;text-transform:uppercase}
+.play{position:absolute;left:50%;bottom:14px;margin-left:-24px;width:48px;height:48px;border-radius:50%;background:#fff;box-shadow:0 4px 16px rgba(0,0,0,.3)}
+.play:after{content:"";position:absolute;left:19px;top:15px;border-left:14px solid #221d1a;border-top:9px solid transparent;border-bottom:9px solid transparent}
+.vid b{display:block;margin-top:10px;font-weight:600;font-size:18px;line-height:1.25}
+.vid small{display:block;font-size:16px;line-height:1.35;margin-top:2px}
+.plus20{font:400 32px/1.1 "League Gothic","Arial Narrow",sans-serif;text-transform:uppercase;margin:4px 0 16px;color:#8d6a34}
+.noms{font:400 42px/1.12 "League Gothic","Arial Narrow",sans-serif;text-transform:uppercase}
 .noms li{display:inline-block;margin-right:.45em}.noms li:nth-child(even){color:#8d6a34}
-.vues li{padding:14px 0;border-bottom:1px solid #ddd5c9}
-.vues b{display:block;font:400 68px/1 "League Gothic","Arial Narrow",sans-serif;color:#221d1a}
-.vues+p{font-size:15px;margin-top:14px}
-.valeurs{margin-top:24px;padding-top:16px;border-top:1.5px solid #221d1a}
-.valeurs li{display:inline-block;margin-right:22px;font-size:18px}
-@media(min-width:700px){.livre{display:-webkit-flex;display:flex}.page{-webkit-flex:1 1 0%;flex:1 1 0%;padding:44px}.page+.page{border-left:1px solid #ddd5c9;box-shadow:inset 34px 0 34px -30px rgba(74,60,46,.25)}.noms{font-size:46px}}
-
-/* carte des tarifs */
-.carton{border-radius:16px;padding:28px 18px;box-shadow:0 20px 60px rgba(74,60,46,.28)}
-@media(min-width:700px){.carton{padding:44px 40px}}
-.cols>*{margin-bottom:28px}.cols>:last-child{margin-bottom:0}
-@media(min-width:701px){.cols{display:-webkit-flex;display:flex;margin:0 -16px}.cols>*{-webkit-flex:1 1 0%;flex:1 1 0%;margin:0 16px}}
+#marques h2+.vues{margin-top:10px}#marques .bas{margin-top:38px}
+.vues li{padding:12px 0;border-bottom:1px solid #ddd5c9}
+.vues b{display:block;font:400 62px/1 "League Gothic","Arial Narrow",sans-serif;color:#221d1a}
+.vues+p{font-size:15px;margin-top:12px}
+/* À propos */
+.geant{font-size:78px;font-size:clamp(66px,20vw,104px);line-height:.96}
+.fiche .chapo{font-size:21px;line-height:1.4;margin-top:14px;max-width:24em}
+.bord{width:-webkit-calc(100% + 40px);width:calc(100% + 40px);max-width:none;margin:26px -20px 0}
+.large .bord{width:-webkit-calc(100% + 80px);width:calc(100% + 80px);margin-left:-40px;margin-right:-40px}
+.devise{font:400 60px/.92 "League Gothic","Arial Narrow",sans-serif;text-transform:uppercase;margin-top:40px}.devise span{display:block;color:#8d6a34}
+.recit{font-size:19px;line-height:1.6;margin-top:18px;max-width:30em}
+.valeurs{position:relative;margin-top:52px}
+.valeurs li{position:relative;padding:11px 0 9px;border-top:1px solid #ddd5c9;font:400 42px/1 "League Gothic","Arial Narrow",sans-serif;text-transform:uppercase}
+.valeurs li:last-child{border-bottom:1px solid #ddd5c9}.valeurs h3{margin-bottom:14px}
+.valeurs img{position:absolute;z-index:1;right:0;bottom:0;width:43%;max-width:230px}
+.appel{margin:0 -20px;padding:44px 20px 48px;background:#221d1a;color:#fff;font-size:21px}
+.large .appel{margin:0 -40px;padding-left:40px;padding-right:40px}
+.qui{font:400 74px/.9 "League Gothic","Arial Narrow",sans-serif;text-transform:uppercase;margin-bottom:10px}
+.appel .btn{margin-top:22px;background:#fff;border-color:#fff;color:#221d1a}
+.mail{display:inline-block;font-size:23px;font-weight:500;margin:22px 0}
+#offres .packs{margin-top:22px}
 .packs>*{margin-bottom:16px}
 .pack{border:1.5px solid #ddd5c9;border-radius:14px;padding:28px 24px;background:#fff}
 .pack:nth-child(3){background:#221d1a;border-color:#221d1a;color:#fff}
@@ -181,160 +156,96 @@ h1.enseigne{margin:0}
 .steps{margin-top:56px;border-top:1.5px solid #221d1a;padding-top:28px}
 
 
+/* Dans la fiche, les colonnes ne s'ouvrent que s'il y a la place */
+#offres .cols{display:block;margin-left:0;margin-right:0}#offres .cols>*{margin-left:0;margin-right:0;margin-bottom:26px}#offres .packs>*{margin-bottom:16px}
+@media(min-width:1280px){.large #offres.la{width:58%;max-width:900px}.large #offres .cols{display:-webkit-flex;display:flex;margin:0 -8px}.large #offres .packs{margin-top:22px}.large #offres .cols>*{-webkit-flex:1 1 0%;flex:1 1 0%;margin:0 8px}}
 
-.plusloin{margin-top:54px}
-
-/* ascenseur */
-#lift{display:none;position:fixed;z-index:15;right:16px;bottom:16px;padding:8px 22px 8px 8px;border:0;border-radius:99px;background:#221d1a;color:#fff;font-weight:600;box-shadow:0 8px 28px rgba(74,60,46,.4)}
-.js #lift.vu{display:block}
-#lift span{display:inline-block;width:42px;height:42px;margin-right:10px;border-radius:50%;background:#e6c491;color:#221d1a;font:400 27px/42px "League Gothic","Arial Narrow",sans-serif;text-align:center;vertical-align:middle}
-#cabine,#lecteur{display:none;position:fixed;top:0;left:0;right:0;bottom:0;z-index:40;background:#ece7df;background:rgba(236,231,223,.94);overflow-y:auto;-webkit-overflow-scrolling:touch}
-#cabine.ouvert,#lecteur.ouvert{display:block}
-.panneau{position:relative;max-width:430px;margin:5vh auto;padding:20px 22px 26px;border-radius:18px;background:#fffdf9;color:#221d1a;box-shadow:0 24px 70px rgba(74,60,46,.35),inset 0 0 0 1.5px #c9a566}
-.panneau h2{font-size:44px}
-.panneau a{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;padding:6px 0;text-decoration:none;line-height:1.25}
-.panneau a span{-webkit-flex:none;flex:none;width:54px;height:54px;margin-right:16px;border-radius:50%;background:#f3e4c8;color:#221d1a;font:400 32px/54px "League Gothic","Arial Narrow",sans-serif;text-align:center;box-shadow:0 0 0 2px #c9a566,0 4px 10px rgba(74,60,46,.25)}
-.panneau a:hover span,.panneau a.ici span{background:#221d1a;color:#fff}
-.panneau b{display:block;font-size:19px;font-weight:600}
-.panneau small{font-size:15px}
-.fermer{display:block;margin-left:auto;min-height:44px;padding:0 6px;background:none;border:0;font-weight:500}
-.panneau .fermer{position:absolute;right:16px;top:12px}
-
-#portes{display:none;position:fixed;z-index:60;top:0;left:0;right:0;bottom:0;overflow:hidden}
-#portes.on{display:block}
-.porte{position:absolute;top:0;bottom:0;width:50.2%;background-color:#a87a3a;background-image:url(img/porte.svg?v=2);background-size:100% 100%;-webkit-transition:-webkit-transform .6s cubic-bezier(.6,0,.3,1);transition:transform .6s cubic-bezier(.6,0,.3,1)}
-.porte.g{left:0;-webkit-transform:translateX(-101%);transform:translateX(-101%)}
-.porte.d{right:0;-webkit-transform:translateX(101%) scaleX(-1);transform:translateX(101%) scaleX(-1)}
-.ferme .porte.g{-webkit-transform:none;transform:none}.ferme .porte.d{-webkit-transform:scaleX(-1);transform:scaleX(-1)}
-.cadran{position:absolute;left:50%;top:14%;width:132px;margin-left:-66px;padding:10px 0;border-radius:14px;background:#fffdf9;color:#221d1a;border:3px solid #c9a566;text-align:center;font:400 84px/1 "League Gothic","Arial Narrow",sans-serif;opacity:0;-webkit-transition:opacity .25s;transition:opacity .25s}
-.ferme .cadran{opacity:1}
-
-#lecteur{z-index:50;background:#1a1715;background:rgba(26,23,21,.97);color:#fff}
+#lecteur{display:none;position:fixed;top:0;left:0;right:0;bottom:0;z-index:50;background:#1a1715;background:rgba(26,23,21,.97);color:#fff;overflow-y:auto;-webkit-overflow-scrolling:touch}
+#lecteur.ouvert{display:block}
 .boite{max-width:420px;margin:0 auto;padding:6px 14px 24px}
+.fermer{display:block;margin-left:auto;min-height:44px;padding:0 6px;background:none;border:0;font-weight:500}
 #film{width:100%;height:68vh;background:#000}
 #lecteur p{margin:4px 0 14px;color:#ddd5c9}#lecteur h3{margin-top:14px}
-@media(prefers-reduced-motion:reduce){*,*:before{-webkit-animation:none!important;animation:none!important;-webkit-transition:none!important;transition:none!important}}
+@media(prefers-reduced-motion:reduce){*{-webkit-animation:none!important;animation:none!important;-webkit-transition:none!important;transition:none!important}}
+.gl{display:none}.trois .gl{display:inline}
 </style>
 </head>
 <body>
-<header><div class="in">
-  <a class="name" href="#facade">Kamila</a>
-  <nav aria-label="Accès direct"><a class="plus" href="#moi">À propos</a><a href="#spa">Vidéos</a><a href="#offres">Tarifs</a><a href="#contact">Contact</a></nav>
-</div></header>
-
+<header><a class="name" href="#facade">Kamila</a>
+  <nav aria-label="Accès direct"><a class="plus" href="#propos">À propos</a><a href="#videos">Vidéos</a><a href="#offres">Tarifs</a><a href="#contact">Contact</a></nav>
+</header>
 <main>
-<section class="etage" id="facade">
-  <div class="vue">
-    <div class="plan" style="background-image:url(img/facade.jpg?v=2)">
-      <div class="seuil"><div class="battant g" style="background-image:url(img/facade.jpg?v=2)"></div><div class="battant d" style="background-image:url(img/facade.jpg?v=2)"></div></div>
-      <h1 class="enseigne">Kamila</h1>
-    </div>
-    <div class="voile"></div>
-    <div class="hote"><picture><source srcset="img/kamila-baskets.webp" type="image/webp"><img src="img/kamila-baskets.png" alt="Kamila assise, une basket dans chaque main"></picture></div>
-    <div class="accueil"><p>Créatrice UGC beauté, boucles et lifestyle à Paris. Votre marque, mon regard.</p><a class="btn or" href="#hall">Entrer dans l’hôtel</a></div>
-  </div>
+<div id="scene">
+  <img id="secours" src="3d/f-facade-l.jpg?v=1" alt="La façade de l'hôtel Kamila, en pierre claire, avec une porte vitrée dorée, deux buis et une affiche où Kamila tient une basket dans chaque main">
+  <canvas id="toile" aria-hidden="true"></canvas>
+  <a class="obj etiq hors " data-a="propos" href="#propos">À propos</a>
+  <a class="obj etiq hors " data-a="contact" href="#contact">Me contacter</a>
+  <a class="obj etiq hors " data-a="offres" href="#offres">Mes tarifs</a>
+  <a class="obj etiq hors monter" data-a="monter" href="#monter">Prendre l'ascenseur</a>
+  <a class="obj etiq hors film " data-a="v:asiam" data-v="asiam" href="../video/asiam.mp4">As I Am</a>
+  <a class="obj etiq hors film " data-a="v:butter" data-v="butter" href="../video/butter.mp4">Butter Be Kind</a>
+  <a class="obj etiq hors film " data-a="v:hask" data-v="texture" href="../video/texture.mp4">HASK Curl Care</a>
+  <a class="obj etiq hors " data-a="boucles" href="#boucles">Mes boucles, ma peau</a>
+  <a class="obj etiq hors film " data-a="v:kossa" data-v="sac" href="../video/sac.mp4">KOSSA</a>
+  <a class="obj etiq hors film " data-a="v:kway" data-v="kway" href="../video/kway.mp4">K-Way x Views</a>
+  <a class="obj etiq hors film " data-a="v:dji" data-v="dji" href="../video/dji.mp4">DJI Mic</a>
+  <a class="obj etiq hors film " data-a="v:nike" data-v="nike" href="../video/nike.mp4">Nike x NOWNESS x Courir</a>
+  <a class="obj etiq hors film " data-a="v:nolimit" data-v="nolimit" href="../video/nolimit.mp4">No Limit</a>
+  <a class="obj etiq hors film " data-a="v:nous" data-v="nous" href="../video/nous.mp4">NOUS anti-gaspi</a>
+  <a class="obj etiq hors film " data-a="v:pitaya" data-v="pitaya" href="../video/pitaya.mp4">Pitaya</a>
+  <a class="obj etiq hors " data-a="marques" href="#marques">Ouvrir le livre d’or</a>
+  <a class="obj etiq hors film " data-a="v:athena" data-v="athena" href="../video/athena.mp4">Athena Art Café</a>
+  <a class="obj etiq hors film " data-a="v:matcha" data-v="matcha" href="../video/matcha.mp4">Rachel's Eco Love</a>
+  <a class="obj etiq hors film " data-a="v:karaoke" data-v="karaoke" href="../video/karaoke.mp4">Bart</a>
+  <a class="obj etiq hors film " data-a="v:bam" data-v="bam" href="../video/bam.mp4">BAM Karaoke Box</a>
+  
+  <section class="cartel" id="c-facade" data-t="Accueil"><div><h1>Créatrice UGC</h1><p class="sous">Beauté, boucles et lifestyle à Paris. Votre marque, mon regard.</p></div><p class="actions"><a class="btn or" href="#hall">Entrer dans l'hôtel</a></p></section>
+  <section class="cartel" id="c-hall" data-t="Le hall"><div><p class="ou">Rez-de-chaussée, le hall</p><h2>Bienvenue</h2><p class="sous">Touchez un objet<span class="gl">, ou faites glisser pour regarder autour de vous</span>.</p></div><div class="objs"><a class="obj " href="#propos">À propos</a> <a class="obj " href="#contact">Me contacter</a> <a class="obj " href="#offres">Mes tarifs</a> <a class="obj monter" href="#monter">Prendre l'ascenseur</a> </div><p class="actions"><a class="btn or" href="#spa">Monter au spa</a></p></section>
+  <section class="cartel" id="c-spa" data-t="Beauté et cheveux"><div><p class="ou">1er étage, le spa</p><h2>Beauté et cheveux</h2></div><div class="objs"><a class="obj film " data-v="asiam" href="../video/asiam.mp4">As I Am</a> <a class="obj film " data-v="butter" href="../video/butter.mp4">Butter Be Kind</a> <a class="obj film " data-v="texture" href="../video/texture.mp4">HASK Curl Care</a> <a class="obj " href="#boucles">Mes boucles, ma peau</a> </div><p class="actions"><a class="btn or" href="#dressing">Monter au dressing</a><a class="btn monter" href="#monter">Ascenseur</a></p></section>
+  <section class="cartel" id="c-dressing" data-t="Mode, produits et événements"><div><p class="ou">2e étage, le dressing</p><h2>Mode, produits et événements</h2></div><div class="objs"><a class="obj film " data-v="sac" href="../video/sac.mp4">KOSSA</a> <a class="obj film " data-v="kway" href="../video/kway.mp4">K-Way x Views</a> <a class="obj film " data-v="dji" href="../video/dji.mp4">DJI Mic</a> <a class="obj film " data-v="nike" href="../video/nike.mp4">Nike x NOWNESS x Courir</a> </div><p class="actions"><a class="btn or" href="#restaurant">Monter au restaurant</a><a class="btn monter" href="#monter">Ascenseur</a></p></section>
+  <section class="cartel" id="c-restaurant" data-t="Food"><div><p class="ou">3e étage, le restaurant</p><h2>Food</h2></div><div class="objs"><a class="obj film " data-v="nolimit" href="../video/nolimit.mp4">No Limit</a> <a class="obj film " data-v="nous" href="../video/nous.mp4">NOUS anti-gaspi</a> <a class="obj film " data-v="pitaya" href="../video/pitaya.mp4">Pitaya</a> </div><p class="actions"><a class="btn or" href="#salon">Monter au salon</a><a class="btn monter" href="#monter">Ascenseur</a></p></section>
+  <section class="cartel" id="c-salon" data-t="Le livre d’or"><div><p class="ou">4e étage, le salon</p><h2>Le livre d’or</h2><p class="sous">Les marques qui m’ont fait confiance, et ce que ça donne.</p></div><div class="objs"><a class="obj " href="#marques">Ouvrir le livre d’or</a> </div><p class="actions"><a class="btn or" href="#rooftop">Monter au rooftop</a><a class="btn monter" href="#monter">Ascenseur</a></p></section>
+  <section class="cartel" id="c-rooftop" data-t="Sorties et bonnes adresses"><div><p class="ou">5e étage, le rooftop</p><h2>Sorties et bonnes adresses</h2></div><div class="objs"><a class="obj film " data-v="athena" href="../video/athena.mp4">Athena Art Café</a> <a class="obj film " data-v="matcha" href="../video/matcha.mp4">Rachel's Eco Love</a> <a class="obj film " data-v="karaoke" href="../video/karaoke.mp4">Bart</a> <a class="obj film " data-v="bam" href="../video/bam.mp4">BAM Karaoke Box</a> </div><p class="actions"><a class="btn or" href="#offres">Voir mes tarifs</a><a class="btn monter" href="#monter">Ascenseur</a></p></section>
+  <div id="cadran" aria-hidden="true"></div><button class="btn" id="passer" type="button">Passer</button>
+</div>
+
+<section class="fiche" id="propos" data-t="À propos"><a class="retour" href="#hall">Retour au hall</a>
+<h2 class="geant">Moi, c'est Kamila</h2>
+<p class="chapo">Créatrice UGC beauté, boucles et lifestyle à Paris.</p>
+<img class="bord" src="../coiffeuse/img/boucles-mer.jpg" alt="Kamila face à l'objectif, les mains dans ses boucles, au bord de la mer">
+<p class="devise">Votre marque, <span>mon regard.</span></p>
+<p class="recit">Je filme vos produits dans la vraie vie : un wash day, une routine skincare, un café, une adresse à Paris. Mes boucles 3B et ma peau, je les montre telles qu'elles sont.</p>
+<div class="valeurs"><h3>Mes valeurs</h3><ul><li>Originalité</li><li>Authenticité</li><li>Engagement</li><li>Créativité</li></ul></div>
+<div class="appel" style="margin-top:44px"><p class="qui">Who's calling ?</p><p>La cam de Kam, j'écoute ?</p><a class="btn" href="#contact">Décrocher</a></div>
+<p class="suite"><a class="btn" href="#spa">Voir mes vidéos beauté</a></p>
 </section>
 
-<section class="etage" id="hall" data-n="0">
-  <div class="vue" data-glisse>
-    <div class="plan" style="background-image:url(img/hall.jpg?v=2)">
-      <a class="objet" style="left:21%;top:39%" href="#moi">Décrocher le téléphone</a>
-      <a class="objet" style="left:14%;top:60%" href="#contact">Sonner à la réception</a>
-      <a class="objet appelle" style="left:50%;top:47%" href="#spa">Prendre l’ascenseur</a>
-      <a class="objet" style="left:86%;top:27%" href="#offres">Voir les tarifs</a>
-      <a class="objet" style="left:82%;top:66%" href="#marques">Lire le livre d’or</a>
-    </div>
-  </div>
-  <p class="astuce">Touchez un objet pour commencer la visite<span class="doigt">, et faites glisser pour regarder autour</span>.</p>
-  <div class="papier appel" id="moi"><h2 style="position:absolute;left:-9999px">À propos</h2><img src="../img/whos-calling.jpg" alt="Who's calling ? La cam de Kam, j'écoute ? Moi, c'est Kamila, créatrice UGC. Beauté, boucles et lifestyle : votre marque, mon regard."></div>
-  <div class="recep" id="contact" style="background-image:url(img/reception.jpg?v=2)"><div class="in">
-    <div class="go"><p class="ou">La réception</p><h2>Contactez-moi</h2>
-    <p>Parlez-moi de votre marque et de ce que vous voulez montrer.</p>
-    <a class="mail" href="mailto:kamilaf.ugc@gmail.com">kamilaf.ugc@gmail.com</a>
-    <div class="row">
-      <button class="btn full" id="copier" type="button">Copier l'adresse</button>
-      <a class="btn" href="https://www.instagram.com/kamila.khf" rel="noopener">Instagram @kamila.khf</a>
-      <a class="btn" href="https://www.tiktok.com/@kamilafah" rel="noopener">TikTok @kamilafah</a>
-    </div>
-    </div>
-    <picture><source srcset="img/kamila-dos.webp" type="image/webp"><img src="img/kamila-dos.png" alt="Kamila de dos, le regard tourné vers l'objectif, boucles longues"></picture>
-  </div></div>
+<section class="fiche" id="boucles" data-t="Mes boucles, ma peau"><a class="retour" href="#spa">Retour au spa</a>
+<h2>Mes boucles, ma peau</h2><p>Je montre vos produits sur de vraies boucles et une vraie peau.</p>
+<img class="photo" src="../img/boucles.jpg" alt="Kamila de profil, longues boucles brunes définies"><h3>Boucles 3B, volume, définition</h3>
+<p>Idéal pour un wash day, un coiffant ou un avant et après.</p>
+<img class="photo" src="../img/peau.jpg" alt="Kamila de profil, cheveux attachés, peau nue"><h3>Texture, imperfections, marques</h3>
+<p>Vos soins sont montrés sur une peau réelle.</p>
+<p class="suite"><a class="btn" href="#offres">Voir mes tarifs</a></p>
 </section>
 
-<section class="etage" id="spa" data-n="1"><div class="fond" style="background-image:url(img/spa.jpg?v=2)"></div>
-  <div class="piece in">
-    <div class="tete"><p class="ou">1er étage, le spa</p><h2>Beauté et cheveux</h2><p>Vos soins filmés sur de vraies boucles 3B et une vraie peau.</p></div>
-    <div class=""><div class="vids trois">
-      <a class="vid" href="../video/asiam.mp4" data-ig="DetSBXINDPh"><span class="shot"><img src="../img/asiam.jpg" alt="" loading="lazy"><span class="play"></span></span><b>As I Am</b><small>Mes boucles avec la gamme Long & Luxe</small></a>
-      <a class="vid" href="../video/butter.mp4" data-ig="DhYPGhigmA5"><span class="shot"><img src="../img/butter.jpg" alt="" loading="lazy"><span class="play"></span></span><b>Butter Be Kind</b><small>Dreamy Creamy, la texture en gros plan</small></a>
-      <a class="vid" href="../video/texture.mp4" data-ig="DbxR1UghumH"><span class="shot"><img src="../img/texture.jpg" alt="" loading="lazy"><span class="play"></span></span><b>HASK Curl Care</b><small>Wash day, de la mousse aux boucles</small></a>
-    </div></div>
-    <div class="moi papier" id="boucles"><h2>Mes boucles, ma peau</h2><p>Moi, c'est Kamila. Je montre vos produits sur de vraies boucles et une vraie peau.</p><div class="deux">
-    <figure class="g"><img class="hair" src="../img/boucles.jpg" alt="Kamila de profil, longues boucles brunes définies"><h3>Boucles 3B, volume, définition</h3><p>Du volume, de la longueur et une définition qui se voit à l'image. Idéal pour un wash day, un coiffant ou un avant et après.</p></figure>
-    <figure><img class="skin" src="../img/peau.jpg" alt="Kamila de profil, cheveux attachés, peau nue"><h3>Texture, imperfections, marques</h3><p>De la texture, des boutons et des marques. Vos soins sont montrés sur une peau réelle.</p></figure>
-    </div></div>
-    <p class="plusloin"><a class="btn or" href="#dressing">Monter au dressing</a></p>
-  </div>
+<section class="fiche" id="videos" data-t="Toutes mes vidéos"><a class="retour" href="#hall">Retour au hall</a>
+<h2>Toutes mes vidéos</h2><h3 style="margin-top:30px">Beauté et cheveux</h3><div class="vids"><a class="vid" href="../video/asiam.mp4" data-ig="DetSBXINDPh"><span class="shot"><img src="../img/asiam.jpg" alt="" loading="lazy"><span class="play"></span></span><b>As I Am</b><small>Mes boucles avec la gamme Long & Luxe</small></a><a class="vid" href="../video/butter.mp4" data-ig="DhYPGhigmA5"><span class="shot"><img src="../img/butter.jpg" alt="" loading="lazy"><span class="play"></span></span><b>Butter Be Kind</b><small>Dreamy Creamy, la texture en gros plan</small></a><a class="vid" href="../video/texture.mp4" data-ig="DbxR1UghumH"><span class="shot"><img src="../img/texture.jpg" alt="" loading="lazy"><span class="play"></span></span><b>HASK Curl Care</b><small>Wash day, de la mousse aux boucles</small></a></div><h3 style="margin-top:30px">Mode, produits et événements</h3><div class="vids"><a class="vid" href="../video/sac.mp4"><span class="shot"><img src="../img/sac.jpg" alt="" loading="lazy"><span class="play"></span></span><b>KOSSA</b><small>Le sac mis en scène</small></a><a class="vid" href="../video/kway.mp4"><span class="shot"><img src="../img/kway.jpg" alt="" loading="lazy"><span class="play"></span></span><b>K-Way x Views</b><small>Vlog de la soirée des 60 ans</small></a><a class="vid" href="../video/dji.mp4" data-ig="DeXb7UGtd5R"><span class="shot"><img src="../img/dji.jpg" alt="" loading="lazy"><span class="play"></span></span><b>DJI Mic</b><small>Unboxing</small></a><a class="vid" href="../video/nike.mp4" data-ig="DY7HRyGNtAd"><span class="shot"><img src="../img/nike.jpg" alt="" loading="lazy"><span class="play"></span></span><b>Nike x NOWNESS x Courir</b><small>Retour sur un événement</small></a></div><h3 style="margin-top:30px">Food</h3><div class="vids"><a class="vid" href="../video/nolimit.mp4"><span class="shot"><img src="../img/nolimit.jpg" alt="" loading="lazy"><span class="play"></span></span><b>No Limit</b><small>Présentation des sushis</small></a><a class="vid" href="../video/nous.mp4" data-ig="DeP1-3QNumZ"><span class="shot"><img src="../img/nous.jpg" alt="" loading="lazy"><span class="play"></span></span><b>NOUS anti-gaspi</b><small>Découverte face caméra</small></a><a class="vid" href="../video/pitaya.mp4" data-ig="DeHyQl5AJJS"><span class="shot"><img src="../img/pitaya.jpg" alt="" loading="lazy"><span class="play"></span></span><b>Pitaya</b><small>Test des Crunchy Noodles</small></a></div><h3 style="margin-top:30px">Sorties et bonnes adresses</h3><div class="vids"><a class="vid" href="../video/athena.mp4" data-ig="DexXVtGtTZb"><span class="shot"><img src="../img/athena.jpg" alt="" loading="lazy"><span class="play"></span></span><b>Athena Art Café</b><small>Dîner en peignant sa toile</small></a><a class="vid" href="../video/matcha.mp4" data-ig="DbtQbfcP7XB"><span class="shot"><img src="../img/matcha.jpg" alt="" loading="lazy"><span class="play"></span></span><b>Rachel's Eco Love</b><small>Un matcha à Marbella</small></a><a class="vid" href="../video/karaoke.mp4"><span class="shot"><img src="../img/karaoke.jpg" alt="" loading="lazy"><span class="play"></span></span><b>Bart</b><small>Test du karaoké</small></a><a class="vid" href="../video/bam.mp4"><span class="shot"><img src="../img/bam.jpg" alt="" loading="lazy"><span class="play"></span></span><b>BAM Karaoke Box</b><small>Une idée de soirée entre amis</small></a></div>
+<p class="suite"><a class="btn" href="#marques">Voir les marques et résultats</a></p>
 </section>
 
-<section class="etage" id="dressing" data-n="2"><div class="fond" style="background-image:url(img/dressing.jpg?v=2)"></div>
-  <div class="piece in">
-    <div class="tete"><p class="ou">2e étage, le dressing</p><h2>Mode, produits et événements</h2></div>
-    <div class="portant"><div class="vids">
-      <a class="vid" href="../video/sac.mp4"><span class="shot"><img src="../img/sac.jpg" alt="" loading="lazy"><span class="play"></span></span><b>KOSSA</b><small>Le sac mis en scène</small></a>
-      <a class="vid" href="../video/kway.mp4"><span class="shot"><img src="../img/kway.jpg" alt="" loading="lazy"><span class="play"></span></span><b>K-Way x Views</b><small>Vlog de la soirée des 60 ans</small></a>
-      <a class="vid" href="../video/dji.mp4" data-ig="DeXb7UGtd5R"><span class="shot"><img src="../img/dji.jpg" alt="" loading="lazy"><span class="play"></span></span><b>DJI Mic</b><small>Unboxing</small></a>
-      <a class="vid" href="../video/nike.mp4" data-ig="DY7HRyGNtAd"><span class="shot"><img src="../img/nike.jpg" alt="" loading="lazy"><span class="play"></span></span><b>Nike x NOWNESS x Courir</b><small>Retour sur un événement</small></a>
-    </div></div>
-    <p class="plusloin"><a class="btn or" href="#restaurant">Monter au restaurant</a></p>
-  </div>
-</section>
-
-<section class="etage" id="restaurant" data-n="3"><div class="fond" style="background-image:url(img/restaurant.jpg?v=2)"></div>
-  <div class="piece in">
-    <div class="tete"><p class="ou">3e étage, le restaurant</p><h2>Food</h2></div>
-    <div class=""><div class="vids trois">
-      <a class="vid" href="../video/nolimit.mp4"><span class="cloche"><svg viewBox="0 0 200 122" aria-hidden="true"><defs><linearGradient id="arg" x1="0" x2="1"><stop offset="0" stop-color="#6d6460"/><stop offset=".22" stop-color="#f6f1ec"/><stop offset=".5" stop-color="#b9aea7"/><stop offset=".78" stop-color="#ebe4de"/><stop offset="1" stop-color="#574d49"/></linearGradient></defs><circle cx="100" cy="12" r="9" fill="url(#arg)"/><path d="M8 106C8 50 48 20 100 20s92 30 92 86z" fill="url(#arg)"/><rect y="105" width="200" height="12" rx="6" fill="url(#arg)"/></svg></span><span class="shot"><img src="../img/nolimit.jpg" alt="" loading="lazy"><span class="play"></span></span><b>No Limit</b><small>Présentation des sushis</small></a>
-      <a class="vid" href="../video/nous.mp4" data-ig="DeP1-3QNumZ"><span class="cloche"><svg viewBox="0 0 200 122" aria-hidden="true"><defs><linearGradient id="arg" x1="0" x2="1"><stop offset="0" stop-color="#6d6460"/><stop offset=".22" stop-color="#f6f1ec"/><stop offset=".5" stop-color="#b9aea7"/><stop offset=".78" stop-color="#ebe4de"/><stop offset="1" stop-color="#574d49"/></linearGradient></defs><circle cx="100" cy="12" r="9" fill="url(#arg)"/><path d="M8 106C8 50 48 20 100 20s92 30 92 86z" fill="url(#arg)"/><rect y="105" width="200" height="12" rx="6" fill="url(#arg)"/></svg></span><span class="shot"><img src="../img/nous.jpg" alt="" loading="lazy"><span class="play"></span></span><b>NOUS anti-gaspi</b><small>Découverte face caméra</small></a>
-      <a class="vid" href="../video/pitaya.mp4" data-ig="DeHyQl5AJJS"><span class="cloche"><svg viewBox="0 0 200 122" aria-hidden="true"><defs><linearGradient id="arg" x1="0" x2="1"><stop offset="0" stop-color="#6d6460"/><stop offset=".22" stop-color="#f6f1ec"/><stop offset=".5" stop-color="#b9aea7"/><stop offset=".78" stop-color="#ebe4de"/><stop offset="1" stop-color="#574d49"/></linearGradient></defs><circle cx="100" cy="12" r="9" fill="url(#arg)"/><path d="M8 106C8 50 48 20 100 20s92 30 92 86z" fill="url(#arg)"/><rect y="105" width="200" height="12" rx="6" fill="url(#arg)"/></svg></span><span class="shot"><img src="../img/pitaya.jpg" alt="" loading="lazy"><span class="play"></span></span><b>Pitaya</b><small>Test des Crunchy Noodles</small></a>
-    </div></div>
-    <p class="plusloin"><a class="btn or" href="#marques">Monter au salon</a></p>
-  </div>
-</section>
-
-<section class="etage" id="marques" data-n="4"><div class="fond" style="background-image:url(img/salon.jpg?v=2)"></div>
-  <div class="piece in">
-    <div class="tete"><p class="ou">4e étage, le salon</p><h2>Le livre d’or</h2></div>
-    <div class="livre papier">
-      <div class="page"><h2>Ils m'ont fait confiance</h2><p class="plus20">+20 accompagnées</p><ul class="noms"><li>As I Am</li><li>Butter Be Kind</li><li>VONEL</li><li>NOUS anti-gaspi</li><li>Athena Art Café</li><li>Pitaya</li><li>No Limit</li><li>Séfia</li><li>Kartable</li><li>BAM Karaoke Box</li><li>Bart</li><li>Brique Machine</li></ul>
-        <div class="valeurs"><h3>Mes valeurs</h3><ul><li>Originalité</li><li>Authenticité</li><li>Engagement</li><li>Créativité</li></ul></div></div>
-      <div class="page"><h2>Ce que ça donne</h2><ul class="vues">
+<section class="fiche" id="marques" data-t="Marques et résultats"><a class="retour" href="#salon">Retour au salon</a>
+<h2>Ils m'ont fait confiance</h2><p class="plus20">+20 accompagnées</p><ul class="noms"><li>As I Am</li><li>Butter Be Kind</li><li>VONEL</li><li>NOUS anti-gaspi</li><li>Athena Art Café</li><li>Pitaya</li><li>No Limit</li><li>Séfia</li><li>Kartable</li><li>BAM Karaoke Box</li><li>Bart</li><li>Brique Machine</li></ul>
+<h2 class="bas">Ce que ça donne</h2><ul class="vues">
     <li><b>15 025</b>vues pour la soirée Paint &amp; Dinner d'Athena Art Café</li>
     <li><b>9 134</b>vues pour la découverte de NOUS anti-gaspi</li>
     <li><b>2 485</b>vues pour la coiffure bouclée à la Style Wax de VONEL</li>
-  </ul><p>Vues Instagram et TikTok additionnées, relevées le 28 décembre 2026.</p></div>
-    </div>
-    <p class="plusloin"><a class="btn or" href="#rooftop">Monter au rooftop</a></p>
-  </div>
+  </ul><p>Vues Instagram et TikTok additionnées, relevées le 28 décembre 2026.</p>
+<p class="suite"><a class="btn" href="#offres">Voir mes tarifs</a></p>
 </section>
 
-<section class="etage" id="rooftop" data-n="5"><div class="fond" style="background-image:url(img/rooftop.jpg?v=2)"></div>
-  <div class="piece in">
-    <div class="tete"><p class="ou">5e étage, le rooftop</p><h2>Sorties et bonnes adresses</h2></div>
-    <div class=""><div class="vids">
-      <a class="vid" href="../video/athena.mp4" data-ig="DexXVtGtTZb"><span class="shot"><img src="../img/athena.jpg" alt="" loading="lazy"><span class="play"></span></span><b>Athena Art Café</b><small>Dîner en peignant sa toile</small></a>
-      <a class="vid" href="../video/matcha.mp4" data-ig="DbtQbfcP7XB"><span class="shot"><img src="../img/matcha.jpg" alt="" loading="lazy"><span class="play"></span></span><b>Rachel's Eco Love</b><small>Un matcha à Marbella</small></a>
-      <a class="vid" href="../video/karaoke.mp4"><span class="shot"><img src="../img/karaoke.jpg" alt="" loading="lazy"><span class="play"></span></span><b>Bart</b><small>Test du karaoké</small></a>
-      <a class="vid" href="../video/bam.mp4"><span class="shot"><img src="../img/bam.jpg" alt="" loading="lazy"><span class="play"></span></span><b>BAM Karaoke Box</b><small>Une idée de soirée entre amis</small></a>
-    </div></div>
-    <p class="plusloin"><a class="btn or" href="#offres">Descendre voir les tarifs</a></p>
-  </div>
-</section>
-
-<section class="etage" id="offres" data-n="C"><div class="fond" style="background-image:url(img/reception.jpg?v=2)"></div>
-  <div class="piece in">
-    <div class="tete"><p class="ou">Rez-de-chaussée, la conciergerie</p><h2>Mes offres</h2><p>Script, tournage et montage compris dans chaque pack.</p></div>
-    <div class="carton papier">
+<section class="fiche" id="offres" data-t="Tarifs"><a class="retour" href="#hall">Retour au hall</a>
+<h2>Mes offres</h2><p>Script, tournage et montage compris dans chaque pack.</p>
   <div class="packs cols">
     <article class="pack"><h3>Pack Starter</h3><p class="pour">Pour tester un produit ou un concept.</p><div class="price">200 €</div><p class="unite">au tarif à l’unité</p>
       <ul><li><span>Vidéos UGC</span><b>1</b></li><li><span>Photos lifestyle</span><b>1</b></li><li><span>Script et montage</span><b>Inclus</b></li><li><span>Hook optimisé</span><b>Inclus</b></li></ul>
@@ -358,107 +269,111 @@ h1.enseigne{margin:0}
     <li><h3>J'écris le hook et le script</h3><p>Un angle pensé pour votre marque et votre cliente.</p></li>
     <li><h3>Je filme et je monte</h3><p>Vous recevez des vidéos verticales prêtes à poster.</p></li>
   </ol></div>
-</div>
-    <p class="plusloin"><a class="btn or" href="#contact">Passer à la réception</a></p>
-  </div>
+
+<p class="suite"><a class="btn" href="#contact">Me contacter</a></p>
+</section>
+
+<section class="fiche" id="contact" data-t="Contact"><a class="retour" href="#hall">Retour au hall</a>
+<h2>Contactez-moi</h2><p>Parlez-moi de votre marque et de ce que vous voulez montrer.</p>
+    <a class="mail" href="mailto:kamilaf.ugc@gmail.com">kamilaf.ugc@gmail.com</a>
+    <div class="row">
+      <button class="btn full" id="copier" type="button">Copier l'adresse</button>
+      <a class="btn" href="https://www.instagram.com/kamila.khf" rel="noopener">Instagram @kamila.khf</a>
+      <a class="btn" href="https://www.tiktok.com/@kamilafah" rel="noopener">TikTok @kamilafah</a>
+    </div>
+
+<p class="suite"><a class="btn" href="#videos">Revoir mes vidéos</a></p>
 </section>
 </main>
-
-<button id="lift" type="button"><span></span>Ascenseur</button>
 <div id="cabine" role="dialog" aria-modal="true" aria-label="Choisir un étage"><div class="panneau"><button class="fermer" type="button">Fermer</button><h2>Quel étage ?</h2>
 <a href="#rooftop"><span>5</span><div><b>Le rooftop</b><small>Sorties et bonnes adresses</small></div></a>
-<a href="#marques"><span>4</span><div><b>Le salon</b><small>Marques, résultats et valeurs</small></div></a>
+<a href="#salon"><span>4</span><div><b>Le salon</b><small>Marques et résultats</small></div></a>
 <a href="#restaurant"><span>3</span><div><b>Le restaurant</b><small>Vidéos food</small></div></a>
 <a href="#dressing"><span>2</span><div><b>Le dressing</b><small>Mode, produits et événements</small></div></a>
 <a href="#spa"><span>1</span><div><b>Le spa</b><small>Vidéos beauté et cheveux</small></div></a>
-<a href="#hall"><span>0</span><div><b>Le hall</b><small>À propos et contact</small></div></a>
-<a href="#offres"><span>C</span><div><b>La conciergerie</b><small>Packs et tarifs</small></div></a>
+<a href="#hall"><span>0</span><div><b>Le hall</b><small>À propos, tarifs et contact</small></div></a>
 </div></div>
-<div id="portes" aria-hidden="true"><div class="porte g"></div><div class="porte d"></div><div class="cadran" id="cadran"></div></div>
 <div id="lecteur" role="dialog" aria-modal="true" aria-label="Lecture de la vidéo"><div class="boite"><button class="fermer" type="button">Fermer</button><video id="film" controls playsinline webkit-playsinline></video><h3 id="ft"></h3><p id="fd"></p><a class="btn" id="fl" rel="noopener">Voir sur Instagram</a></div></div>
+<script src="3d/three.min.js"></script>
+<script src="3d/scene.js?v=1"></script>
 <script>
-// JavaScript classique (ES5) pour fonctionner sur les anciens iPad.
-// Chaque .etage est une pièce ; l'adresse (#spa, #offres…) choisit celle qu'on affiche.
+// JavaScript classique (ES5). L'adresse (#spa, #offres…) choisit la pièce ou la fiche ; sans 3D, des images de chaque pièce prennent le relais.
 (function(){
  var $=function(i){return document.getElementById(i)},tous=function(s){return document.querySelectorAll(s)},corps=document.documentElement;
  var calme=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
- var ici=null,occupe=false,portes=$('portes'),cabine=$('cabine'),lift=$('lift'),avant=null;
- corps.className='js';
- function piece(n){while(n&&!(n.className&&/(^| )etage( |$)/.test(n.className)))n=n.parentNode;return n}
- function cible(){return $(location.hash.slice(1))||$('facade')}
- // L'image 3:2 couvre sa vue ; dans le hall elle reste entière en largeur et se fait glisser
- function cadre(){
-  var v=tous('.la .vue'),i;
-  for(i=0;i<v.length;i++){
-   var p=v[i].querySelector('.plan'),L=v[i].clientWidth,H=v[i].clientHeight,w=Math.max(L,H*1.5),glisse=v[i].getAttribute('data-glisse')!==null;
-   p.style.width=w+'px';p.style.height=w/1.5+'px';p.style.fontSize=w/100+'px';
-   p.style.top=(H-w/1.5)/2+'px';p.style.left=glisse?0:(L-w)/2+'px';
-   if(glisse)v[i].scrollLeft=(w-L)/2;
-  }
+ var toile=$('toile'),secours=$('secours'),scene=null,la=null,piece='facade',large=false,trajet=false,avant=null,i;
+ var REPERES={"facade-l":{"l":1920,"h":1200,"zl":1190.4,"zh":901.6,"cx":0.5,"cy":0.5,"a":{}},"hall-l":{"l":1920,"h":1200,"zl":1190.4,"zh":901.6,"cx":0.5,"cy":0.5,"a":{"propos":[77.6,57.1],"contact":[4.8,52.2],"offres":[22.2,53.5],"monter":[50,54.3]}},"spa-l":{"l":1920,"h":1200,"zl":1190.4,"zh":901.6,"cx":0.5,"cy":0.5,"a":{"boucles":[50,73.1],"v:asiam":[29,61.5],"v:butter":[50,61.5],"v:hask":[71,61.5]}},"dressing-l":{"l":1920,"h":1200,"zl":1190.4,"zh":901.6,"cx":0.5,"cy":0.5,"a":{"v:kossa":[24.1,69.1],"v:kway":[41.4,69.1],"v:dji":[58.6,69.1],"v:nike":[75.9,69.1]}},"restaurant-l":{"l":1920,"h":1200,"zl":1190.4,"zh":901.6,"cx":0.5,"cy":0.5,"a":{"v:nolimit":[27,57.8],"v:nous":[50,57.8],"v:pitaya":[73,57.8]}},"salon-l":{"l":1920,"h":1200,"zl":1190.4,"zh":901.6,"cx":0.5,"cy":0.5,"a":{"marques":[50,88]}},"rooftop-l":{"l":1920,"h":1200,"zl":1190.4,"zh":901.6,"cx":0.5,"cy":0.5,"a":{"v:athena":[19.3,76.7],"v:matcha":[39.8,76.7],"v:karaoke":[60.2,76.7],"v:bam":[80.7,76.7]}},"facade-p":{"l":1100,"h":1900,"zl":880,"zh":1251.2,"cx":0.5,"cy":0.42,"a":{}},"hall-p":{"l":1100,"h":1900,"zl":880,"zh":1251.2,"cx":0.5,"cy":0.42,"a":{"propos":[132.2,49.6],"contact":[-115.4,44.9],"offres":[-53.2,46.7],"monter":[50,46.6]}},"spa-p":{"l":1100,"h":1900,"zl":880,"zh":1251.2,"cx":0.5,"cy":0.42,"a":{"boucles":[50,67.4],"v:asiam":[-10.6,54],"v:butter":[50,54],"v:hask":[110.6,54]}},"dressing-p":{"l":1100,"h":1900,"zl":880,"zh":1251.2,"cx":0.5,"cy":0.42,"a":{"v:kossa":[-20,60.7],"v:kway":[26.7,60.7],"v:dji":[73.3,60.7],"v:nike":[120,60.7]}},"restaurant-p":{"l":1100,"h":1900,"zl":880,"zh":1251.2,"cx":0.5,"cy":0.42,"a":{"v:nolimit":[-12.9,49.7],"v:nous":[50,49.7],"v:pitaya":[112.9,49.7]}},"salon-p":{"l":1100,"h":1900,"zl":880,"zh":1251.2,"cx":0.5,"cy":0.42,"a":{"marques":[50,74.5]}},"rooftop-p":{"l":1100,"h":1900,"zl":880,"zh":1251.2,"cx":0.5,"cy":0.42,"a":{"v:athena":[-22.7,64.9],"v:matcha":[25.8,64.9],"v:karaoke":[74.2,64.9],"v:bam":[122.7,64.9]}}};
+ // Pièce où se trouve chaque fiche
+ var LIEU={propos:'hall',contact:'hall',offres:'hall',videos:'hall',boucles:'spa',marques:'salon'};
+ var ETAGE={facade:0,hall:0,spa:1,dressing:2,restaurant:3,salon:4,rooftop:5};
+ function trois(){return scene&&scene.vu}
+ function classes(){corps.className='js'+(large?' large':'')+(la?' ouvert':'')+(trois()?' trois':'')+(trajet?' trajet':'')}
+ function cartel(){return $('c-'+piece)}
+ // Partie de l'écran que rien ne recouvre
+ function libre(){
+  var L=window.innerWidth,H=window.innerHeight;
+  if(la)return large?{x:0,y:60,l:L-la.offsetWidth,h:H-60}:{x:0,y:60,l:L,h:H*.42-60};
+  var b=cartel().offsetHeight;return{x:0,y:60,l:L,h:Math.max(160,H-60-b+(large?0:16))};
  }
- function montre(n){
-  var e=piece(n)||$('facade'),t=tous('.etage'),i;
-  for(i=0;i<t.length;i++)t[i].className=t[i].className.replace(/ ?\b(la|ouvre)\b/g,'')+(t[i]===e?' la':'');
-  ici=e;lift.className=e.id==='facade'?'':'vu';lift.querySelector('span').textContent=e.getAttribute('data-n')||'';
-  var l=cabine.querySelectorAll('a');
-  for(i=0;i<l.length;i++)l[i].className=l[i].getAttribute('href')==='#'+e.id?'ici':'';
-  cadre();
-  window.scrollTo(0,n===e?0:n.getBoundingClientRect().top+(window.pageYOffset||0)-58);
-  var h=n.querySelector('h2');if(h){h.tabIndex=-1;try{h.focus({preventScroll:true})}catch(x){}}
+ function place(e,p){
+  if(!p||p.x<0||p.x>window.innerWidth){if(!/hors/.test(e.className))e.className+=' hors';return}
+  e.className=e.className.replace(' hors','');var l=e.offsetWidth;
+  e.style.left=Math.max(8,Math.min(window.innerWidth-l-8,p.x-l/2))+'px';e.style.top=Math.max(66,p.y+6)+'px';
  }
- function ascenseur(n){
-  var de=ici&&ici.getAttribute('data-n'),vers=piece(n).getAttribute('data-n'),c=$('cadran');
-  if(calme){montre(n);return}
-  occupe=true;c.textContent=de||'0';portes.className='on';portes.offsetWidth;portes.className='on ferme';
-  setTimeout(function(){
-   var a=+de,b=+vers,pas=0;montre(n);
-   if(isNaN(a)||isNaN(b)||a===b)c.textContent=vers;
-   else(function monte(){c.textContent=a;if(a!==b){a+=a<b?1:-1;pas++;setTimeout(monte,110)}})();
-   setTimeout(function(){portes.className='on';setTimeout(function(){portes.className='';occupe=false;suit()},620)},isNaN(a)||isNaN(b)?420:300+110*Math.abs(b-a));
-  },640);
+ var etiq=tous('.etiq');
+ function etiquettes(){if(!large||la||trajet)return;for(var i=0;i<etiq.length;i++)place(etiq[i],scene.projette(etiq[i].getAttribute('data-a')))}
+ // Sans 3D : l'image de la pièce couvre l'écran, centrée sur la zone libre
+ function image(){
+  if(trois())return;
+  var L=window.innerWidth,H=window.innerHeight,t=large?'l':'p',r=REPERES[piece+'-'+t],z=la?{x:0,y:60,l:L,h:H-60}:libre();if(!r)return;
+  var k=Math.max(Math.min(z.l/r.zl,z.h/r.zh),L/r.l,H/r.h),l=r.l*k,h=r.h*k,x=Math.min(0,Math.max(L-l,z.x+z.l/2-l*r.cx)),y=Math.min(0,Math.max(H-h,z.y+z.h/2-h*r.cy)),n='3d/f-'+piece+'-'+t+'.jpg?v=1';
+  if(secours.getAttribute('src')!==n)secours.src=n;
+  secours.style.left=x+'px';secours.style.top=y+'px';secours.style.width=l+'px';secours.style.height=h+'px';
+  if(large&&!la)for(var i=0;i<etiq.length;i++){var a=r.a[etiq[i].getAttribute('data-a')];place(etiq[i],a?{x:x+a[0]*l/100,y:y+a[1]*h/100}:null)}
  }
- // Après une animation, rattrape l'adresse si elle a changé entre-temps
- function suit(){if(piece(cible())!==ici)route()}
+ function taille(){
+  var L=window.innerWidth,H=window.innerHeight;large=L>=900&&L>H;classes();
+  image();if(scene){scene.taille(L,H,libre());if(calme)scene.fige()}
+ }
  function route(){
-  if(occupe)return;
-  var n=cible(),e=piece(n);
-  ferme(cabine);
-  if(!ici||e===ici){montre(n);return}
-  if(e.id==='facade'){montre(n);return}
-  if(ici.id==='facade'){
-   if(calme){montre(n);return}
-   occupe=true;ici.className+=' ouvre';
-   setTimeout(function(){montre(n);occupe=false;suit()},1650);return;
-  }
-  ascenseur(n);
+  var n=location.hash.slice(1),f=LIEU[n]?$(n):null,p=f?LIEU[n]:$('c-'+n)?n:'facade',t=tous('.cartel'),i,h;
+  ferme(cabine);ferme(lecteur);
+  if(la)la.className='fiche';la=f;piece=p;
+  for(i=0;i<t.length;i++)t[i].className='cartel'+(t[i].id==='c-'+p?' la':'');
+  if(f){f.className='fiche la';f.scrollTop=0}
+  t=cabine.querySelectorAll('a');for(i=0;i<t.length;i++)t[i].className=t[i].getAttribute('href')==='#'+p?'ici':'';
+  classes();
+  if(trois()){scene.va(n&&scene.noms[n]?n:p,libre(),calme);trajet=scene.occupe()&&scene.ou()!==scene.noms[p].z;classes()}
+  else{image();if(scene)scene.va(n&&scene.noms[n]?n:p,libre(),true)}
+  h=(f||cartel()).querySelector('h1,h2');document.title=(p==='facade'?'':(f||cartel()).getAttribute('data-t')+' · ')+'Hôtel Kamila';
+  if(avant!==null||n){h.tabIndex=-1;try{h.focus({preventScroll:true})}catch(x){}}
  }
- function ouvre(b,f){avant=document.activeElement;b.className='ouvert';document.body.style.overflow='hidden';b.querySelector('button').focus();if(f)f()}
- function ferme(b){
-  if(b.className!=='ouvert')return;
-  b.className='';document.body.style.overflow='';
-  if(b===lecteur){film.pause();film.removeAttribute('src');film.load()}
-  if(avant)avant.focus();
- }
- lift.onclick=function(){ouvre(cabine)};
- var o=tous('.appelle'),i;
- for(i=0;i<o.length;i++)o[i].onclick=function(e){e.preventDefault();ouvre(cabine)};
- // Un lien vers l'adresse déjà affichée doit quand même y ramener
- document.addEventListener('click',function(e){
-  var a=e.target;while(a&&a.tagName!=='A')a=a.parentNode;
-  if(a&&!e.defaultPrevented&&a.getAttribute('href')===location.hash&&location.hash.length>1){e.preventDefault();route()}
- });
 
- var lecteur=$('lecteur'),film=$('film'),lien=$('fl'),v=tous('.vid');
- for(i=0;i<v.length;i++)v[i].onclick=function(e){
-  e.preventDefault();var ig=this.getAttribute('data-ig');
-  film.setAttribute('poster',this.querySelector('img').getAttribute('src'));film.src=this.getAttribute('href');
-  $('ft').textContent=this.querySelector('b').textContent;$('fd').textContent=this.querySelector('small').textContent;
+ // Lecteur vidéo et panneau de l'ascenseur
+ var lecteur=$('lecteur'),cabine=$('cabine'),film=$('film'),lien=$('fl'),v=tous('.vid');
+ function ferme(b){
+  if(b.className!=='ouvert')return;b.className='';
+  if(b===lecteur){film.pause();film.removeAttribute('src');film.load();if(scene)scene.pause(false)}
+  if(avant&&avant.focus)try{avant.focus({preventScroll:true})}catch(x){}
+ }
+ function joue(a){
+  avant=document.activeElement;var ig=a.getAttribute('data-ig');
+  film.setAttribute('poster',a.querySelector('img').getAttribute('src'));film.src=a.getAttribute('href');
+  $('ft').textContent=a.querySelector('b').textContent;$('fd').textContent=a.querySelector('small').textContent;
   lien.style.display=ig?'':'none';if(ig)lien.href='https://www.instagram.com/reel/'+ig+'/';
-  ouvre(lecteur,function(){var p=film.play();if(p&&p['catch'])p['catch'](function(){})});
- };
- var f=tous('.fermer');for(i=0;i<f.length;i++)f[i].onclick=function(){ferme(cabine);ferme(lecteur)};
+  if(scene)scene.pause(true);lecteur.className='ouvert';lecteur.querySelector('.fermer').focus();var p=film.play();if(p&&p['catch'])p['catch'](function(){});
+ }
+ function video(n){var a=document.querySelector('.vid[href="../video/'+n+'.mp4"]');if(a)joue(a)}
+ function panneau(){avant=document.activeElement;cabine.className='ouvert';cabine.querySelector('.fermer').focus()}
+ for(i=0;i<v.length;i++)v[i].onclick=function(e){e.preventDefault();joue(this)};
+ v=tous('[data-v]');for(i=0;i<v.length;i++)v[i].onclick=function(e){e.preventDefault();video(this.getAttribute('data-v'))};
+ v=tous('.monter');for(i=0;i<v.length;i++)v[i].onclick=function(e){e.preventDefault();panneau()};
+ v=tous('.fermer');for(i=0;i<v.length;i++)v[i].onclick=function(){ferme(cabine);ferme(lecteur)};
  cabine.onclick=lecteur.onclick=function(e){if(e.target===this)ferme(this)};
- document.addEventListener('keydown',function(e){if(e.keyCode===27){ferme(cabine);ferme(lecteur)}});
+ v=cabine.querySelectorAll('a');for(i=0;i<v.length;i++)v[i].addEventListener('click',function(){if(this.getAttribute('href')===location.hash)ferme(cabine)});
+ document.addEventListener('keydown',function(e){if(e.keyCode===27){if(lecteur.className)ferme(lecteur);else if(cabine.className)ferme(cabine);else if(la)location.hash=piece}});
+ $('passer').onclick=function(){if(scene)scene.fige();arrive()};
+ function arrive(){trajet=false;$('cadran').className='';classes();if(scene){scene.va(la?la.id:piece,libre(),true);if(trois())etiquettes()}}
 
  $('copier').onclick=function(){
   var b=this,t='kamilaf.ugc@gmail.com';
@@ -471,10 +386,45 @@ h1.enseigne{margin:0}
   }
   if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(function(){dit('Adresse copiée')},ancien);else ancien();
  };
- window.addEventListener('resize',cadre);window.addEventListener('hashchange',route);
- montre(cible());
- // Prépare les décors suivants pour que les portes s'ouvrent sur une image déjà chargée
- window.addEventListener('load',function(){['hall','spa','dressing','restaurant','salon','rooftop','reception'].forEach(function(n){new Image().src='img/'+n+'.jpg'})});
+
+ // Regarder autour de soi (glisser) et ouvrir un objet (toucher)
+ (function(){
+  var d=null;
+  function ouvre(n){if(!n){if(la)location.hash=piece}else if(n==='monter')panneau();else if(n.indexOf('v:')===0){if(la)location.hash=piece;else video(FILM[n.slice(2)]||n.slice(2))}else location.hash=n}
+  function debut(x,y){d={x:x,y:y,ox:x,oy:y,b:false}}
+  function suit(x,y){if(!d)return;if(Math.abs(x-d.ox)+Math.abs(y-d.oy)>9)d.b=true;if(d.b&&scene){toile.className='tient';scene.tourne(x-d.x,y-d.y)}d.x=x;d.y=y}
+  function fin(){if(!d)return;toile.className='';if(!d.b&&trois()&&!trajet)ouvre(scene.touche(d.x,d.y));d=null}
+  var FILM={hask:'texture',kossa:'sac'};
+  toile.addEventListener('touchstart',function(e){if(e.touches.length===1)debut(e.touches[0].clientX,e.touches[0].clientY);else d=null},false);
+  toile.addEventListener('touchmove',function(e){if(e.touches.length===1){e.preventDefault();suit(e.touches[0].clientX,e.touches[0].clientY)}},false);
+  toile.addEventListener('touchend',function(e){e.preventDefault();fin()},false);
+  toile.addEventListener('mousedown',function(e){debut(e.clientX,e.clientY)});
+  window.addEventListener('mousemove',function(e){if(d)suit(e.clientX,e.clientY);else if(e.target===toile&&trois())toile.style.cursor=scene.touche(e.clientX,e.clientY)?'pointer':''});
+  window.addEventListener('mouseup',fin);
+ })();
+
+ function abandonne(){if(scene){scene.pause(true);scene.vu=false}scene=null;trajet=false;$('cadran').className='';classes();image()}
+ function lance(){
+  if(scene||!window.THREE||!window.Hotel||/sans3d/.test(location.search))return;
+  try{
+   var s=window.Hotel(toile,'3d/',function(){
+    var n=location.hash.slice(1),z=s.noms[n]||s.noms.facade;
+    // La première image n'apparaît que lorsque la pièce demandée est prête
+    s.zone('hall',function(){s.zone(z.z,function(){if(scene!==s||s.vu)return;s.va(s.noms[n]?n:'facade',libre(),true);s.fige();s.vu=true;classes();image();etiquettes();
+     var k=0;if(!calme)(function dring(){if(k++<3){if(!la&&!document.hidden)s.sonne();setTimeout(dring,8000)}})()})});
+   });
+   s.vu=false;s.surImage=function(){if(s.vu)etiquettes()};
+   s.surEtage=function(n,b){$('cadran').textContent=n;$('cadran').className=b&&trajet?'vu':''};
+   s.surArrivee=function(){trajet=false;$('cadran').className='';classes();etiquettes()};
+   s.surEchec=function(){if(scene===s)abandonne()};
+   toile.addEventListener('webglcontextlost',function(e){e.preventDefault();if(scene===s)abandonne()});
+   scene=s;taille();
+  }catch(x){scene=null;classes();image()}
+ }
+ window.addEventListener('resize',taille);window.addEventListener('hashchange',route);
+ taille();route();
+ window.addEventListener('load',function(){taille();lance()});
+ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(taille,function(){});
 })();
 </script>
 </body>
