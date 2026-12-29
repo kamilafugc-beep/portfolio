@@ -8,7 +8,7 @@
 <meta property="og:title" content="Kamila, créatrice UGC">
 <meta property="og:description" content="Créatrice UGC beauté, boucles et lifestyle à Paris. Votre marque, mon regard.">
 <meta property="og:url" content="https://kamilafugc-beep.github.io/portfolio/">
-<meta property="og:image" content="https://kamilafugc-beep.github.io/portfolio/coiffeuse/img/paysage.jpg?v=3">
+<meta property="og:image" content="https://kamilafugc-beep.github.io/portfolio/coiffeuse/img/paysage.jpg?v=5">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=League+Gothic&display=swap" rel="stylesheet">
 <style>
@@ -164,7 +164,7 @@ nav .plus{display:none}
 </header>
 <main>
 <div id="scene">
-  <img id="secours" src="coiffeuse/img/paysage.jpg?v=3" alt="Une coiffeuse blanche en marbre devant un mur à moulures, avec un miroir où apparaît Kamila, un téléphone, une brosse, un pot de crème, un parfum et une carte des tarifs">
+  <img id="secours" src="coiffeuse/img/paysage.jpg?v=5" alt="Une coiffeuse blanche en marbre devant un mur à moulures, avec un miroir où apparaît Kamila, un téléphone, une brosse, un pot de crème, un parfum et une carte des tarifs">
   <canvas id="toile" aria-hidden="true"></canvas>
   <div class="intro" id="intro"><h1><span>Kamila</span></h1><p>Créatrice UGC beauté, boucles et lifestyle à Paris. Votre marque, mon regard.</p><a class="btn or" href="#videos">Voir mes vidéos</a></div>
   <i class="point" id="p-propos"></i><i class="point" id="p-contact"></i><i class="point" id="p-boucles"></i><i class="point" id="p-peau"></i><i class="point" id="p-marques"></i><i class="point" id="p-offres"></i><i class="point" id="p-videos"></i>
@@ -269,7 +269,7 @@ nav .plus{display:none}
 <div id="lecteur" role="dialog" aria-modal="true" aria-label="Lecture de la vidéo"><div class="boite"><button class="fermer" id="fermer" type="button">Fermer</button><video id="film" controls playsinline webkit-playsinline></video><h3 id="ft"></h3><p id="fd"></p><a class="btn" id="fl" rel="noopener">Voir sur Instagram</a></div></div>
 <script>window.RACINE="coiffeuse/"</script>
 <script src="coiffeuse/three.min.js"></script>
-<script src="coiffeuse/scene.js?v=4"></script>
+<script src="coiffeuse/scene.js?v=5"></script>
 <script>
 // JavaScript classique (ES5). L'adresse (#boucles, #offres…) choisit l'objet ouvert ; sans 3D, l'image de secours prend le relais.
 (function(){
@@ -298,7 +298,7 @@ nav .plus{display:none}
   var L=window.innerWidth,H=window.innerHeight,z=libre(),t=large?'paysage':'portrait',r=REPERES[t];
   if(la)return;
   var k=Math.max(Math.min(z.l/r.zl,z.h/r.zh),L/r.l,H/r.h),l=r.l*k,h=r.h*k,x=Math.min(0,Math.max(L-l,z.x+z.l/2-l*r.cx)),y=Math.min(0,Math.max(H-h,z.y+z.h/2-h*r.cy));
-  if(secours.getAttribute('data-t')!==t){secours.setAttribute('data-t',t);secours.src='coiffeuse/img/'+t+'.jpg?v=3'}
+  if(secours.getAttribute('data-t')!==t){secours.setAttribute('data-t',t);secours.src='coiffeuse/img/'+t+'.jpg?v=5'}
   secours.style.left=x+'px';secours.style.top=y+'px';secours.style.width=l+'px';secours.style.height=h+'px';
   if(!(scene&&scene.vu)&&!la)noms.forEach(function(n){place(n,x+r[n][0]*l/100,y+r[n][1]*h/100)});
  }

@@ -188,7 +188,7 @@ window.Coiffeuse=function(toile,pret){
  (function(){
   pose(boite(.2,.24,.07,.03,.008),new T.MeshPhysicalMaterial({color:teinte(0xe3c79c),roughness:.12,clearcoat:1,transparent:true,opacity:.82}),0,.145,0,parfum);
   var v=pose(boite(.245,.3,.115,.045,.014),new T.MeshPhysicalMaterial({color:teinte(0xffeedd),roughness:.03,clearcoat:1,transparent:true,opacity:.24,depthWrite:false}),0,.152,0,parfum);v.castShadow=false;
-  pose(new T.PlaneBufferGeometry(.15,.11),new T.MeshStandardMaterial({map:dessin(384,282,function(c,l,h){c.fillStyle='#fffdf9';c.fillRect(0,0,l,h);c.strokeStyle='#b98a48';c.lineWidth=5;c.strokeRect(14,14,l-28,h-28);c.fillStyle='#2a2421';c.textAlign='center';c.font='150px "League Gothic","Arial Narrow",sans-serif';c.fillText('KF',l/2,172);c.font='30px Jost,sans-serif';c.fillText('PARIS',l/2,226)}),roughness:.5}),0,.15,.0592,parfum,true);
+  pose(new T.PlaneBufferGeometry(.15,.11),new T.MeshStandardMaterial({map:dessin(384,282,function(c,l,h){c.fillStyle='#fffdf9';c.fillRect(0,0,l,h);c.strokeStyle='#b98a48';c.lineWidth=5;c.strokeRect(14,14,l-28,h-28);c.fillStyle='#2a2421';c.textAlign='center';c.font='150px "League Gothic","Arial Narrow",sans-serif';c.fillText('K',l/2,172);c.font='30px Jost,sans-serif';c.fillText('PARIS',l/2,226)}),roughness:.5}),0,.15,.0592,parfum,true);
   pose(new T.CylinderBufferGeometry(.034,.036,.03,40),or,0,.316,0,parfum);
   bouchon=pose(boite(.1,.1,.1,.022,.01),or,0,.382,0,parfum);
  })();
