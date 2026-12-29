@@ -109,7 +109,7 @@ window.Coiffeuse=function(toile,pret){
  [['asiam',-.225],['matcha',-.075],['sac',.075],['athena',.225]].forEach(function(a,i){
   var g=groupe(a[1],-.01,.27-.03*(i%2),tiroir);g.rotation.set(-.5,(i-1.5)*-.06,(i-1.5)*-.035);
   pose(boite(.142,.212,.005,.008,.002),creme,0,0,0,g);
-  pose(new T.PlaneBufferGeometry(.126,.19),new T.MeshStandardMaterial({map:image('img/t-'+a[0]+'.jpg'),roughness:.45}),0,0,.0045,g,true);tirages.push(g);
+  pose(new T.PlaneBufferGeometry(.126,.19),new T.MeshStandardMaterial({map:image((window.RACINE||'')+'img/t-'+a[0]+'.jpg'),roughness:.45}),0,0,.0045,g,true);tirages.push(g);
  });
 
  /* Miroir : à propos */
@@ -121,7 +121,7 @@ window.Coiffeuse=function(toile,pret){
   pose(new T.ExtrudeBufferGeometry(arche(1,1.59),{depth:.02,bevelEnabled:false,curveSegments:60}),noir,0,.05,-.045,miroir);
   var g=new T.ShapeBufferGeometry(arche(.91,1.49),60),uv=g.attributes.uv,i;
   for(i=0;i<uv.count;i++)uv.setXY(i,uv.getX(i)/(1.49*860/1258)+.5,uv.getY(i)/1.49);
-  pose(g,new T.MeshBasicMaterial({map:image('img/reflet.jpg?v=3'),toneMapped:false}),0,.105,0,miroir,true);
+  pose(g,new T.MeshBasicMaterial({map:image((window.RACINE||'')+'img/reflet.jpg?v=3'),toneMapped:false}),0,.105,0,miroir,true);
   // Biseau et éclat du verre
   pose(g.clone(),new T.MeshPhysicalMaterial({color:0x000000,roughness:.04,metalness:0,clearcoat:1,transparent:true,opacity:.05,blending:T.AdditiveBlending,depthWrite:false}),0,.105,.006,miroir,true).receiveShadow=false;
   pose(boite(.62,.05,.2,.022,.01),or,0,.028,0,miroir);
